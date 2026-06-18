@@ -2,6 +2,8 @@
 __pycache__/
 *.py[cod]
 *.log
+reference_outputs/**/predictions_*.csv
+reference_outputs/**/training_history.csv
 
 # Local variant notes are kept outside the submitted base repo.
 GraphVariant*.md
@@ -12,3 +14,7 @@ GraphVariant*.md
 outputs/logs/
 outputs/pcacfmda_fair_protocol/
 outputs/pcacfmda_data/
+outputs/summary/FULL_BASE_RUN_REPORT.md
+outputs/summary/full_base_comparison.csv
+outputs/summary/hard_case_comparison.csv
+outputs/summary/confusion_matrix_comparison.csv

@@ -22,11 +22,12 @@ outputs/pcacfmda_data/checkpoints/
 
 Checkpoint chứa `model_state`, cấu hình huấn luyện và flags của từng ablation.
 
-Gói này cũng kèm checkpoint tham chiếu đã chạy sẵn tại:
+Gói này kèm checkpoint tham chiếu đã chạy sẵn cho model cuối `Full HPMF-MDA`
+tại:
 
 ```text
 models/hpmf_checkpoints/
 ```
 
-Các checkpoint này dùng để đối chiếu hoặc nạp lại mô hình khi không muốn huấn luyện
-lại ngay từ đầu.
+Các checkpoint ablation trung gian không được giữ trong git để tránh làm nặng
+repo; khi cần có thể sinh lại bằng `run_full_base.bat`.
