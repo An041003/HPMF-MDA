@@ -1,0 +1,2173 @@
+model,fold,miRNA_idx,disease_idx,miRNA,disease,label,score
+PCACFMDA-no-leak,5,0,53,hsa-mir-125a,"Carcinoma, Basal Cell",1,0.852814323348371
+PCACFMDA-no-leak,5,0,58,hsa-mir-125a,"Carcinoma, Hepatocellular",1,0.957827864185601
+PCACFMDA-no-leak,5,0,60,hsa-mir-125a,"Carcinoma, Non-Small-Cell Lung",1,0.9225649144868694
+PCACFMDA-no-leak,5,0,158,hsa-mir-125a,Head and Neck Neoplasms,1,0.9666851075785071
+PCACFMDA-no-leak,5,0,251,hsa-mir-125a,Medulloblastoma,1,0.9409120560972671
+PCACFMDA-no-leak,5,1,62,hsa-mir-196a,"Carcinoma, Renal Cell",1,0.9184782656966797
+PCACFMDA-no-leak,5,1,363,hsa-mir-196a,Stomach Neoplasms,1,0.924749266218953
+PCACFMDA-no-leak,5,1,376,hsa-mir-196a,Urinary Bladder Neoplasms,1,0.9350455606850457
+PCACFMDA-no-leak,5,2,67,hsa-mir-499a,"Cardiomyopathy, Dilated",1,0.39791068649900335
+PCACFMDA-no-leak,5,2,94,hsa-mir-499a,Coronary Artery Disease,1,0.5626353838006307
+PCACFMDA-no-leak,5,3,1,hsa-mir-198,Acquired Immunodeficiency Syndrome,1,0.11604455696943797
+PCACFMDA-no-leak,5,4,107,hsa-mir-29a,Diabetic Nephropathies,1,0.9269720155669467
+PCACFMDA-no-leak,5,4,162,hsa-mir-29a,Heart Failure,1,0.8663325183374797
+PCACFMDA-no-leak,5,4,252,hsa-mir-29a,Melanoma,1,0.9158381991132722
+PCACFMDA-no-leak,5,4,256,hsa-mir-29a,Mouth Neoplasms,1,0.9215690170785712
+PCACFMDA-no-leak,5,4,260,hsa-mir-29a,Multiple Sclerosis,1,0.9510540633396544
+PCACFMDA-no-leak,5,4,270,hsa-mir-29a,Myocardial Infarction,1,0.9691606857577245
+PCACFMDA-no-leak,5,4,320,hsa-mir-29a,Precursor Cell Lymphoblastic Leukemia-Lymphoma,1,0.925460281937086
+PCACFMDA-no-leak,5,4,327,hsa-mir-29a,Prostatic Neoplasms,1,0.8353516957509479
+PCACFMDA-no-leak,5,4,340,hsa-mir-29a,Retinoblastoma,1,0.9478269498418775
+PCACFMDA-no-leak,5,4,353,hsa-mir-29a,"Scleroderma, Localized",1,0.03277981072298185
+PCACFMDA-no-leak,5,4,375,hsa-mir-29a,"Tuberculosis, Pulmonary",1,0.9205003390696518
+PCACFMDA-no-leak,5,5,34,hsa-mir-29b,Atherosclerosis,1,0.9454877577580815
+PCACFMDA-no-leak,5,5,86,hsa-mir-29b,Cicatrix,1,0.06947192328742981
+PCACFMDA-no-leak,5,5,122,hsa-mir-29b,Eosinophilic Esophagitis,1,0.9318337192040322
+PCACFMDA-no-leak,5,5,219,hsa-mir-29b,"Leukemia, Myeloid, Chronic-Phase",1,0.7469118122491376
+PCACFMDA-no-leak,5,5,252,hsa-mir-29b,Melanoma,1,0.8796299566684653
+PCACFMDA-no-leak,5,5,259,hsa-mir-29b,Multiple Myeloma,1,0.9290660931894885
+PCACFMDA-no-leak,5,5,270,hsa-mir-29b,Myocardial Infarction,1,0.9787389412398931
+PCACFMDA-no-leak,5,6,62,hsa-let-7a,"Carcinoma, Renal Cell",1,0.9179976402449038
+PCACFMDA-no-leak,5,6,82,hsa-let-7a,Cholesteatoma,1,0.1703408268140858
+PCACFMDA-no-leak,5,6,141,hsa-let-7a,Gastrointestinal Neoplasms,1,0.9515918868995414
+PCACFMDA-no-leak,5,6,162,hsa-let-7a,Heart Failure,1,0.8913688996886674
+PCACFMDA-no-leak,5,6,179,hsa-let-7a,Hodgkin Disease,1,0.8831582806317934
+PCACFMDA-no-leak,5,6,185,hsa-let-7a,Hypertrophy,1,0.9657306480890141
+PCACFMDA-no-leak,5,6,238,hsa-let-7a,Lupus Vulgaris,1,0.7638850950680656
+PCACFMDA-no-leak,5,6,361,hsa-let-7a,Spinal Cord Injuries,1,0.22664800871780405
+PCACFMDA-no-leak,5,6,363,hsa-let-7a,Stomach Neoplasms,1,0.892753503676023
+PCACFMDA-no-leak,5,7,2,hsa-mir-141,ACTH-Secreting Pituitary Adenoma,1,0.673483032739041
+PCACFMDA-no-leak,5,7,62,hsa-mir-141,"Carcinoma, Renal Cell",1,0.9324866304413478
+PCACFMDA-no-leak,5,7,91,hsa-mir-141,Colonic Neoplasms,1,0.9320066366332069
+PCACFMDA-no-leak,5,7,163,hsa-mir-141,"Helplessness, Learned",1,0.352095316879347
+PCACFMDA-no-leak,5,7,168,hsa-mir-141,Hepatitis B,1,0.8974650365157734
+PCACFMDA-no-leak,5,7,303,hsa-mir-141,Ovarian Neoplasms,1,0.9294584200014356
+PCACFMDA-no-leak,5,7,376,hsa-mir-141,Urinary Bladder Neoplasms,1,0.9370213695797901
+PCACFMDA-no-leak,5,8,5,hsa-mir-143,Adenocarcinoma,1,0.971114917746734
+PCACFMDA-no-leak,5,8,60,hsa-mir-143,"Carcinoma, Non-Small-Cell Lung",1,0.8697771812040077
+PCACFMDA-no-leak,5,8,63,hsa-mir-143,"Carcinoma, Small Cell",1,0.9213769895035183
+PCACFMDA-no-leak,5,8,251,hsa-mir-143,Medulloblastoma,1,0.8912948903173784
+PCACFMDA-no-leak,5,8,281,hsa-mir-143,Neoplasms,1,0.8667801527190097
+PCACFMDA-no-leak,5,9,40,hsa-mir-145,Barrett Esophagus,1,0.9162975672453231
+PCACFMDA-no-leak,5,9,43,hsa-mir-145,Biliary Tract Neoplasms,1,0.8998965991638423
+PCACFMDA-no-leak,5,9,146,hsa-mir-145,Glioma,1,0.9114491911756532
+PCACFMDA-no-leak,5,9,205,hsa-mir-145,Laryngeal Neoplasms,1,0.932540023880194
+PCACFMDA-no-leak,5,9,261,hsa-mir-145,"Muscular Disorders, Atrophic",1,0.8694682338004159
+PCACFMDA-no-leak,5,9,281,hsa-mir-145,Neoplasms,1,0.8659548853275345
+PCACFMDA-no-leak,5,9,306,hsa-mir-145,Pancreatic Neoplasms,1,0.9254225454783591
+PCACFMDA-no-leak,5,9,346,hsa-mir-145,"Sarcoma, Ewing",1,0.8918839524477429
+PCACFMDA-no-leak,5,10,58,hsa-mir-150,"Carcinoma, Hepatocellular",1,0.9519107439838368
+PCACFMDA-no-leak,5,10,92,hsa-mir-150,Colorectal Neoplasms,1,0.9474258622739048
+PCACFMDA-no-leak,5,10,125,hsa-mir-150,Esophageal Neoplasms,1,0.929224760560852
+PCACFMDA-no-leak,5,10,239,hsa-mir-150,Lymphoma,1,0.950820372500709
+PCACFMDA-no-leak,5,10,270,hsa-mir-150,Myocardial Infarction,1,0.9719192301761892
+PCACFMDA-no-leak,5,10,329,hsa-mir-150,Psoriasis,1,0.8603215897826656
+PCACFMDA-no-leak,5,10,339,hsa-mir-150,Retinal Neovascularization,1,0.6561458629816432
+PCACFMDA-no-leak,5,10,355,hsa-mir-150,Sepsis,1,0.8253523474586618
+PCACFMDA-no-leak,5,11,29,hsa-mir-15a,Arthritis,1,0.06460257968587005
+PCACFMDA-no-leak,5,11,49,hsa-mir-15a,Breast Neoplasms,1,0.9306197703490675
+PCACFMDA-no-leak,5,11,168,hsa-mir-15a,Hepatitis B,1,0.9406534426798705
+PCACFMDA-no-leak,5,11,239,hsa-mir-15a,Lymphoma,1,0.9684577435873816
+PCACFMDA-no-leak,5,11,260,hsa-mir-15a,Multiple Sclerosis,1,0.9592268137014113
+PCACFMDA-no-leak,5,11,271,hsa-mir-15a,Myocardial Ischemia,1,0.8945031192321622
+PCACFMDA-no-leak,5,12,205,hsa-mir-16,Laryngeal Neoplasms,1,0.8810617114571411
+PCACFMDA-no-leak,5,12,259,hsa-mir-16,Multiple Myeloma,1,0.8839801037490496
+PCACFMDA-no-leak,5,12,260,hsa-mir-16,Multiple Sclerosis,1,0.9123596391885048
+PCACFMDA-no-leak,5,12,296,hsa-mir-16,Odontogenic Tumors,1,0.561314078359661
+PCACFMDA-no-leak,5,12,309,hsa-mir-16,Parkinson Disease,1,0.9313538407798977
+PCACFMDA-no-leak,5,12,318,hsa-mir-16,Polycythemia Vera,1,0.8301633226214516
+PCACFMDA-no-leak,5,13,11,hsa-mir-21,Aging,1,0.5097006902583928
+PCACFMDA-no-leak,5,13,24,hsa-mir-21,"Aortic Aneurysm, Abdominal",1,0.04658496937543995
+PCACFMDA-no-leak,5,13,45,hsa-mir-21,Brain Injuries,1,0.12423687702078294
+PCACFMDA-no-leak,5,13,52,hsa-mir-21,Carcinoma,1,0.8294803844449923
+PCACFMDA-no-leak,5,13,57,hsa-mir-21,"Carcinoma, Endometrioid",1,0.47097539014640627
+PCACFMDA-no-leak,5,13,64,hsa-mir-21,"Carcinoma, Squamous Cell",1,0.7022871094371551
+PCACFMDA-no-leak,5,13,67,hsa-mir-21,"Cardiomyopathy, Dilated",1,0.7170817772499481
+PCACFMDA-no-leak,5,13,68,hsa-mir-21,"Cardiomyopathy, Hypertrophic",1,0.7992259306736756
+PCACFMDA-no-leak,5,13,102,hsa-mir-21,"Dermatitis, Atopic",1,0.09047450136496918
+PCACFMDA-no-leak,5,13,104,hsa-mir-21,Diabetes Mellitus,1,0.8094652190261789
+PCACFMDA-no-leak,5,13,106,hsa-mir-21,"Diabetes Mellitus, Type 2",1,0.7920392848152775
+PCACFMDA-no-leak,5,13,145,hsa-mir-21,Glioblastoma ,1,0.3498447599609426
+PCACFMDA-no-leak,5,13,146,hsa-mir-21,Glioma,1,0.7831699692196437
+PCACFMDA-no-leak,5,13,153,hsa-mir-21,"Hamartoma Syndrome, Multiple",1,0.23334150995848463
+PCACFMDA-no-leak,5,13,231,hsa-mir-21,Liver Neoplasms,1,0.7456698958734593
+PCACFMDA-no-leak,5,13,239,hsa-mir-21,Lymphoma,1,0.864174373518683
+PCACFMDA-no-leak,5,13,240,hsa-mir-21,"Lymphoma, B-Cell",1,0.8581296118402026
+PCACFMDA-no-leak,5,13,256,hsa-mir-21,Mouth Neoplasms,1,0.8250734909119535
+PCACFMDA-no-leak,5,13,268,hsa-mir-21,Myelodysplastic Syndromes,1,0.808371781580615
+PCACFMDA-no-leak,5,13,281,hsa-mir-21,Neoplasms,1,0.777328509332462
+PCACFMDA-no-leak,5,13,333,hsa-mir-21,Pulmonary Fibrosis,1,0.004935778024766799
+PCACFMDA-no-leak,5,13,354,hsa-mir-21,"Scleroderma, Systemic",1,0.7796907196813893
+PCACFMDA-no-leak,5,13,363,hsa-mir-21,Stomach Neoplasms,1,0.9388308081165629
+PCACFMDA-no-leak,5,13,376,hsa-mir-21,Urinary Bladder Neoplasms,1,0.7221027837667593
+PCACFMDA-no-leak,5,13,379,hsa-mir-21,Vascular Diseases,1,0.845701957989289
+PCACFMDA-no-leak,5,14,60,hsa-mir-1,"Carcinoma, Non-Small-Cell Lung",1,0.8543634251205026
+PCACFMDA-no-leak,5,14,94,hsa-mir-1,Coronary Artery Disease,1,0.945297206610348
+PCACFMDA-no-leak,5,14,205,hsa-mir-1,Laryngeal Neoplasms,1,0.9788827995252267
+PCACFMDA-no-leak,5,14,263,hsa-mir-1,"Muscular Dystrophy, Duchenne",1,0.9578347544906992
+PCACFMDA-no-leak,5,14,301,hsa-mir-1,Osteosarcoma,1,0.9824421982145066
+PCACFMDA-no-leak,5,14,303,hsa-mir-1,Ovarian Neoplasms,1,0.9252984863009016
+PCACFMDA-no-leak,5,15,25,hsa-mir-133a,"Aortic Aneurysm, Thoracic",1,0.9041569607638261
+PCACFMDA-no-leak,5,15,35,hsa-mir-133a,Atrial Fibrillation,1,0.8978411599334075
+PCACFMDA-no-leak,5,15,65,hsa-mir-133a,Cardiomegaly,1,0.9013289079829838
+PCACFMDA-no-leak,5,15,68,hsa-mir-133a,"Cardiomyopathy, Hypertrophic",1,0.9173988439414847
+PCACFMDA-no-leak,5,15,158,hsa-mir-133a,Head and Neck Neoplasms,1,0.9690012542435485
+PCACFMDA-no-leak,5,15,162,hsa-mir-133a,Heart Failure,1,0.8677024092200869
+PCACFMDA-no-leak,5,15,185,hsa-mir-133a,Hypertrophy,1,0.9445671868360691
+PCACFMDA-no-leak,5,15,303,hsa-mir-133a,Ovarian Neoplasms,1,0.8753956856749527
+PCACFMDA-no-leak,5,16,58,hsa-mir-133b,"Carcinoma, Hepatocellular",1,0.9303343696053408
+PCACFMDA-no-leak,5,16,60,hsa-mir-133b,"Carcinoma, Non-Small-Cell Lung",1,0.871553858823651
+PCACFMDA-no-leak,5,16,235,hsa-mir-133b,Lung Neoplasms,1,0.9296934836372546
+PCACFMDA-no-leak,5,16,275,hsa-mir-133b,"Myocytes, Cardiac",1,0.7204505260536722
+PCACFMDA-no-leak,5,16,306,hsa-mir-133b,Pancreatic Neoplasms,1,0.9116726836434969
+PCACFMDA-no-leak,5,16,309,hsa-mir-133b,Parkinson Disease,1,0.9699708400877821
+PCACFMDA-no-leak,5,16,363,hsa-mir-133b,Stomach Neoplasms,1,0.9444166780837168
+PCACFMDA-no-leak,5,16,368,hsa-mir-133b,Testicular Neoplasms,1,0.7059008424924171
+PCACFMDA-no-leak,5,17,10,hsa-mir-146a,Adrenocortical Carcinoma,1,0.979931205255312
+PCACFMDA-no-leak,5,17,32,hsa-mir-146a,Asthma,1,0.9543554672508582
+PCACFMDA-no-leak,5,17,62,hsa-mir-146a,"Carcinoma, Renal Cell",1,0.9184075191352916
+PCACFMDA-no-leak,5,17,142,hsa-mir-146a,Gerstmann-Straussler-Scheinker Disease,1,0.4119558239381775
+PCACFMDA-no-leak,5,17,192,hsa-mir-146a,"Influenza, Human",1,0.8249149852825259
+PCACFMDA-no-leak,5,17,237,hsa-mir-146a,Lupus Nephritis,1,0.9682921844412811
+PCACFMDA-no-leak,5,17,239,hsa-mir-146a,Lymphoma,1,0.9816991877437439
+PCACFMDA-no-leak,5,17,240,hsa-mir-146a,"Lymphoma, B-Cell",1,0.9558028738580485
+PCACFMDA-no-leak,5,17,251,hsa-mir-146a,Medulloblastoma,1,0.9411759045906462
+PCACFMDA-no-leak,5,17,261,hsa-mir-146a,"Muscular Disorders, Atrophic",1,0.9520377755658213
+PCACFMDA-no-leak,5,17,268,hsa-mir-146a,Myelodysplastic Syndromes,1,0.9542975239614496
+PCACFMDA-no-leak,5,17,320,hsa-mir-146a,Precursor Cell Lymphoblastic Leukemia-Lymphoma,1,0.952328368597792
+PCACFMDA-no-leak,5,17,363,hsa-mir-146a,Stomach Neoplasms,1,0.9257582255324963
+PCACFMDA-no-leak,5,17,377,hsa-mir-146a,Uterine Cervical Neoplasms,1,0.9477045985410343
+PCACFMDA-no-leak,5,18,35,hsa-mir-155,Atrial Fibrillation,1,0.902929375621853
+PCACFMDA-no-leak,5,18,67,hsa-mir-155,"Cardiomyopathy, Dilated",1,0.8319881522978465
+PCACFMDA-no-leak,5,18,74,hsa-mir-155,Cerebral Hemorrhage,1,0.5831926079937817
+PCACFMDA-no-leak,5,18,101,hsa-mir-155,Demyelinating Diseases,1,0.5054512441984229
+PCACFMDA-no-leak,5,18,103,hsa-mir-155,Diabetes Complications,1,0.5944929623798937
+PCACFMDA-no-leak,5,18,111,hsa-mir-155,Down Syndrome,1,0.2265370282062439
+PCACFMDA-no-leak,5,18,118,hsa-mir-155,Endometrial Neoplasms,1,0.9342832995599776
+PCACFMDA-no-leak,5,18,137,hsa-mir-155,Francisella,1,0.48174163170791223
+PCACFMDA-no-leak,5,18,144,hsa-mir-155,Glioblastoma,1,0.895577235069095
+PCACFMDA-no-leak,5,18,201,hsa-mir-155,Kidney Diseases,1,0.8717589398426343
+PCACFMDA-no-leak,5,18,218,hsa-mir-155,"Leukemia, Myeloid, Acute",1,0.9388223829415235
+PCACFMDA-no-leak,5,18,223,hsa-mir-155,"Lichen Planus, Oral",1,0.9174930434560103
+PCACFMDA-no-leak,5,18,225,hsa-mir-155,Liposarcoma,1,0.87026066108054
+PCACFMDA-no-leak,5,18,242,hsa-mir-155,"Lymphoma, Large B-Cell, Diffuse",1,0.8704238525008776
+PCACFMDA-no-leak,5,18,252,hsa-mir-155,Melanoma,1,0.9495488149329905
+PCACFMDA-no-leak,5,18,280,hsa-mir-155,Nasopharyngeal Neoplasms,1,0.9649340533046276
+PCACFMDA-no-leak,5,18,298,hsa-mir-155,Osteoarthritis,1,0.9381567827054708
+PCACFMDA-no-leak,5,18,318,hsa-mir-155,Polycythemia Vera,1,0.9347767280831158
+PCACFMDA-no-leak,5,18,336,hsa-mir-155,Renal Insufficiency,1,0.5658803473312282
+PCACFMDA-no-leak,5,19,273,hsa-mir-208b,Myocarditis,1,0.051400560845094104
+PCACFMDA-no-leak,5,20,5,hsa-mir-103a,Adenocarcinoma,1,0.9252102122099132
+PCACFMDA-no-leak,5,20,92,hsa-mir-103a,Colorectal Neoplasms,1,0.9331090717367215
+PCACFMDA-no-leak,5,20,118,hsa-mir-103a,Endometrial Neoplasms,1,0.9490600862633929
+PCACFMDA-no-leak,5,20,352,hsa-mir-103a,Schizophrenia,1,0.8865463407703624
+PCACFMDA-no-leak,5,21,37,hsa-mir-106a,Autistic Disorder,1,0.9454695542650174
+PCACFMDA-no-leak,5,21,58,hsa-mir-106a,"Carcinoma, Hepatocellular",1,0.9672289129877841
+PCACFMDA-no-leak,5,21,90,hsa-mir-106a,Colon Neoplasms,1,0.3525976065220563
+PCACFMDA-no-leak,5,21,92,hsa-mir-106a,Colorectal Neoplasms,1,0.9464820251134188
+PCACFMDA-no-leak,5,21,168,hsa-mir-106a,Hepatitis B,1,0.8555922928983181
+PCACFMDA-no-leak,5,22,49,hsa-mir-10b,Breast Neoplasms,1,0.90571113722549
+PCACFMDA-no-leak,5,22,62,hsa-mir-10b,"Carcinoma, Renal Cell",1,0.8547811117664272
+PCACFMDA-no-leak,5,22,119,hsa-mir-10b,Endometriosis,1,0.8880870170708728
+PCACFMDA-no-leak,5,22,131,hsa-mir-10b,"Fatty Liver, Non-Alcoholic",1,0.15464665411893466
+PCACFMDA-no-leak,5,22,146,hsa-mir-10b,Glioma,1,0.9029065701961038
+PCACFMDA-no-leak,5,22,162,hsa-mir-10b,Heart Failure,1,0.8953135183413633
+PCACFMDA-no-leak,5,22,235,hsa-mir-10b,Lung Neoplasms,1,0.8445512975136418
+PCACFMDA-no-leak,5,22,270,hsa-mir-10b,Myocardial Infarction,1,0.8884017249184626
+PCACFMDA-no-leak,5,22,363,hsa-mir-10b,Stomach Neoplasms,1,0.796357640130484
+PCACFMDA-no-leak,5,23,32,hsa-mir-126,Asthma,1,0.9098046318246266
+PCACFMDA-no-leak,5,23,60,hsa-mir-126,"Carcinoma, Non-Small-Cell Lung",1,0.7694845341712644
+PCACFMDA-no-leak,5,23,89,hsa-mir-126,"Colitis, Ulcerative",1,0.9155297761108665
+PCACFMDA-no-leak,5,23,94,hsa-mir-126,Coronary Artery Disease,1,0.9192541501143641
+PCACFMDA-no-leak,5,23,125,hsa-mir-126,Esophageal Neoplasms,1,0.9276939921364327
+PCACFMDA-no-leak,5,23,162,hsa-mir-126,Heart Failure,1,0.905854945288789
+PCACFMDA-no-leak,5,23,172,hsa-mir-126,"Hepatitis, Chronic",1,0.9094462316412426
+PCACFMDA-no-leak,5,23,201,hsa-mir-126,Kidney Diseases,1,0.49119233767305687
+PCACFMDA-no-leak,5,23,319,hsa-mir-126,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,1,0.7106735780332463
+PCACFMDA-no-leak,5,23,363,hsa-mir-126,Stomach Neoplasms,1,0.9169087493860658
+PCACFMDA-no-leak,5,23,369,hsa-mir-126,Thyroid Neoplasms,1,0.989091385240876
+PCACFMDA-no-leak,5,24,10,hsa-mir-135a,Adrenocortical Carcinoma,1,0.9075358633575178
+PCACFMDA-no-leak,5,24,123,hsa-mir-135a,Ependymoma,1,0.24324918151433175
+PCACFMDA-no-leak,5,25,261,hsa-mir-151a,"Muscular Disorders, Atrophic",1,0.9031515679024159
+PCACFMDA-no-leak,5,26,91,hsa-mir-152,Colonic Neoplasms,1,0.8261375040327764
+PCACFMDA-no-leak,5,26,92,hsa-mir-152,Colorectal Neoplasms,1,0.8760346440647847
+PCACFMDA-no-leak,5,26,141,hsa-mir-152,Gastrointestinal Neoplasms,1,0.4905908967444063
+PCACFMDA-no-leak,5,26,146,hsa-mir-152,Glioma,1,0.8012952153397055
+PCACFMDA-no-leak,5,26,303,hsa-mir-152,Ovarian Neoplasms,1,0.8365645203318556
+PCACFMDA-no-leak,5,26,322,hsa-mir-152,Pre-Eclampsia,1,0.5785805755965098
+PCACFMDA-no-leak,5,27,7,hsa-mir-17,Adenoviridae Infections,1,0.912711638924336
+PCACFMDA-no-leak,5,27,53,hsa-mir-17,"Carcinoma, Basal Cell",1,0.9428103387009621
+PCACFMDA-no-leak,5,27,58,hsa-mir-17,"Carcinoma, Hepatocellular",1,0.9832195354003557
+PCACFMDA-no-leak,5,27,92,hsa-mir-17,Colorectal Neoplasms,1,0.9519385014773196
+PCACFMDA-no-leak,5,27,119,hsa-mir-17,Endometriosis,1,0.8940937281238583
+PCACFMDA-no-leak,5,27,306,hsa-mir-17,Pancreatic Neoplasms,1,0.9516069066299712
+PCACFMDA-no-leak,5,27,317,hsa-mir-17,Polycystic Kidney Diseases,1,0.9417064533355741
+PCACFMDA-no-leak,5,27,322,hsa-mir-17,Pre-Eclampsia,1,0.9467675436524302
+PCACFMDA-no-leak,5,28,64,hsa-mir-181b,"Carcinoma, Squamous Cell",1,0.943847803337543
+PCACFMDA-no-leak,5,28,92,hsa-mir-181b,Colorectal Neoplasms,1,0.9262732500465536
+PCACFMDA-no-leak,5,28,168,hsa-mir-181b,Hepatitis B,1,0.8887765356717638
+PCACFMDA-no-leak,5,28,215,hsa-mir-181b,"Leukemia, Lymphocytic, Chronic, B-Cell",1,0.973056978353652
+PCACFMDA-no-leak,5,28,218,hsa-mir-181b,"Leukemia, Myeloid, Acute",1,0.9686214618722937
+PCACFMDA-no-leak,5,28,226,hsa-mir-181b,Liver Cirrhosis,1,0.8336295905886859
+PCACFMDA-no-leak,5,28,281,hsa-mir-181b,Neoplasms,1,0.9425396460315628
+PCACFMDA-no-leak,5,28,284,hsa-mir-181b,"Neoplasms, Squamous Cell",1,0.9602657561800259
+PCACFMDA-no-leak,5,28,301,hsa-mir-181b,Osteosarcoma,1,0.9698871301608035
+PCACFMDA-no-leak,5,28,327,hsa-mir-181b,Prostatic Neoplasms,1,0.9298461832231371
+PCACFMDA-no-leak,5,28,376,hsa-mir-181b,Urinary Bladder Neoplasms,1,0.9352187828357329
+PCACFMDA-no-leak,5,29,5,hsa-mir-182,Adenocarcinoma,1,0.9913868031054862
+PCACFMDA-no-leak,5,29,52,hsa-mir-182,Carcinoma,1,0.9803877596989818
+PCACFMDA-no-leak,5,29,212,hsa-mir-182,"Leukemia, Biphenotypic, Acute",1,0.3943184011212429
+PCACFMDA-no-leak,5,29,305,hsa-mir-182,Pain,1,0.7133437027287293
+PCACFMDA-no-leak,5,30,49,hsa-mir-183,Breast Neoplasms,1,0.9184090884669553
+PCACFMDA-no-leak,5,30,55,hsa-mir-183,"Carcinoma, Ehrlich Tumor",1,0.7673693771934879
+PCACFMDA-no-leak,5,30,163,hsa-mir-183,"Helplessness, Learned",1,0.3640768664049086
+PCACFMDA-no-leak,5,30,251,hsa-mir-183,Medulloblastoma,1,0.9587777425753226
+PCACFMDA-no-leak,5,30,252,hsa-mir-183,Melanoma,1,0.9584105221749374
+PCACFMDA-no-leak,5,31,363,hsa-mir-191,Stomach Neoplasms,1,0.8728552792821864
+PCACFMDA-no-leak,5,32,52,hsa-mir-192,Carcinoma,1,0.9123348425945319
+PCACFMDA-no-leak,5,32,91,hsa-mir-192,Colonic Neoplasms,1,0.9227164454487744
+PCACFMDA-no-leak,5,32,112,hsa-mir-192,Drug-Induced Liver Injury,1,0.039972208722878357
+PCACFMDA-no-leak,5,32,134,hsa-mir-192,Fibrosis,1,0.2070417092852677
+PCACFMDA-no-leak,5,32,204,hsa-mir-192,Kidney Neoplasms,1,0.3728075941390547
+PCACFMDA-no-leak,5,32,376,hsa-mir-192,Urinary Bladder Neoplasms,1,0.9205272947051986
+PCACFMDA-no-leak,5,33,122,hsa-mir-193b,Eosinophilic Esophagitis,1,0.7396838377987751
+PCACFMDA-no-leak,5,33,158,hsa-mir-193b,Head and Neck Neoplasms,1,0.9540609229885916
+PCACFMDA-no-leak,5,33,240,hsa-mir-193b,"Lymphoma, B-Cell",1,0.6026208826637762
+PCACFMDA-no-leak,5,33,278,hsa-mir-193b,Myotonic Dystrophy,1,0.5675280296093569
+PCACFMDA-no-leak,5,34,92,hsa-mir-194,Colorectal Neoplasms,1,0.9297289529682193
+PCACFMDA-no-leak,5,34,259,hsa-mir-194,Multiple Myeloma,1,0.46887741316478165
+PCACFMDA-no-leak,5,34,337,hsa-mir-194,Reperfusion Injury,1,0.24325419539046023
+PCACFMDA-no-leak,5,35,15,hsa-mir-195,Alzheimer Disease,1,0.8455957110035882
+PCACFMDA-no-leak,5,35,27,hsa-mir-195,Aortic Valve Stenosis,1,0.5254106626144901
+PCACFMDA-no-leak,5,35,62,hsa-mir-195,"Carcinoma, Renal Cell",1,0.9006058066461936
+PCACFMDA-no-leak,5,35,64,hsa-mir-195,"Carcinoma, Squamous Cell",1,0.9408439446127166
+PCACFMDA-no-leak,5,35,92,hsa-mir-195,Colorectal Neoplasms,1,0.8945565608198958
+PCACFMDA-no-leak,5,35,158,hsa-mir-195,Head and Neck Neoplasms,1,0.9663002030095064
+PCACFMDA-no-leak,5,35,252,hsa-mir-195,Melanoma,1,0.8667372777801489
+PCACFMDA-no-leak,5,35,327,hsa-mir-195,Prostatic Neoplasms,1,0.9284408639000554
+PCACFMDA-no-leak,5,35,363,hsa-mir-195,Stomach Neoplasms,1,0.8807788924241735
+PCACFMDA-no-leak,5,35,370,hsa-mir-195,Tongue Neoplasms,1,0.15809976860331118
+PCACFMDA-no-leak,5,36,107,hsa-mir-200a,Diabetic Nephropathies,1,0.8016565180600935
+PCACFMDA-no-leak,5,36,163,hsa-mir-200a,"Helplessness, Learned",1,0.473966780211419
+PCACFMDA-no-leak,5,36,231,hsa-mir-200a,Liver Neoplasms,1,0.8727622362958807
+PCACFMDA-no-leak,5,36,253,hsa-mir-200a,Meningioma,1,0.5703491474720983
+PCACFMDA-no-leak,5,36,306,hsa-mir-200a,Pancreatic Neoplasms,1,0.9103996319312254
+PCACFMDA-no-leak,5,36,363,hsa-mir-200a,Stomach Neoplasms,1,0.873265616006016
+PCACFMDA-no-leak,5,37,5,hsa-mir-200b,Adenocarcinoma,1,0.9853518143820317
+PCACFMDA-no-leak,5,37,107,hsa-mir-200b,Diabetic Nephropathies,1,0.8717113950776288
+PCACFMDA-no-leak,5,37,119,hsa-mir-200b,Endometriosis,1,0.9495545249752271
+PCACFMDA-no-leak,5,37,141,hsa-mir-200b,Gastrointestinal Neoplasms,1,0.9588592679761868
+PCACFMDA-no-leak,5,37,236,hsa-mir-200b,"Lupus Erythematosus, Systemic",1,0.9455034796376643
+PCACFMDA-no-leak,5,38,5,hsa-mir-200c,Adenocarcinoma,1,0.9791177741698451
+PCACFMDA-no-leak,5,38,369,hsa-mir-200c,Thyroid Neoplasms,1,0.9890826082022351
+PCACFMDA-no-leak,5,39,122,hsa-mir-203,Eosinophilic Esophagitis,1,0.9321993680754329
+PCACFMDA-no-leak,5,39,251,hsa-mir-203,Medulloblastoma,1,0.8925588255769794
+PCACFMDA-no-leak,5,39,377,hsa-mir-203,Uterine Cervical Neoplasms,1,0.921408141244608
+PCACFMDA-no-leak,5,40,62,hsa-mir-204,"Carcinoma, Renal Cell",1,0.8584755731057453
+PCACFMDA-no-leak,5,40,158,hsa-mir-204,Head and Neck Neoplasms,1,0.9234554789140502
+PCACFMDA-no-leak,5,40,327,hsa-mir-204,Prostatic Neoplasms,1,0.8951901751506254
+PCACFMDA-no-leak,5,40,363,hsa-mir-204,Stomach Neoplasms,1,0.880695179552121
+PCACFMDA-no-leak,5,41,60,hsa-mir-205,"Carcinoma, Non-Small-Cell Lung",1,0.8096584331176883
+PCACFMDA-no-leak,5,41,256,hsa-mir-205,Mouth Neoplasms,1,0.9043862741593952
+PCACFMDA-no-leak,5,42,19,hsa-mir-20a,"Angina, Unstable",1,0.032778550520964095
+PCACFMDA-no-leak,5,42,21,hsa-mir-20a,Antiphospholipid Syndrome,1,0.10182163947034811
+PCACFMDA-no-leak,5,42,39,hsa-mir-20a,Azoospermia,1,0.9434348253672985
+PCACFMDA-no-leak,5,42,50,hsa-mir-20a,Burkitt Lymphoma,1,0.9295313823329392
+PCACFMDA-no-leak,5,42,146,hsa-mir-20a,Glioma,1,0.8469392768412274
+PCACFMDA-no-leak,5,42,166,hsa-mir-20a,Hematologic Neoplasms,1,0.9207586921151428
+PCACFMDA-no-leak,5,42,240,hsa-mir-20a,"Lymphoma, B-Cell",1,0.9304961940509201
+PCACFMDA-no-leak,5,42,281,hsa-mir-20a,Neoplasms,1,0.9000329675289108
+PCACFMDA-no-leak,5,42,301,hsa-mir-20a,Osteosarcoma,1,0.9560920117529855
+PCACFMDA-no-leak,5,42,303,hsa-mir-20a,Ovarian Neoplasms,1,0.9126905486437524
+PCACFMDA-no-leak,5,42,317,hsa-mir-20a,Polycystic Kidney Diseases,1,0.9338828017868009
+PCACFMDA-no-leak,5,42,322,hsa-mir-20a,Pre-Eclampsia,1,0.9261171453774846
+PCACFMDA-no-leak,5,42,373,hsa-mir-20a,Toxoplasmosis,1,0.8814110040008968
+PCACFMDA-no-leak,5,43,5,hsa-mir-210,Adenocarcinoma,1,0.974483833793628
+PCACFMDA-no-leak,5,43,92,hsa-mir-210,Colorectal Neoplasms,1,0.9030534564002375
+PCACFMDA-no-leak,5,43,190,hsa-mir-210,Inflammation,1,0.9186171115106209
+PCACFMDA-no-leak,5,43,197,hsa-mir-210,Ischemia,1,0.7734634481255627
+PCACFMDA-no-leak,5,43,198,hsa-mir-210,Ischemic Preconditioning,1,0.007711957107412229
+PCACFMDA-no-leak,5,43,306,hsa-mir-210,Pancreatic Neoplasms,1,0.9025521040460325
+PCACFMDA-no-leak,5,44,62,hsa-mir-215,"Carcinoma, Renal Cell",1,0.8806068584674296
+PCACFMDA-no-leak,5,44,259,hsa-mir-215,Multiple Myeloma,1,0.318543085129374
+PCACFMDA-no-leak,5,44,377,hsa-mir-215,Uterine Cervical Neoplasms,1,0.8354309587366977
+PCACFMDA-no-leak,5,45,14,hsa-mir-221,Alopecia,1,0.7374706527241662
+PCACFMDA-no-leak,5,45,32,hsa-mir-221,Asthma,1,0.8774637791111466
+PCACFMDA-no-leak,5,45,49,hsa-mir-221,Breast Neoplasms,1,0.8272756101010424
+PCACFMDA-no-leak,5,45,91,hsa-mir-221,Colonic Neoplasms,1,0.8335211130878257
+PCACFMDA-no-leak,5,45,92,hsa-mir-221,Colorectal Neoplasms,1,0.8562154970546386
+PCACFMDA-no-leak,5,45,121,hsa-mir-221,"Endothelium, Vascular",1,0.28519342656443475
+PCACFMDA-no-leak,5,45,230,hsa-mir-221,Liver Failure,1,0.8667344417722814
+PCACFMDA-no-leak,5,45,235,hsa-mir-221,Lung Neoplasms,1,0.7828517164091064
+PCACFMDA-no-leak,5,45,252,hsa-mir-221,Melanoma,1,0.892188498646319
+PCACFMDA-no-leak,5,45,281,hsa-mir-221,Neoplasms,1,0.8363776377506086
+PCACFMDA-no-leak,5,45,306,hsa-mir-221,Pancreatic Neoplasms,1,0.8186969439586698
+PCACFMDA-no-leak,5,45,308,hsa-mir-221,Papilary thyroid carcinoma,1,0.7092122156024651
+PCACFMDA-no-leak,5,45,318,hsa-mir-221,Polycythemia Vera,1,0.9043841145077137
+PCACFMDA-no-leak,5,45,327,hsa-mir-221,Prostatic Neoplasms,1,0.8848335424507184
+PCACFMDA-no-leak,5,45,369,hsa-mir-221,Thyroid Neoplasms,1,0.9815833603514796
+PCACFMDA-no-leak,5,45,376,hsa-mir-221,Urinary Bladder Neoplasms,1,0.8333357693066854
+PCACFMDA-no-leak,5,45,377,hsa-mir-221,Uterine Cervical Neoplasms,1,0.870685570042946
+PCACFMDA-no-leak,5,46,58,hsa-mir-223,"Carcinoma, Hepatocellular",1,0.9487831933835252
+PCACFMDA-no-leak,5,46,91,hsa-mir-223,Colonic Neoplasms,1,0.9508753592259406
+PCACFMDA-no-leak,5,46,231,hsa-mir-223,Liver Neoplasms,1,0.9325340961275135
+PCACFMDA-no-leak,5,46,261,hsa-mir-223,"Muscular Disorders, Atrophic",1,0.9626228560932419
+PCACFMDA-no-leak,5,46,301,hsa-mir-223,Osteosarcoma,1,0.9620279084773691
+PCACFMDA-no-leak,5,46,320,hsa-mir-223,Precursor Cell Lymphoblastic Leukemia-Lymphoma,1,0.9262184830987581
+PCACFMDA-no-leak,5,46,327,hsa-mir-223,Prostatic Neoplasms,1,0.9554168042799476
+PCACFMDA-no-leak,5,47,58,hsa-mir-25,"Carcinoma, Hepatocellular",1,0.9225392453485897
+PCACFMDA-no-leak,5,47,81,hsa-mir-25,Cholangiocarcinoma,1,0.6568441746291573
+PCACFMDA-no-leak,5,48,5,hsa-mir-26b,Adenocarcinoma,1,0.8823264910214716
+PCACFMDA-no-leak,5,48,62,hsa-mir-26b,"Carcinoma, Renal Cell",1,0.9074148468066883
+PCACFMDA-no-leak,5,48,115,hsa-mir-26b,Eclampsia,1,0.26637337818546686
+PCACFMDA-no-leak,5,48,158,hsa-mir-26b,Head and Neck Neoplasms,1,0.94721281607212
+PCACFMDA-no-leak,5,49,252,hsa-mir-31,Melanoma,1,0.9177865212278576
+PCACFMDA-no-leak,5,49,256,hsa-mir-31,Mouth Neoplasms,1,0.9116035583105194
+PCACFMDA-no-leak,5,49,333,hsa-mir-31,Pulmonary Fibrosis,1,0.008889094244440371
+PCACFMDA-no-leak,5,49,354,hsa-mir-31,"Scleroderma, Systemic",1,0.7523110121526052
+PCACFMDA-no-leak,5,50,5,hsa-mir-34b,Adenocarcinoma,1,0.9442755841607567
+PCACFMDA-no-leak,5,50,125,hsa-mir-34b,Esophageal Neoplasms,1,0.8716689809229221
+PCACFMDA-no-leak,5,50,181,hsa-mir-34b,Huntington Disease,1,0.3657720390476578
+PCACFMDA-no-leak,5,50,220,hsa-mir-34b,"Leukemia, Promyelocytic, Acute",1,0.455449800963648
+PCACFMDA-no-leak,5,50,235,hsa-mir-34b,Lung Neoplasms,1,0.8693733583193248
+PCACFMDA-no-leak,5,50,278,hsa-mir-34b,Myotonic Dystrophy,1,0.7299032038705784
+PCACFMDA-no-leak,5,50,280,hsa-mir-34b,Nasopharyngeal Neoplasms,1,0.9266289877076989
+PCACFMDA-no-leak,5,50,345,hsa-mir-34b,Sarcoma,1,0.13273303596189362
+PCACFMDA-no-leak,5,50,376,hsa-mir-34b,Urinary Bladder Neoplasms,1,0.8480405537890281
+PCACFMDA-no-leak,5,51,39,hsa-mir-429,Azoospermia,1,0.23207231499778197
+PCACFMDA-no-leak,5,51,49,hsa-mir-429,Breast Neoplasms,1,0.8802858757794906
+PCACFMDA-no-leak,5,51,118,hsa-mir-429,Endometrial Neoplasms,1,0.8968714027413432
+PCACFMDA-no-leak,5,51,162,hsa-mir-429,Heart Failure,1,0.9015785477692075
+PCACFMDA-no-leak,5,51,163,hsa-mir-429,"Helplessness, Learned",1,0.094836668696526
+PCACFMDA-no-leak,5,51,236,hsa-mir-429,"Lupus Erythematosus, Systemic",1,0.5
+PCACFMDA-no-leak,5,51,281,hsa-mir-429,Neoplasms,1,0.9046935172160887
+PCACFMDA-no-leak,5,51,285,hsa-mir-429,Nephrosclerosis,1,0.24209019991223782
+PCACFMDA-no-leak,5,52,10,hsa-mir-449a,Adrenocortical Carcinoma,1,0.8725624731417159
+PCACFMDA-no-leak,5,52,91,hsa-mir-449a,Colonic Neoplasms,1,0.7789361704469097
+PCACFMDA-no-leak,5,54,58,hsa-mir-92a,"Carcinoma, Hepatocellular",1,0.9046624468394172
+PCACFMDA-no-leak,5,54,144,hsa-mir-92a,Glioblastoma,1,0.925299213819118
+PCACFMDA-no-leak,5,54,179,hsa-mir-92a,Hodgkin Disease,1,0.9546121124930671
+PCACFMDA-no-leak,5,54,211,hsa-mir-92a,"Leukemia, B-Cell",1,0.9382546424666923
+PCACFMDA-no-leak,5,54,235,hsa-mir-92a,Lung Neoplasms,1,0.9346420659854472
+PCACFMDA-no-leak,5,54,240,hsa-mir-92a,"Lymphoma, B-Cell",1,0.9479369156659869
+PCACFMDA-no-leak,5,54,267,hsa-mir-92a,Mycosis Fungoides,1,0.6049074709710931
+PCACFMDA-no-leak,5,54,284,hsa-mir-92a,"Neoplasms, Squamous Cell",1,0.9477350716476373
+PCACFMDA-no-leak,5,54,369,hsa-mir-92a,Thyroid Neoplasms,1,0.9781719486648908
+PCACFMDA-no-leak,5,54,376,hsa-mir-92a,Urinary Bladder Neoplasms,1,0.8915177642909218
+PCACFMDA-no-leak,5,55,235,hsa-mir-93,Lung Neoplasms,1,0.8950137999062732
+PCACFMDA-no-leak,5,55,374,hsa-mir-93,Trophoblasts,1,0.5
+PCACFMDA-no-leak,5,56,37,hsa-mir-95,Autistic Disorder,1,0.6260412220901103
+PCACFMDA-no-leak,5,56,92,hsa-mir-95,Colorectal Neoplasms,1,0.8979623755772353
+PCACFMDA-no-leak,5,57,58,hsa-mir-99b,"Carcinoma, Hepatocellular",1,0.9324681962805224
+PCACFMDA-no-leak,5,57,62,hsa-mir-99b,"Carcinoma, Renal Cell",1,0.847805405747654
+PCACFMDA-no-leak,5,57,119,hsa-mir-99b,Endometriosis,1,0.8585023320531016
+PCACFMDA-no-leak,5,57,327,hsa-mir-99b,Prostatic Neoplasms,1,0.9084137108071034
+PCACFMDA-no-leak,5,57,344,hsa-mir-99b,Salivary Gland Neoplasms,1,0.2593887527550494
+PCACFMDA-no-leak,5,58,49,hsa-let-7e,Breast Neoplasms,1,0.8824890577545044
+PCACFMDA-no-leak,5,58,58,hsa-let-7e,"Carcinoma, Hepatocellular",1,0.9087970083111431
+PCACFMDA-no-leak,5,58,91,hsa-let-7e,Colonic Neoplasms,1,0.9376659606973823
+PCACFMDA-no-leak,5,58,96,hsa-let-7e,Crohn Disease,1,0.8194250701169425
+PCACFMDA-no-leak,5,58,158,hsa-let-7e,Head and Neck Neoplasms,1,0.9841277688079189
+PCACFMDA-no-leak,5,58,190,hsa-let-7e,Inflammation,1,0.9643851265850204
+PCACFMDA-no-leak,5,58,234,hsa-let-7e,"Lung Diseases, Interstitial",1,0.40742532545948995
+PCACFMDA-no-leak,5,58,235,hsa-let-7e,Lung Neoplasms,1,0.9201845733564661
+PCACFMDA-no-leak,5,58,238,hsa-let-7e,Lupus Vulgaris,1,0.8547699163001696
+PCACFMDA-no-leak,5,58,252,hsa-let-7e,Melanoma,1,0.9295925512202646
+PCACFMDA-no-leak,5,59,62,hsa-mir-101,"Carcinoma, Renal Cell",1,0.9064409741978992
+PCACFMDA-no-leak,5,59,235,hsa-mir-101,Lung Neoplasms,1,0.9025068477663876
+PCACFMDA-no-leak,5,59,236,hsa-mir-101,"Lupus Erythematosus, Systemic",1,0.7993676835132993
+PCACFMDA-no-leak,5,59,314,hsa-mir-101,Pheochromocytoma,1,0.06947860163087619
+PCACFMDA-no-leak,5,59,364,hsa-mir-101,Stomach Neoplasms ,1,0.18554534300369604
+PCACFMDA-no-leak,5,59,376,hsa-mir-101,Urinary Bladder Neoplasms,1,0.9136312936143798
+PCACFMDA-no-leak,5,61,7,hsa-mir-1184,Adenoviridae Infections,1,0.013587862065478552
+PCACFMDA-no-leak,5,64,7,hsa-mir-125b,Adenoviridae Infections,1,0.9480753496856287
+PCACFMDA-no-leak,5,64,10,hsa-mir-125b,Adrenocortical Carcinoma,1,0.9720019682225334
+PCACFMDA-no-leak,5,64,14,hsa-mir-125b,Alopecia,1,0.71393412407585
+PCACFMDA-no-leak,5,64,63,hsa-mir-125b,"Carcinoma, Small Cell",1,0.9435719747698393
+PCACFMDA-no-leak,5,64,64,hsa-mir-125b,"Carcinoma, Squamous Cell",1,0.9363054301613254
+PCACFMDA-no-leak,5,64,102,hsa-mir-125b,"Dermatitis, Atopic",1,0.35513303367301113
+PCACFMDA-no-leak,5,64,118,hsa-mir-125b,Endometrial Neoplasms,1,0.9714881801455372
+PCACFMDA-no-leak,5,64,119,hsa-mir-125b,Endometriosis,1,0.936187180398414
+PCACFMDA-no-leak,5,64,158,hsa-mir-125b,Head and Neck Neoplasms,1,0.9792863604481711
+PCACFMDA-no-leak,5,64,205,hsa-mir-125b,Laryngeal Neoplasms,1,0.9648194697183906
+PCACFMDA-no-leak,5,64,217,hsa-mir-125b,"Leukemia, Myeloid",1,0.9310250767385734
+PCACFMDA-no-leak,5,64,234,hsa-mir-125b,"Lung Diseases, Interstitial",1,0.8962864404247899
+PCACFMDA-no-leak,5,64,236,hsa-mir-125b,"Lupus Erythematosus, Systemic",1,0.9223571154041162
+PCACFMDA-no-leak,5,64,247,hsa-mir-125b,"Lymphoma, T-Cell",1,0.9168995444061019
+PCACFMDA-no-leak,5,64,369,hsa-mir-125b,Thyroid Neoplasms,1,0.9908893671804112
+PCACFMDA-no-leak,5,64,376,hsa-mir-125b,Urinary Bladder Neoplasms,1,0.9046668222536266
+PCACFMDA-no-leak,5,67,49,hsa-mir-146b,Breast Neoplasms,1,0.8907573361009343
+PCACFMDA-no-leak,5,67,118,hsa-mir-146b,Endometrial Neoplasms,1,0.9835921492490904
+PCACFMDA-no-leak,5,67,146,hsa-mir-146b,Glioma,1,0.9505615180483054
+PCACFMDA-no-leak,5,67,215,hsa-mir-146b,"Leukemia, Lymphocytic, Chronic, B-Cell",1,0.9688308035112387
+PCACFMDA-no-leak,5,67,295,hsa-mir-146b,Obesity,1,0.7382916733314019
+PCACFMDA-no-leak,5,67,329,hsa-mir-146b,Psoriasis,1,0.8502901837730311
+PCACFMDA-no-leak,5,67,358,hsa-mir-146b,Sjogren's Syndrome,1,0.19686792199079087
+PCACFMDA-no-leak,5,68,32,hsa-mir-148a,Asthma,1,0.7716509656798874
+PCACFMDA-no-leak,5,68,49,hsa-mir-148a,Breast Neoplasms,1,0.8891875178272645
+PCACFMDA-no-leak,5,68,58,hsa-mir-148a,"Carcinoma, Hepatocellular",1,0.9046942449779566
+PCACFMDA-no-leak,5,68,118,hsa-mir-148a,Endometrial Neoplasms,1,0.9729194790078273
+PCACFMDA-no-leak,5,68,139,hsa-mir-148a,Gastric Neoplasms,1,0.49211288871999653
+PCACFMDA-no-leak,5,68,144,hsa-mir-148a,Glioblastoma,1,0.9367362155385266
+PCACFMDA-no-leak,5,68,154,hsa-mir-148a,"Hand, Foot and Mouth Disease",1,0.6352706838261629
+PCACFMDA-no-leak,5,68,235,hsa-mir-148a,Lung Neoplasms,1,0.9126757180229297
+PCACFMDA-no-leak,5,69,37,hsa-mir-148b,Autistic Disorder,1,0.7617468881283959
+PCACFMDA-no-leak,5,69,363,hsa-mir-148b,Stomach Neoplasms,1,0.8318937429058447
+PCACFMDA-no-leak,5,70,31,hsa-mir-18a,"Arthritis, Rheumatoid",1,0.7988932658795086
+PCACFMDA-no-leak,5,70,49,hsa-mir-18a,Breast Neoplasms,1,0.8939925318109733
+PCACFMDA-no-leak,5,70,50,hsa-mir-18a,Burkitt Lymphoma,1,0.8932889354561295
+PCACFMDA-no-leak,5,70,92,hsa-mir-18a,Colorectal Neoplasms,1,0.7924370060449552
+PCACFMDA-no-leak,5,70,146,hsa-mir-18a,Glioma,1,0.8728124625405832
+PCACFMDA-no-leak,5,70,165,hsa-mir-18a,Hemangiosarcoma,1,0.7652500637138068
+PCACFMDA-no-leak,5,70,166,hsa-mir-18a,Hematologic Neoplasms,1,0.8599653165897304
+PCACFMDA-no-leak,5,70,168,hsa-mir-18a,Hepatitis B,1,0.8298587416910534
+PCACFMDA-no-leak,5,70,239,hsa-mir-18a,Lymphoma,1,0.9675370813092958
+PCACFMDA-no-leak,5,70,251,hsa-mir-18a,Medulloblastoma,1,0.8320522397466994
+PCACFMDA-no-leak,5,70,379,hsa-mir-18a,Vascular Diseases,1,0.8597443922401061
+PCACFMDA-no-leak,5,71,92,hsa-mir-18b,Colorectal Neoplasms,1,0.8831423518500042
+PCACFMDA-no-leak,5,71,363,hsa-mir-18b,Stomach Neoplasms,1,0.9022924050262179
+PCACFMDA-no-leak,5,72,144,hsa-mir-196b,Glioblastoma,1,0.8620988132312302
+PCACFMDA-no-leak,5,72,146,hsa-mir-196b,Glioma,1,0.8366039889992938
+PCACFMDA-no-leak,5,72,215,hsa-mir-196b,"Leukemia, Lymphocytic, Chronic, B-Cell",1,0.8490143803442719
+PCACFMDA-no-leak,5,74,35,hsa-mir-19b,Atrial Fibrillation,1,0.9118453782168874
+PCACFMDA-no-leak,5,74,92,hsa-mir-19b,Colorectal Neoplasms,1,0.7724860893367028
+PCACFMDA-no-leak,5,74,211,hsa-mir-19b,"Leukemia, B-Cell",1,0.9564456826748018
+PCACFMDA-no-leak,5,74,217,hsa-mir-19b,"Leukemia, Myeloid",1,0.954715024021242
+PCACFMDA-no-leak,5,74,236,hsa-mir-19b,"Lupus Erythematosus, Systemic",1,0.8738970451481108
+PCACFMDA-no-leak,5,75,7,hsa-mir-219,Adenoviridae Infections,1,0.7978618174409422
+PCACFMDA-no-leak,5,75,58,hsa-mir-219,"Carcinoma, Hepatocellular",1,0.9276939065382666
+PCACFMDA-no-leak,5,75,62,hsa-mir-219,"Carcinoma, Renal Cell",1,0.8615450794036
+PCACFMDA-no-leak,5,75,235,hsa-mir-219,Lung Neoplasms,1,0.8333987526510714
+PCACFMDA-no-leak,5,75,287,hsa-mir-219,Nervous System Diseases,1,0.03899706652078462
+PCACFMDA-no-leak,5,76,60,hsa-mir-27a,"Carcinoma, Non-Small-Cell Lung",1,0.8462744295869791
+PCACFMDA-no-leak,5,76,118,hsa-mir-27a,Endometrial Neoplasms,1,0.9082634540715292
+PCACFMDA-no-leak,5,76,327,hsa-mir-27a,Prostatic Neoplasms,1,0.9075066942254542
+PCACFMDA-no-leak,5,76,363,hsa-mir-27a,Stomach Neoplasms,1,0.9147894961368803
+PCACFMDA-no-leak,5,77,49,hsa-mir-27b,Breast Neoplasms,1,0.8355066118656439
+PCACFMDA-no-leak,5,77,68,hsa-mir-27b,"Cardiomyopathy, Hypertrophic",1,0.5590545266198003
+PCACFMDA-no-leak,5,77,144,hsa-mir-27b,Glioblastoma,1,0.9192923255265325
+PCACFMDA-no-leak,5,77,289,hsa-mir-27b,Neuroblastoma,1,0.9488334985635755
+PCACFMDA-no-leak,5,77,298,hsa-mir-27b,Osteoarthritis,1,0.4810254292222135
+PCACFMDA-no-leak,5,78,10,hsa-mir-30a,Adrenocortical Carcinoma,1,0.9634582004004532
+PCACFMDA-no-leak,5,78,35,hsa-mir-30a,Atrial Fibrillation,1,0.8476517309333289
+PCACFMDA-no-leak,5,78,60,hsa-mir-30a,"Carcinoma, Non-Small-Cell Lung",1,0.731914984751761
+PCACFMDA-no-leak,5,79,49,hsa-mir-30b,Breast Neoplasms,1,0.7905921394705424
+PCACFMDA-no-leak,5,79,170,hsa-mir-30b,Hepatitis C,1,0.9602989878546276
+PCACFMDA-no-leak,5,79,197,hsa-mir-30b,Ischemia,1,0.6175812095770716
+PCACFMDA-no-leak,5,79,363,hsa-mir-30b,Stomach Neoplasms,1,0.8152780823845764
+PCACFMDA-no-leak,5,79,378,hsa-mir-30b,Vascular Calcification,1,0.11895091914990481
+PCACFMDA-no-leak,5,80,58,hsa-mir-30c,"Carcinoma, Hepatocellular",1,0.916288883799767
+PCACFMDA-no-leak,5,80,162,hsa-mir-30c,Heart Failure,1,0.919161269717586
+PCACFMDA-no-leak,5,80,170,hsa-mir-30c,Hepatitis C,1,0.9365104408489058
+PCACFMDA-no-leak,5,82,7,hsa-mir-324,Adenoviridae Infections,1,0.7315377502627628
+PCACFMDA-no-leak,5,83,7,hsa-mir-338,Adenoviridae Infections,1,0.7971852339688571
+PCACFMDA-no-leak,5,83,92,hsa-mir-338,Colorectal Neoplasms,1,0.9365881959108107
+PCACFMDA-no-leak,5,83,235,hsa-mir-338,Lung Neoplasms,1,0.8199415292227147
+PCACFMDA-no-leak,5,83,284,hsa-mir-338,"Neoplasms, Squamous Cell",1,0.4072302093948
+PCACFMDA-no-leak,5,83,290,hsa-mir-338,Neurodegenerative Diseases,1,0.16657751981087493
+PCACFMDA-no-leak,5,83,303,hsa-mir-338,Ovarian Neoplasms,1,0.9153056970362504
+PCACFMDA-no-leak,5,85,92,hsa-mir-342,Colorectal Neoplasms,1,0.9090277324209124
+PCACFMDA-no-leak,5,85,144,hsa-mir-342,Glioblastoma,1,0.9272027846846368
+PCACFMDA-no-leak,5,85,218,hsa-mir-342,"Leukemia, Myeloid, Acute",1,0.8966232512359683
+PCACFMDA-no-leak,5,85,259,hsa-mir-342,Multiple Myeloma,1,0.7104102793355984
+PCACFMDA-no-leak,5,86,239,hsa-mir-345,Lymphoma,1,0.6985956981292737
+PCACFMDA-no-leak,5,87,64,hsa-mir-34a,"Carcinoma, Squamous Cell",1,0.83721672778091
+PCACFMDA-no-leak,5,87,69,hsa-mir-34a,Cardiovascular Diseases,1,0.3832377946501258
+PCACFMDA-no-leak,5,87,85,hsa-mir-34a,Choriocarcinoma,1,0.9054002034137444
+PCACFMDA-no-leak,5,87,144,hsa-mir-34a,Glioblastoma,1,0.854346156479051
+PCACFMDA-no-leak,5,87,205,hsa-mir-34a,Laryngeal Neoplasms,1,0.9189256927354227
+PCACFMDA-no-leak,5,87,220,hsa-mir-34a,"Leukemia, Promyelocytic, Acute",1,0.9176243383644097
+PCACFMDA-no-leak,5,87,235,hsa-mir-34a,Lung Neoplasms,1,0.7857817401760534
+PCACFMDA-no-leak,5,87,240,hsa-mir-34a,"Lymphoma, B-Cell",1,0.871837800583676
+PCACFMDA-no-leak,5,87,251,hsa-mir-34a,Medulloblastoma,1,0.8118780958956118
+PCACFMDA-no-leak,5,87,261,hsa-mir-34a,"Muscular Disorders, Atrophic",1,0.7948850194545772
+PCACFMDA-no-leak,5,87,270,hsa-mir-34a,Myocardial Infarction,1,0.9431379913241978
+PCACFMDA-no-leak,5,87,284,hsa-mir-34a,"Neoplasms, Squamous Cell",1,0.9376352923504889
+PCACFMDA-no-leak,5,88,154,hsa-mir-362,"Hand, Foot and Mouth Disease",1,0.1631518529600847
+PCACFMDA-no-leak,5,88,365,hsa-mir-362,Stroke,1,0.18306248281389526
+PCACFMDA-no-leak,5,89,189,hsa-mir-374b,"Infertility, Male",1,0.20796037654489
+PCACFMDA-no-leak,5,89,363,hsa-mir-374b,Stomach Neoplasms,1,0.39309411290310786
+PCACFMDA-no-leak,5,90,281,hsa-mir-378a,Neoplasms,1,0.9140873492251973
+PCACFMDA-no-leak,5,90,284,hsa-mir-378a,"Neoplasms, Squamous Cell",1,0.8639428810738305
+PCACFMDA-no-leak,5,90,329,hsa-mir-378a,Psoriasis,1,0.6188666563347641
+PCACFMDA-no-leak,5,91,58,hsa-mir-421,"Carcinoma, Hepatocellular",1,0.9397334713459102
+PCACFMDA-no-leak,5,92,7,hsa-mir-433,Adenoviridae Infections,1,0.7297453014663208
+PCACFMDA-no-leak,5,92,83,hsa-mir-433,Chondrodysplasia Punctata,1,0.01143627131453757
+PCACFMDA-no-leak,5,93,125,hsa-mir-452,Esophageal Neoplasms,1,0.8523147866243027
+PCACFMDA-no-leak,5,94,92,hsa-mir-454,Colorectal Neoplasms,1,0.8421812895025786
+PCACFMDA-no-leak,5,103,7,hsa-mir-650,Adenoviridae Infections,1,0.6994590925543651
+PCACFMDA-no-leak,5,105,60,hsa-mir-7,"Carcinoma, Non-Small-Cell Lung",1,0.8897445117589713
+PCACFMDA-no-leak,5,105,62,hsa-mir-7,"Carcinoma, Renal Cell",1,0.9304518918167723
+PCACFMDA-no-leak,5,105,144,hsa-mir-7,Glioblastoma,1,0.9449321994473154
+PCACFMDA-no-leak,5,105,158,hsa-mir-7,Head and Neck Neoplasms,1,0.9750546032004567
+PCACFMDA-no-leak,5,105,309,hsa-mir-7,Parkinson Disease,1,0.9292000319897393
+PCACFMDA-no-leak,5,105,352,hsa-mir-7,Schizophrenia,1,0.9537415336079188
+PCACFMDA-no-leak,5,105,369,hsa-mir-7,Thyroid Neoplasms,1,0.9803169059114681
+PCACFMDA-no-leak,5,106,363,hsa-mir-744,Stomach Neoplasms,1,0.534359897643997
+PCACFMDA-no-leak,5,107,43,hsa-mir-942,Biliary Tract Neoplasms,1,0.07018649788700372
+PCACFMDA-no-leak,5,108,58,hsa-mir-100,"Carcinoma, Hepatocellular",1,0.9066179580536213
+PCACFMDA-no-leak,5,108,60,hsa-mir-100,"Carcinoma, Non-Small-Cell Lung",1,0.8869953225268571
+PCACFMDA-no-leak,5,108,64,hsa-mir-100,"Carcinoma, Squamous Cell",1,0.9047274878743755
+PCACFMDA-no-leak,5,108,118,hsa-mir-100,Endometrial Neoplasms,1,0.9438367977518738
+PCACFMDA-no-leak,5,108,218,hsa-mir-100,"Leukemia, Myeloid, Acute",1,0.9312056832545601
+PCACFMDA-no-leak,5,108,320,hsa-mir-100,Precursor Cell Lymphoblastic Leukemia-Lymphoma,1,0.7309399867515838
+PCACFMDA-no-leak,5,108,369,hsa-mir-100,Thyroid Neoplasms,1,0.969613274586778
+PCACFMDA-no-leak,5,108,376,hsa-mir-100,Urinary Bladder Neoplasms,1,0.9267734743275711
+PCACFMDA-no-leak,5,108,377,hsa-mir-100,Uterine Cervical Neoplasms,1,0.9118463709115007
+PCACFMDA-no-leak,5,109,49,hsa-mir-214,Breast Neoplasms,1,0.9360194520306101
+PCACFMDA-no-leak,5,109,52,hsa-mir-214,Carcinoma,1,0.9436847481385052
+PCACFMDA-no-leak,5,109,58,hsa-mir-214,"Carcinoma, Hepatocellular",1,0.9441175594200907
+PCACFMDA-no-leak,5,109,66,hsa-mir-214,Cardiomyopathies,1,0.5413703050748951
+PCACFMDA-no-leak,5,109,68,hsa-mir-214,"Cardiomyopathy, Hypertrophic",1,0.7538981737828572
+PCACFMDA-no-leak,5,109,181,hsa-mir-214,Huntington Disease,1,0.6748186559599872
+PCACFMDA-no-leak,5,109,226,hsa-mir-214,Liver Cirrhosis,1,0.7955062017077141
+PCACFMDA-no-leak,5,109,240,hsa-mir-214,"Lymphoma, B-Cell",1,0.7843006687343164
+PCACFMDA-no-leak,5,109,327,hsa-mir-214,Prostatic Neoplasms,1,0.9272348447511162
+PCACFMDA-no-leak,5,109,363,hsa-mir-214,Stomach Neoplasms,1,0.9024717593126096
+PCACFMDA-no-leak,5,109,377,hsa-mir-214,Uterine Cervical Neoplasms,1,0.9077742945110138
+PCACFMDA-no-leak,5,110,37,hsa-mir-484,Autistic Disorder,1,0.6029662861214473
+PCACFMDA-no-leak,5,110,238,hsa-mir-484,Lupus Vulgaris,1,0.8832154763057564
+PCACFMDA-no-leak,5,111,184,hsa-mir-503,Hypertension,1,0.2279168156715456
+PCACFMDA-no-leak,5,111,354,hsa-mir-503,"Scleroderma, Systemic",1,0.188728128728388
+PCACFMDA-no-leak,5,112,8,hsa-mir-99a,Adrenal Cortex Neoplasms,1,0.31775315936112036
+PCACFMDA-no-leak,5,112,62,hsa-mir-99a,"Carcinoma, Renal Cell",1,0.8794994476062763
+PCACFMDA-no-leak,5,112,118,hsa-mir-99a,Endometrial Neoplasms,1,0.9079976109589574
+PCACFMDA-no-leak,5,112,119,hsa-mir-99a,Endometriosis,1,0.8880788266727939
+PCACFMDA-no-leak,5,112,158,hsa-mir-99a,Head and Neck Neoplasms,1,0.939556872527628
+PCACFMDA-no-leak,5,112,281,hsa-mir-99a,Neoplasms,1,0.8440005758354443
+PCACFMDA-no-leak,5,112,329,hsa-mir-99a,Psoriasis,1,0.403591029555134
+PCACFMDA-no-leak,5,113,125,hsa-mir-130a,Esophageal Neoplasms,1,0.870396574755115
+PCACFMDA-no-leak,5,113,158,hsa-mir-130a,Head and Neck Neoplasms,1,0.9502687452171155
+PCACFMDA-no-leak,5,113,217,hsa-mir-130a,"Leukemia, Myeloid",1,0.2823471639235758
+PCACFMDA-no-leak,5,113,313,hsa-mir-130a,Periodontitis,1,0.30960654008543237
+PCACFMDA-no-leak,5,113,327,hsa-mir-130a,Prostatic Neoplasms,1,0.878466125130017
+PCACFMDA-no-leak,5,115,10,hsa-mir-483,Adrenocortical Carcinoma,1,0.8390197748102313
+PCACFMDA-no-leak,5,115,314,hsa-mir-483,Pheochromocytoma,1,0.04415657562057211
+PCACFMDA-no-leak,5,115,335,hsa-mir-483,Rectal Neoplasms,1,0.34210942891603235
+PCACFMDA-no-leak,5,116,58,hsa-let-7b,"Carcinoma, Hepatocellular",1,0.8642241929657501
+PCACFMDA-no-leak,5,116,60,hsa-let-7b,"Carcinoma, Non-Small-Cell Lung",1,0.8561889670718855
+PCACFMDA-no-leak,5,116,162,hsa-let-7b,Heart Failure,1,0.883087692783477
+PCACFMDA-no-leak,5,116,218,hsa-let-7b,"Leukemia, Myeloid, Acute",1,0.9627065328825879
+PCACFMDA-no-leak,5,116,280,hsa-let-7b,Nasopharyngeal Neoplasms,1,0.9756444384371908
+PCACFMDA-no-leak,5,116,327,hsa-let-7b,Prostatic Neoplasms,1,0.9237523757179973
+PCACFMDA-no-leak,5,116,340,hsa-let-7b,Retinoblastoma,1,0.9579701729199002
+PCACFMDA-no-leak,5,116,346,hsa-let-7b,"Sarcoma, Ewing",1,0.6906289505175472
+PCACFMDA-no-leak,5,116,348,hsa-let-7b,"Sarcoma, Kaposi",1,0.8955003959429954
+PCACFMDA-no-leak,5,117,63,hsa-let-7c,"Carcinoma, Small Cell",1,0.7320435022879557
+PCACFMDA-no-leak,5,117,168,hsa-let-7c,Hepatitis B,1,0.9384395034857873
+PCACFMDA-no-leak,5,117,192,hsa-let-7c,"Influenza, Human",1,0.06120645023498339
+PCACFMDA-no-leak,5,117,252,hsa-let-7c,Melanoma,1,0.9216582924505322
+PCACFMDA-no-leak,5,117,268,hsa-let-7c,Myelodysplastic Syndromes,1,0.9649956535585144
+PCACFMDA-no-leak,5,117,294,hsa-let-7c,"Nevus, Pigmented",1,0.03218306738607311
+PCACFMDA-no-leak,5,117,313,hsa-let-7c,Periodontitis,1,0.737527404903848
+PCACFMDA-no-leak,5,118,49,hsa-let-7d,Breast Neoplasms,1,0.9374475072019312
+PCACFMDA-no-leak,5,118,58,hsa-let-7d,"Carcinoma, Hepatocellular",1,0.9551891720214168
+PCACFMDA-no-leak,5,118,62,hsa-let-7d,"Carcinoma, Renal Cell",1,0.9294574049742366
+PCACFMDA-no-leak,5,118,118,hsa-let-7d,Endometrial Neoplasms,1,0.9784304728441846
+PCACFMDA-no-leak,5,118,158,hsa-let-7d,Head and Neck Neoplasms,1,0.9819235191296338
+PCACFMDA-no-leak,5,118,235,hsa-let-7d,Lung Neoplasms,1,0.9263627449447734
+PCACFMDA-no-leak,5,118,267,hsa-let-7d,Mycosis Fungoides,1,0.6654204910780598
+PCACFMDA-no-leak,5,118,280,hsa-let-7d,Nasopharyngeal Neoplasms,1,0.9811558841631378
+PCACFMDA-no-leak,5,118,303,hsa-let-7d,Ovarian Neoplasms,1,0.9480429308308945
+PCACFMDA-no-leak,5,118,327,hsa-let-7d,Prostatic Neoplasms,1,0.9431292372626715
+PCACFMDA-no-leak,5,119,53,hsa-mir-106b,"Carcinoma, Basal Cell",1,0.8966530364839937
+PCACFMDA-no-leak,5,119,64,hsa-mir-106b,"Carcinoma, Squamous Cell",1,0.90451975377681
+PCACFMDA-no-leak,5,119,168,hsa-mir-106b,Hepatitis B,1,0.8307097950559041
+PCACFMDA-no-leak,5,119,205,hsa-mir-106b,Laryngeal Neoplasms,1,0.8996407547236726
+PCACFMDA-no-leak,5,119,206,hsa-mir-106b,Leiomyoma,1,0.6009798399629002
+PCACFMDA-no-leak,5,119,233,hsa-mir-106b,Lung Diseases,1,0.023720206404758745
+PCACFMDA-no-leak,5,119,281,hsa-mir-106b,Neoplasms,1,0.9404147357414903
+PCACFMDA-no-leak,5,119,303,hsa-mir-106b,Ovarian Neoplasms,1,0.922270404532946
+PCACFMDA-no-leak,5,120,10,hsa-mir-132,Adrenocortical Carcinoma,1,0.9408023133356195
+PCACFMDA-no-leak,5,120,31,hsa-mir-132,"Arthritis, Rheumatoid",1,0.4370590774248697
+PCACFMDA-no-leak,5,120,162,hsa-mir-132,Heart Failure,1,0.9027644425503433
+PCACFMDA-no-leak,5,120,352,hsa-mir-132,Schizophrenia,1,0.8415040759255826
+PCACFMDA-no-leak,5,121,49,hsa-mir-137,Breast Neoplasms,1,0.8944580160628296
+PCACFMDA-no-leak,5,121,206,hsa-mir-137,Leiomyoma,1,0.4187777751288233
+PCACFMDA-no-leak,5,121,281,hsa-mir-137,Neoplasms,1,0.9120119322817463
+PCACFMDA-no-leak,5,122,62,hsa-mir-139,"Carcinoma, Renal Cell",1,0.88684866602484
+PCACFMDA-no-leak,5,123,33,hsa-mir-15b,Astrocytoma,1,0.8977394340689921
+PCACFMDA-no-leak,5,123,37,hsa-mir-15b,Autistic Disorder,1,0.9738390778532335
+PCACFMDA-no-leak,5,123,162,hsa-mir-15b,Heart Failure,1,0.9370477217200933
+PCACFMDA-no-leak,5,123,361,hsa-mir-15b,Spinal Cord Injuries,1,0.5835419947908248
+PCACFMDA-no-leak,5,123,376,hsa-mir-15b,Urinary Bladder Neoplasms,1,0.9232625326138275
+PCACFMDA-no-leak,5,124,10,hsa-mir-222,Adrenocortical Carcinoma,1,0.9642933731616935
+PCACFMDA-no-leak,5,124,34,hsa-mir-222,Atherosclerosis,1,0.9432253590454059
+PCACFMDA-no-leak,5,124,48,hsa-mir-222,Brain Neoplasms,1,0.8138735835757636
+PCACFMDA-no-leak,5,124,49,hsa-mir-222,Breast Neoplasms,1,0.8691095644758565
+PCACFMDA-no-leak,5,124,94,hsa-mir-222,Coronary Artery Disease,1,0.9029090618373797
+PCACFMDA-no-leak,5,124,115,hsa-mir-222,Eclampsia,1,0.7687832751732607
+PCACFMDA-no-leak,5,124,122,hsa-mir-222,Eosinophilic Esophagitis,1,0.9254529871332154
+PCACFMDA-no-leak,5,124,146,hsa-mir-222,Glioma,1,0.9088438421699186
+PCACFMDA-no-leak,5,124,174,hsa-mir-222,HEV,1,0.7535259929118844
+PCACFMDA-no-leak,5,124,226,hsa-mir-222,Liver Cirrhosis,1,0.8934129074220934
+PCACFMDA-no-leak,5,124,268,hsa-mir-222,Myelodysplastic Syndromes,1,0.9256164920385553
+PCACFMDA-no-leak,5,124,281,hsa-mir-222,Neoplasms,1,0.8630712300118455
+PCACFMDA-no-leak,5,124,319,hsa-mir-222,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,1,0.8278045139223367
+PCACFMDA-no-leak,5,125,37,hsa-mir-23b,Autistic Disorder,1,0.8461706438952802
+PCACFMDA-no-leak,5,125,97,hsa-mir-23b,Cryptosporidium,1,0.06850153991311675
+PCACFMDA-no-leak,5,125,168,hsa-mir-23b,Hepatitis B,1,0.5432435049692301
+PCACFMDA-no-leak,5,125,204,hsa-mir-23b,Kidney Neoplasms,1,0.21802307432747242
+PCACFMDA-no-leak,5,125,344,hsa-mir-23b,Salivary Gland Neoplasms,1,0.48743282167790886
+PCACFMDA-no-leak,5,125,377,hsa-mir-23b,Uterine Cervical Neoplasms,1,0.8633890565860454
+PCACFMDA-no-leak,5,126,32,hsa-mir-28,Asthma,1,0.22078301397026215
+PCACFMDA-no-leak,5,126,125,hsa-mir-28,Esophageal Neoplasms,1,0.8572451843798186
+PCACFMDA-no-leak,5,126,172,hsa-mir-28,"Hepatitis, Chronic",1,0.20360021102422793
+PCACFMDA-no-leak,5,127,104,hsa-mir-301a,Diabetes Mellitus,1,0.16892359526431824
+PCACFMDA-no-leak,5,127,327,hsa-mir-301a,Prostatic Neoplasms,1,0.856552355644442
+PCACFMDA-no-leak,5,127,344,hsa-mir-301a,Salivary Gland Neoplasms,1,0.2641331257239398
+PCACFMDA-no-leak,5,128,344,hsa-mir-301b,Salivary Gland Neoplasms,1,0.16592134620708468
+PCACFMDA-no-leak,5,129,10,hsa-mir-335,Adrenocortical Carcinoma,1,0.9429664411116547
+PCACFMDA-no-leak,5,129,92,hsa-mir-335,Colorectal Neoplasms,1,0.9044204330493595
+PCACFMDA-no-leak,5,129,253,hsa-mir-335,Meningioma,1,0.2725030960697847
+PCACFMDA-no-leak,5,129,259,hsa-mir-335,Multiple Myeloma,1,0.6647865992735117
+PCACFMDA-no-leak,5,130,49,hsa-mir-375,Breast Neoplasms,1,0.8679584688628601
+PCACFMDA-no-leak,5,130,52,hsa-mir-375,Carcinoma,1,0.9324638577787973
+PCACFMDA-no-leak,5,130,104,hsa-mir-375,Diabetes Mellitus,1,0.4338586324375294
+PCACFMDA-no-leak,5,130,122,hsa-mir-375,Eosinophilic Esophagitis,1,0.8363491002095829
+PCACFMDA-no-leak,5,130,231,hsa-mir-375,Liver Neoplasms,1,0.6795434323024422
+PCACFMDA-no-leak,5,130,256,hsa-mir-375,Mouth Neoplasms,1,0.8402942936944998
+PCACFMDA-no-leak,5,130,344,hsa-mir-375,Salivary Gland Neoplasms,1,0.7433497001327118
+PCACFMDA-no-leak,5,130,360,hsa-mir-375,Small Cell Lung Carcinoma,1,0.09016623030289644
+PCACFMDA-no-leak,5,132,10,hsa-mir-376b,Adrenocortical Carcinoma,1,0.5136206865065409
+PCACFMDA-no-leak,5,133,10,hsa-mir-376c,Adrenocortical Carcinoma,1,0.8115631584841466
+PCACFMDA-no-leak,5,133,363,hsa-mir-376c,Stomach Neoplasms,1,0.896154357741081
+PCACFMDA-no-leak,5,134,184,hsa-mir-424,Hypertension,1,0.3435736916841042
+PCACFMDA-no-leak,5,134,374,hsa-mir-424,Trophoblasts,1,0.16543490416070727
+PCACFMDA-no-leak,5,135,75,hsa-mir-491,Cerebral Infarction,1,0.11358172890765496
+PCACFMDA-no-leak,5,135,340,hsa-mir-491,Retinoblastoma,1,0.5803275641723011
+PCACFMDA-no-leak,5,136,10,hsa-mir-675,Adrenocortical Carcinoma,1,0.300633546011177
+PCACFMDA-no-leak,5,137,49,hsa-mir-199a,Breast Neoplasms,1,0.8744163809342028
+PCACFMDA-no-leak,5,137,96,hsa-mir-199a,Crohn Disease,1,0.9014940399208723
+PCACFMDA-no-leak,5,137,156,hsa-mir-199a,HCMV Infection,1,0.1148070754249378
+PCACFMDA-no-leak,5,137,235,hsa-mir-199a,Lung Neoplasms,1,0.8284441391301267
+PCACFMDA-no-leak,5,137,275,hsa-mir-199a,"Myocytes, Cardiac",1,0.9079268362451818
+PCACFMDA-no-leak,5,137,281,hsa-mir-199a,Neoplasms,1,0.8760926864380376
+PCACFMDA-no-leak,5,137,327,hsa-mir-199a,Prostatic Neoplasms,1,0.8950395991097586
+PCACFMDA-no-leak,5,137,376,hsa-mir-199a,Urinary Bladder Neoplasms,1,0.8573037931181237
+PCACFMDA-no-leak,5,138,216,hsa-mir-410,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",1,0.20958588041486648
+PCACFMDA-no-leak,5,139,15,hsa-mir-107,Alzheimer Disease,1,0.6074732456304553
+PCACFMDA-no-leak,5,139,33,hsa-mir-107,Astrocytoma,1,0.5430709094148707
+PCACFMDA-no-leak,5,139,91,hsa-mir-107,Colonic Neoplasms,1,0.8930848538483094
+PCACFMDA-no-leak,5,139,158,hsa-mir-107,Head and Neck Neoplasms,1,0.9257889613035276
+PCACFMDA-no-leak,5,139,162,hsa-mir-107,Heart Failure,1,0.9174619342901111
+PCACFMDA-no-leak,5,139,278,hsa-mir-107,Myotonic Dystrophy,1,0.5299157364603209
+PCACFMDA-no-leak,5,139,295,hsa-mir-107,Obesity,1,0.3111063937314272
+PCACFMDA-no-leak,5,139,306,hsa-mir-107,Pancreatic Neoplasms,1,0.8869657017869479
+PCACFMDA-no-leak,5,139,327,hsa-mir-107,Prostatic Neoplasms,1,0.8746986420982226
+PCACFMDA-no-leak,5,140,49,hsa-mir-124,Breast Neoplasms,1,0.897450204441914
+PCACFMDA-no-leak,5,140,64,hsa-mir-124,"Carcinoma, Squamous Cell",1,0.9627972439937093
+PCACFMDA-no-leak,5,140,235,hsa-mir-124,Lung Neoplasms,1,0.9509843971259677
+PCACFMDA-no-leak,5,140,239,hsa-mir-124,Lymphoma,1,0.9865470353474912
+PCACFMDA-no-leak,5,140,252,hsa-mir-124,Melanoma,1,0.9263783494957896
+PCACFMDA-no-leak,5,140,306,hsa-mir-124,Pancreatic Neoplasms,1,0.9351372105945831
+PCACFMDA-no-leak,5,140,365,hsa-mir-124,Stroke,1,0.7057327124338775
+PCACFMDA-no-leak,5,141,179,hsa-mir-128,Hodgkin Disease,1,0.3555078908594109
+PCACFMDA-no-leak,5,141,234,hsa-mir-128,"Lung Diseases, Interstitial",1,0.19921256979357096
+PCACFMDA-no-leak,5,141,260,hsa-mir-128,Multiple Sclerosis,1,0.4761105441009926
+PCACFMDA-no-leak,5,141,306,hsa-mir-128,Pancreatic Neoplasms,1,0.871744188726869
+PCACFMDA-no-leak,5,142,62,hsa-mir-144,"Carcinoma, Renal Cell",1,0.8493997330200005
+PCACFMDA-no-leak,5,142,106,hsa-mir-144,"Diabetes Mellitus, Type 2",1,0.30304858593890455
+PCACFMDA-no-leak,5,143,118,hsa-mir-153,Endometrial Neoplasms,1,0.5953999261993091
+PCACFMDA-no-leak,5,143,144,hsa-mir-153,Glioblastoma,1,0.8716681364657876
+PCACFMDA-no-leak,5,143,251,hsa-mir-153,Medulloblastoma,1,0.8929500057045808
+PCACFMDA-no-leak,5,143,327,hsa-mir-153,Prostatic Neoplasms,1,0.916008586774447
+PCACFMDA-no-leak,5,143,335,hsa-mir-153,Rectal Neoplasms,1,0.24147500116917542
+PCACFMDA-no-leak,5,144,53,hsa-mir-181c,"Carcinoma, Basal Cell",1,0.6353740196976083
+PCACFMDA-no-leak,5,144,301,hsa-mir-181c,Osteosarcoma,1,0.854295976984655
+PCACFMDA-no-leak,5,145,15,hsa-mir-34c,Alzheimer Disease,1,0.8903962954752168
+PCACFMDA-no-leak,5,145,58,hsa-mir-34c,"Carcinoma, Hepatocellular",1,0.8892562035126224
+PCACFMDA-no-leak,5,145,64,hsa-mir-34c,"Carcinoma, Squamous Cell",1,0.8847391205419215
+PCACFMDA-no-leak,5,145,125,hsa-mir-34c,Esophageal Neoplasms,1,0.9090130284513732
+PCACFMDA-no-leak,5,145,340,hsa-mir-34c,Retinoblastoma,1,0.9479166290736947
+PCACFMDA-no-leak,5,145,345,hsa-mir-34c,Sarcoma,1,0.10988731517165896
+PCACFMDA-no-leak,5,145,360,hsa-mir-34c,Small Cell Lung Carcinoma,1,0.06722962113400793
+PCACFMDA-no-leak,5,145,363,hsa-mir-34c,Stomach Neoplasms,1,0.888104660386819
+PCACFMDA-no-leak,5,147,60,hsa-mir-9,"Carcinoma, Non-Small-Cell Lung",1,0.9109208422364579
+PCACFMDA-no-leak,5,147,91,hsa-mir-9,Colonic Neoplasms,1,0.943736375653559
+PCACFMDA-no-leak,5,147,146,hsa-mir-9,Glioma,1,0.9701263003642752
+PCACFMDA-no-leak,5,147,179,hsa-mir-9,Hodgkin Disease,1,0.8110553291376114
+PCACFMDA-no-leak,5,147,209,hsa-mir-9,Leukemia,1,0.9231304991958075
+PCACFMDA-no-leak,5,147,235,hsa-mir-9,Lung Neoplasms,1,0.8923289187642371
+PCACFMDA-no-leak,5,147,251,hsa-mir-9,Medulloblastoma,1,0.9433327551766568
+PCACFMDA-no-leak,5,147,252,hsa-mir-9,Melanoma,1,0.9381475574678589
+PCACFMDA-no-leak,5,147,280,hsa-mir-9,Nasopharyngeal Neoplasms,1,0.9594706692793115
+PCACFMDA-no-leak,5,147,281,hsa-mir-9,Neoplasms,1,0.9338437686653325
+PCACFMDA-no-leak,5,147,369,hsa-mir-9,Thyroid Neoplasms,1,0.9831250512232419
+PCACFMDA-no-leak,5,147,382,hsa-mir-9,Wounds and Injuries,1,0.5925285639593372
+PCACFMDA-no-leak,5,148,16,hsa-mir-26a,Amyloidosis,1,0.17264786890143943
+PCACFMDA-no-leak,5,148,49,hsa-mir-26a,Breast Neoplasms,1,0.6659639634978062
+PCACFMDA-no-leak,5,148,144,hsa-mir-26a,Glioblastoma,1,0.8591060725834712
+PCACFMDA-no-leak,5,148,162,hsa-mir-26a,Heart Failure,1,0.8966371631296907
+PCACFMDA-no-leak,5,148,218,hsa-mir-26a,"Leukemia, Myeloid, Acute",1,0.8892608844395549
+PCACFMDA-no-leak,5,148,315,hsa-mir-26a,Pituitary Adenomas,1,0.09715288631434225
+PCACFMDA-no-leak,5,149,49,hsa-mir-206,Breast Neoplasms,1,0.7303234082751814
+PCACFMDA-no-leak,5,149,144,hsa-mir-206,Glioblastoma,1,0.8784859734143023
+PCACFMDA-no-leak,5,149,215,hsa-mir-206,"Leukemia, Lymphocytic, Chronic, B-Cell",1,0.8934371427879763
+PCACFMDA-no-leak,5,149,265,hsa-mir-206,Musculoskeletal Abnormalities,1,0.4453007895242853
+PCACFMDA-no-leak,5,149,325,hsa-mir-206,Prolactinoma,1,0.5700489091213536
+PCACFMDA-no-leak,5,149,331,hsa-mir-206,"Pulmonary Disease, Chronic Obstructive",1,0.6273555003508233
+PCACFMDA-no-leak,5,149,363,hsa-mir-206,Stomach Neoplasms,1,0.7923263767651865
+PCACFMDA-no-leak,5,149,381,hsa-mir-206,Waldenstrom Macroglobulinemia,1,0.39545418693629003
+PCACFMDA-no-leak,5,150,32,hsa-mir-485,Asthma,1,0.1854541829347827
+PCACFMDA-no-leak,5,150,119,hsa-mir-485,Endometriosis,1,0.8932334826894188
+PCACFMDA-no-leak,5,151,119,hsa-mir-509,Endometriosis,1,0.8306572849840403
+PCACFMDA-no-leak,5,153,49,hsa-mir-29c,Breast Neoplasms,1,0.8369727164749667
+PCACFMDA-no-leak,5,153,53,hsa-mir-29c,"Carcinoma, Basal Cell",1,0.9474997077234212
+PCACFMDA-no-leak,5,153,60,hsa-mir-29c,"Carcinoma, Non-Small-Cell Lung",1,0.8176015122925147
+PCACFMDA-no-leak,5,153,201,hsa-mir-29c,Kidney Diseases,1,0.7925250114961954
+PCACFMDA-no-leak,5,153,278,hsa-mir-29c,Myotonic Dystrophy,1,0.9282209065553682
+PCACFMDA-no-leak,5,153,340,hsa-mir-29c,Retinoblastoma,1,0.9614375902856844
+PCACFMDA-no-leak,5,154,62,hsa-mir-30d,"Carcinoma, Renal Cell",1,0.8212736837399354
+PCACFMDA-no-leak,5,154,252,hsa-mir-30d,Melanoma,1,0.7829873633276238
+PCACFMDA-no-leak,5,154,303,hsa-mir-30d,Ovarian Neoplasms,1,0.9173376282150864
+PCACFMDA-no-leak,5,154,352,hsa-mir-30d,Schizophrenia,1,0.6102683954821081
+PCACFMDA-no-leak,5,154,369,hsa-mir-30d,Thyroid Neoplasms,1,0.815664644482564
+PCACFMDA-no-leak,5,155,60,hsa-mir-30e,"Carcinoma, Non-Small-Cell Lung",1,0.8719845479401963
+PCACFMDA-no-leak,5,155,303,hsa-mir-30e,Ovarian Neoplasms,1,0.9355838149908334
+PCACFMDA-no-leak,5,155,352,hsa-mir-30e,Schizophrenia,1,0.644793075152259
+PCACFMDA-no-leak,5,156,29,hsa-mir-140,Arthritis,1,0.006832745434085376
+PCACFMDA-no-leak,5,156,53,hsa-mir-140,"Carcinoma, Basal Cell",1,0.644889080929305
+PCACFMDA-no-leak,5,156,64,hsa-mir-140,"Carcinoma, Squamous Cell",1,0.8738123699668324
+PCACFMDA-no-leak,5,157,165,hsa-mir-19a,Hemangiosarcoma,1,0.8770953787921867
+PCACFMDA-no-leak,5,157,234,hsa-mir-19a,"Lung Diseases, Interstitial",1,0.6167350377894711
+PCACFMDA-no-leak,5,157,235,hsa-mir-19a,Lung Neoplasms,1,0.9199155153673878
+PCACFMDA-no-leak,5,157,251,hsa-mir-19a,Medulloblastoma,1,0.9253597046518555
+PCACFMDA-no-leak,5,157,252,hsa-mir-19a,Melanoma,1,0.9611547383229228
+PCACFMDA-no-leak,5,157,259,hsa-mir-19a,Multiple Myeloma,1,0.9627549608710491
+PCACFMDA-no-leak,5,160,31,hsa-mir-498,"Arthritis, Rheumatoid",1,0.1286967203507721
+PCACFMDA-no-leak,5,160,281,hsa-mir-498,Neoplasms,1,0.5
+PCACFMDA-no-leak,5,160,348,hsa-mir-498,"Sarcoma, Kaposi",1,0.1195206826724815
+PCACFMDA-no-leak,5,161,119,hsa-let-7f,Endometriosis,1,0.9545623961642606
+PCACFMDA-no-leak,5,161,252,hsa-let-7f,Melanoma,1,0.9313172238764392
+PCACFMDA-no-leak,5,161,254,hsa-let-7f,Mesothelioma,1,0.9493701670868362
+PCACFMDA-no-leak,5,161,303,hsa-let-7f,Ovarian Neoplasms,1,0.9156123854357109
+PCACFMDA-no-leak,5,162,49,hsa-let-7g,Breast Neoplasms,1,0.8564102359050255
+PCACFMDA-no-leak,5,162,91,hsa-let-7g,Colonic Neoplasms,1,0.9065973291560788
+PCACFMDA-no-leak,5,162,185,hsa-let-7g,Hypertrophy,1,0.9432947172361714
+PCACFMDA-no-leak,5,162,235,hsa-let-7g,Lung Neoplasms,1,0.8938617509586103
+PCACFMDA-no-leak,5,162,303,hsa-let-7g,Ovarian Neoplasms,1,0.8559435186109293
+PCACFMDA-no-leak,5,162,352,hsa-let-7g,Schizophrenia,1,0.8980532056949316
+PCACFMDA-no-leak,5,162,363,hsa-let-7g,Stomach Neoplasms,1,0.8745048259442644
+PCACFMDA-no-leak,5,163,62,hsa-let-7i,"Carcinoma, Renal Cell",1,0.9109018837176353
+PCACFMDA-no-leak,5,163,64,hsa-let-7i,"Carcinoma, Squamous Cell",1,0.8875227099590153
+PCACFMDA-no-leak,5,163,91,hsa-let-7i,Colonic Neoplasms,1,0.9486238880472561
+PCACFMDA-no-leak,5,163,118,hsa-let-7i,Endometrial Neoplasms,1,0.9759242249797417
+PCACFMDA-no-leak,5,163,246,hsa-let-7i,"Lymphoma, Primary Effusion",1,0.9084400816189614
+PCACFMDA-no-leak,5,163,303,hsa-let-7i,Ovarian Neoplasms,1,0.9098453154625417
+PCACFMDA-no-leak,5,163,306,hsa-let-7i,Pancreatic Neoplasms,1,0.9155668325280911
+PCACFMDA-no-leak,5,163,348,hsa-let-7i,"Sarcoma, Kaposi",1,0.8993443024107988
+PCACFMDA-no-leak,5,164,58,hsa-mir-138,"Carcinoma, Hepatocellular",1,0.9210343380596536
+PCACFMDA-no-leak,5,164,64,hsa-mir-138,"Carcinoma, Squamous Cell",1,0.8917417587267757
+PCACFMDA-no-leak,5,164,209,hsa-mir-138,Leukemia,1,0.7707454029161392
+PCACFMDA-no-leak,5,164,235,hsa-mir-138,Lung Neoplasms,1,0.7669607803920747
+PCACFMDA-no-leak,5,165,75,hsa-mir-149,Cerebral Infarction,1,0.17020758478691883
+PCACFMDA-no-leak,5,165,280,hsa-mir-149,Nasopharyngeal Neoplasms,1,0.7085504866109235
+PCACFMDA-no-leak,5,165,281,hsa-mir-149,Neoplasms,1,0.8887142922102342
+PCACFMDA-no-leak,5,166,284,hsa-mir-197,"Neoplasms, Squamous Cell",1,0.6124550668188321
+PCACFMDA-no-leak,5,167,37,hsa-mir-23a,Autistic Disorder,1,0.9611914399819156
+PCACFMDA-no-leak,5,167,79,hsa-mir-23a,"Child Development Disorders, Pervasive",1,0.2887102307717543
+PCACFMDA-no-leak,5,168,33,hsa-mir-497,Astrocytoma,1,0.2590899359162694
+PCACFMDA-no-leak,5,168,60,hsa-mir-497,"Carcinoma, Non-Small-Cell Lung",1,0.8722973350382877
+PCACFMDA-no-leak,5,168,162,hsa-mir-497,Heart Failure,1,0.9442401965580429
+PCACFMDA-no-leak,5,168,261,hsa-mir-497,"Muscular Disorders, Atrophic",1,0.8750944191751934
+PCACFMDA-no-leak,5,168,289,hsa-mir-497,Neuroblastoma,1,0.7253782755883096
+PCACFMDA-no-leak,5,168,365,hsa-mir-497,Stroke,1,0.19243494151672438
+PCACFMDA-no-leak,5,170,60,hsa-mir-10a,"Carcinoma, Non-Small-Cell Lung",1,0.8242465618627092
+PCACFMDA-no-leak,5,171,49,hsa-mir-127,Breast Neoplasms,1,0.8684481771294313
+PCACFMDA-no-leak,5,171,235,hsa-mir-127,Lung Neoplasms,1,0.8675871893835295
+PCACFMDA-no-leak,5,171,303,hsa-mir-127,Ovarian Neoplasms,1,0.9259004230872621
+PCACFMDA-no-leak,5,172,125,hsa-mir-296,Esophageal Neoplasms,1,0.867405023911876
+PCACFMDA-no-leak,5,173,205,hsa-mir-422a,Laryngeal Neoplasms,1,0.22932876394167573
+PCACFMDA-no-leak,5,174,118,hsa-mir-142,Endometrial Neoplasms,1,0.9800495767604174
+PCACFMDA-no-leak,5,174,122,hsa-mir-142,Eosinophilic Esophagitis,1,0.9487434168393133
+PCACFMDA-no-leak,5,174,319,hsa-mir-142,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,1,0.681184738528297
+PCACFMDA-no-leak,5,175,35,hsa-mir-193a,Atrial Fibrillation,1,0.4862175343633795
+PCACFMDA-no-leak,5,175,49,hsa-mir-193a,Breast Neoplasms,1,0.8147576432086385
+PCACFMDA-no-leak,5,175,144,hsa-mir-193a,Glioblastoma,1,0.8971032622126561
+PCACFMDA-no-leak,5,175,327,hsa-mir-193a,Prostatic Neoplasms,1,0.8609683811314899
+PCACFMDA-no-leak,5,176,92,hsa-mir-328,Colorectal Neoplasms,1,0.9119131671492593
+PCACFMDA-no-leak,5,176,276,hsa-mir-328,Myopia,1,0.010581524585051504
+PCACFMDA-no-leak,5,176,363,hsa-mir-328,Stomach Neoplasms,1,0.8511288779216823
+PCACFMDA-no-leak,5,177,37,hsa-mir-486,Autistic Disorder,1,0.9454827814787702
+PCACFMDA-no-leak,5,177,60,hsa-mir-486,"Carcinoma, Non-Small-Cell Lung",1,0.7453391354500204
+PCACFMDA-no-leak,5,177,91,hsa-mir-486,Colonic Neoplasms,1,0.9248897751985908
+PCACFMDA-no-leak,5,177,235,hsa-mir-486,Lung Neoplasms,1,0.8677138560880568
+PCACFMDA-no-leak,5,177,355,hsa-mir-486,Sepsis,1,0.6861018461084697
+PCACFMDA-no-leak,5,178,149,hsa-mir-519b,Gout,1,0.15137514035434732
+PCACFMDA-no-leak,5,179,49,hsa-mir-129,Breast Neoplasms,1,0.6913066625514402
+PCACFMDA-no-leak,5,179,64,hsa-mir-129,"Carcinoma, Squamous Cell",1,0.8384496788238872
+PCACFMDA-no-leak,5,179,354,hsa-mir-129,"Scleroderma, Systemic",1,0.1923033090198659
+PCACFMDA-no-leak,5,179,369,hsa-mir-129,Thyroid Neoplasms,1,0.7803494624766362
+PCACFMDA-no-leak,5,180,64,hsa-mir-181d,"Carcinoma, Squamous Cell",1,0.8571429743888413
+PCACFMDA-no-leak,5,181,37,hsa-mir-212,Autistic Disorder,1,0.8748061170638217
+PCACFMDA-no-leak,5,181,87,hsa-mir-212,Cocaine-Related Disorders,1,0.15449408058491187
+PCACFMDA-no-leak,5,181,376,hsa-mir-212,Urinary Bladder Neoplasms,1,0.8933697420015886
+PCACFMDA-no-leak,5,182,144,hsa-mir-381,Glioblastoma,1,0.8663339453765314
+PCACFMDA-no-leak,5,182,250,hsa-mir-381,"Mastocytosis, Systemic",1,0.053216450766459096
+PCACFMDA-no-leak,5,183,37,hsa-mir-431,Autistic Disorder,1,0.560285575474051
+PCACFMDA-no-leak,5,183,301,hsa-mir-431,Osteosarcoma,1,0.4869180942040507
+PCACFMDA-no-leak,5,185,144,hsa-mir-539,Glioblastoma,1,0.8040141313175387
+PCACFMDA-no-leak,5,187,346,hsa-mir-598,"Sarcoma, Ewing",1,0.07297080457696507
+PCACFMDA-no-leak,5,189,51,hsa-mir-663a,Burns,1,0.021281232971132304
+PCACFMDA-no-leak,5,190,39,hsa-mir-302a,Azoospermia,1,0.22340193979697917
+PCACFMDA-no-leak,5,190,49,hsa-mir-302a,Breast Neoplasms,1,0.7635129280875441
+PCACFMDA-no-leak,5,190,252,hsa-mir-302a,Melanoma,1,0.8835888445689939
+PCACFMDA-no-leak,5,190,303,hsa-mir-302a,Ovarian Neoplasms,1,0.9314269904949529
+PCACFMDA-no-leak,5,190,363,hsa-mir-302a,Stomach Neoplasms,1,0.7594982972017948
+PCACFMDA-no-leak,5,191,39,hsa-mir-371a,Azoospermia,1,0.18044815699255154
+PCACFMDA-no-leak,5,191,369,hsa-mir-371a,Thyroid Neoplasms,1,0.7359389672001747
+PCACFMDA-no-leak,5,192,39,hsa-mir-372,Azoospermia,1,0.17572886904345483
+PCACFMDA-no-leak,5,192,58,hsa-mir-372,"Carcinoma, Hepatocellular",1,0.936484495827652
+PCACFMDA-no-leak,5,192,92,hsa-mir-372,Colorectal Neoplasms,1,0.873634293166974
+PCACFMDA-no-leak,5,192,168,hsa-mir-372,Hepatitis B,1,0.2703350311135933
+PCACFMDA-no-leak,5,192,282,hsa-mir-372,"Neoplasms, Germ Cell and Embryonal",1,0.04107107415819487
+PCACFMDA-no-leak,5,192,363,hsa-mir-372,Stomach Neoplasms,1,0.8256060566381994
+PCACFMDA-no-leak,5,193,39,hsa-mir-373,Azoospermia,1,0.24753018303927343
+PCACFMDA-no-leak,5,193,73,hsa-mir-373,Cerebellar Neoplasms,1,0.09647453123381912
+PCACFMDA-no-leak,5,193,168,hsa-mir-373,Hepatitis B,1,0.4756835163847268
+PCACFMDA-no-leak,5,193,281,hsa-mir-373,Neoplasms,1,0.9174135632597527
+PCACFMDA-no-leak,5,194,39,hsa-mir-383,Azoospermia,1,0.16992721195095356
+PCACFMDA-no-leak,5,194,303,hsa-mir-383,Ovarian Neoplasms,1,0.9580740548292257
+PCACFMDA-no-leak,5,195,39,hsa-mir-520d,Azoospermia,1,0.1767721783652706
+PCACFMDA-no-leak,5,195,119,hsa-mir-520d,Endometriosis,1,0.9129562366066596
+PCACFMDA-no-leak,5,195,162,hsa-mir-520d,Heart Failure,1,0.9608762495615004
+PCACFMDA-no-leak,5,195,313,hsa-mir-520d,Periodontitis,1,0.1855100143651916
+PCACFMDA-no-leak,5,197,375,hsa-mir-147b,"Tuberculosis, Pulmonary",1,0.37227463423777846
+PCACFMDA-no-leak,5,198,43,hsa-mir-302c,Biliary Tract Neoplasms,1,0.23762257093697933
+PCACFMDA-no-leak,5,198,52,hsa-mir-302c,Carcinoma,1,0.8451604082304326
+PCACFMDA-no-leak,5,198,144,hsa-mir-302c,Glioblastoma,1,0.8728655069536814
+PCACFMDA-no-leak,5,198,344,hsa-mir-302c,Salivary Gland Neoplasms,1,0.3195489249508441
+PCACFMDA-no-leak,5,199,44,hsa-mir-708,Bladder Neoplasms,1,0.016060459861779116
+PCACFMDA-no-leak,5,199,92,hsa-mir-708,Colorectal Neoplasms,1,0.8612832159694931
+PCACFMDA-no-leak,5,199,144,hsa-mir-708,Glioblastoma,1,0.8457234555048203
+PCACFMDA-no-leak,5,199,306,hsa-mir-708,Pancreatic Neoplasms,1,0.7541502986558066
+PCACFMDA-no-leak,5,200,49,hsa-mir-326,Breast Neoplasms,1,0.8641383051399785
+PCACFMDA-no-leak,5,200,221,hsa-mir-326,"Leukemia-Lymphoma, Adult T-Cell",1,0.18661659927831697
+PCACFMDA-no-leak,5,200,260,hsa-mir-326,Multiple Sclerosis,1,0.3032845752688347
+PCACFMDA-no-leak,5,201,58,hsa-mir-92b,"Carcinoma, Hepatocellular",1,0.9354954828949495
+PCACFMDA-no-leak,5,201,281,hsa-mir-92b,Neoplasms,1,0.9164786419357542
+PCACFMDA-no-leak,5,202,235,hsa-mir-103b,Lung Neoplasms,1,0.8173778445018831
+PCACFMDA-no-leak,5,202,306,hsa-mir-103b,Pancreatic Neoplasms,1,0.8291275365514529
+PCACFMDA-no-leak,5,203,92,hsa-mir-122,Colorectal Neoplasms,1,0.9150528063397393
+PCACFMDA-no-leak,5,203,183,hsa-mir-122,Hyperlipidemias,1,0.41501939509418506
+PCACFMDA-no-leak,5,203,239,hsa-mir-122,Lymphoma,1,0.9733904203460393
+PCACFMDA-no-leak,5,203,365,hsa-mir-122,Stroke,1,0.8579952270390849
+PCACFMDA-no-leak,5,203,369,hsa-mir-122,Thyroid Neoplasms,1,0.9894567597711169
+PCACFMDA-no-leak,5,207,49,hsa-mir-1290,Breast Neoplasms,1,0.6874299658751472
+PCACFMDA-no-leak,5,207,91,hsa-mir-1290,Colonic Neoplasms,1,0.21579817301187554
+PCACFMDA-no-leak,5,209,60,hsa-mir-135b,"Carcinoma, Non-Small-Cell Lung",1,0.828743529420678
+PCACFMDA-no-leak,5,209,284,hsa-mir-135b,"Neoplasms, Squamous Cell",1,0.5972060710060348
+PCACFMDA-no-leak,5,209,301,hsa-mir-135b,Osteosarcoma,1,0.7723041209117026
+PCACFMDA-no-leak,5,209,306,hsa-mir-135b,Pancreatic Neoplasms,1,0.9089871091334352
+PCACFMDA-no-leak,5,213,49,hsa-mir-151b,Breast Neoplasms,1,0.7817951425895562
+PCACFMDA-no-leak,5,215,87,hsa-mir-181a,Cocaine-Related Disorders,1,0.45968287026168286
+PCACFMDA-no-leak,5,215,162,hsa-mir-181a,Heart Failure,1,0.8952852074267005
+PCACFMDA-no-leak,5,215,236,hsa-mir-181a,"Lupus Erythematosus, Systemic",1,0.8616488589233307
+PCACFMDA-no-leak,5,215,247,hsa-mir-181a,"Lymphoma, T-Cell",1,0.7835080899723288
+PCACFMDA-no-leak,5,216,58,hsa-mir-187,"Carcinoma, Hepatocellular",1,0.9184394835449676
+PCACFMDA-no-leak,5,216,337,hsa-mir-187,Reperfusion Injury,1,0.15479697463945727
+PCACFMDA-no-leak,5,216,342,hsa-mir-187,"Rhinitis, Allergic, Perennial",1,0.18487955549409213
+PCACFMDA-no-leak,5,218,218,hsa-mir-199b,"Leukemia, Myeloid, Acute",1,0.93954270270928
+PCACFMDA-no-leak,5,218,369,hsa-mir-199b,Thyroid Neoplasms,1,0.9677966146436894
+PCACFMDA-no-leak,5,221,363,hsa-mir-20b,Stomach Neoplasms,1,0.8713527639185044
+PCACFMDA-no-leak,5,221,377,hsa-mir-20b,Uterine Cervical Neoplasms,1,0.8866299187897477
+PCACFMDA-no-leak,5,222,146,hsa-mir-218,Glioma,1,0.9381621476775681
+PCACFMDA-no-leak,5,222,239,hsa-mir-218,Lymphoma,1,0.9417999769895543
+PCACFMDA-no-leak,5,222,280,hsa-mir-218,Nasopharyngeal Neoplasms,1,0.9154813593872362
+PCACFMDA-no-leak,5,222,281,hsa-mir-218,Neoplasms,1,0.9316300903486561
+PCACFMDA-no-leak,5,223,181,hsa-mir-22,Huntington Disease,1,0.34975901663741565
+PCACFMDA-no-leak,5,223,215,hsa-mir-22,"Leukemia, Lymphocytic, Chronic, B-Cell",1,0.9181730980509686
+PCACFMDA-no-leak,5,223,252,hsa-mir-22,Melanoma,1,0.8933013346868981
+PCACFMDA-no-leak,5,223,281,hsa-mir-22,Neoplasms,1,0.926362110418703
+PCACFMDA-no-leak,5,223,363,hsa-mir-22,Stomach Neoplasms,1,0.8622932774844594
+PCACFMDA-no-leak,5,224,49,hsa-mir-224,Breast Neoplasms,1,0.8600333374139032
+PCACFMDA-no-leak,5,224,92,hsa-mir-224,Colorectal Neoplasms,1,0.9023668756095286
+PCACFMDA-no-leak,5,224,143,hsa-mir-224,Giant Cell Tumors,1,0.01853353744130098
+PCACFMDA-no-leak,5,224,218,hsa-mir-224,"Leukemia, Myeloid, Acute",1,0.8497092461900019
+PCACFMDA-no-leak,5,224,327,hsa-mir-224,Prostatic Neoplasms,1,0.8908481374283478
+PCACFMDA-no-leak,5,224,374,hsa-mir-224,Trophoblasts,1,0.225753006941975
+PCACFMDA-no-leak,5,226,49,hsa-mir-24,Breast Neoplasms,1,0.8525465354086822
+PCACFMDA-no-leak,5,226,68,hsa-mir-24,"Cardiomyopathy, Hypertrophic",1,0.6259937681925213
+PCACFMDA-no-leak,5,226,91,hsa-mir-24,Colonic Neoplasms,1,0.9263670158101169
+PCACFMDA-no-leak,5,226,106,hsa-mir-24,"Diabetes Mellitus, Type 2",1,0.7351140813156495
+PCACFMDA-no-leak,5,226,161,hsa-mir-24,Heart Diseases,1,0.2570525485787784
+PCACFMDA-no-leak,5,226,162,hsa-mir-24,Heart Failure,1,0.8971943183072743
+PCACFMDA-no-leak,5,226,190,hsa-mir-24,Inflammation,1,0.8494688311548486
+PCACFMDA-no-leak,5,226,281,hsa-mir-24,Neoplasms,1,0.9131807229540464
+PCACFMDA-no-leak,5,226,363,hsa-mir-24,Stomach Neoplasms,1,0.8893701739101508
+PCACFMDA-no-leak,5,227,74,hsa-mir-298,Cerebral Hemorrhage,1,0.05402139933803414
+PCACFMDA-no-leak,5,229,62,hsa-mir-302b,"Carcinoma, Renal Cell",1,0.8517590052657571
+PCACFMDA-no-leak,5,229,146,hsa-mir-302b,Glioma,1,0.9027891496985165
+PCACFMDA-no-leak,5,229,251,hsa-mir-302b,Medulloblastoma,1,0.8733049794080183
+PCACFMDA-no-leak,5,229,363,hsa-mir-302b,Stomach Neoplasms,1,0.8083869674073464
+PCACFMDA-no-leak,5,230,49,hsa-mir-302d,Breast Neoplasms,1,0.8814104197968154
+PCACFMDA-no-leak,5,230,158,hsa-mir-302d,Head and Neck Neoplasms,1,0.8867820695012076
+PCACFMDA-no-leak,5,230,281,hsa-mir-302d,Neoplasms,1,0.894300942919116
+PCACFMDA-no-leak,5,230,363,hsa-mir-302d,Stomach Neoplasms,1,0.7450157577103804
+PCACFMDA-no-leak,5,233,162,hsa-mir-320a,Heart Failure,1,0.8971719392119817
+PCACFMDA-no-leak,5,233,266,hsa-mir-320a,Myasthenia Gravis,1,0.021956048262479357
+PCACFMDA-no-leak,5,233,327,hsa-mir-320a,Prostatic Neoplasms,1,0.8428840029923735
+PCACFMDA-no-leak,5,235,348,hsa-mir-320d,"Sarcoma, Kaposi",1,0.07777934343648608
+PCACFMDA-no-leak,5,237,49,hsa-mir-339,Breast Neoplasms,1,0.8112059939455744
+PCACFMDA-no-leak,5,237,318,hsa-mir-339,Polycythemia Vera,1,0.17493952142588262
+PCACFMDA-no-leak,5,238,289,hsa-mir-340,Neuroblastoma,1,0.42425456959107016
+PCACFMDA-no-leak,5,239,238,hsa-mir-365a,Lupus Vulgaris,1,0.8347309498078312
+PCACFMDA-no-leak,5,240,49,hsa-mir-365b,Breast Neoplasms,1,0.855571239750958
+PCACFMDA-no-leak,5,240,62,hsa-mir-365b,"Carcinoma, Renal Cell",1,0.8409514936575252
+PCACFMDA-no-leak,5,241,62,hsa-mir-367,"Carcinoma, Renal Cell",1,0.8878396339515988
+PCACFMDA-no-leak,5,242,49,hsa-mir-374a,Breast Neoplasms,1,0.7722324222089895
+PCACFMDA-no-leak,5,243,49,hsa-mir-409,Breast Neoplasms,1,0.7374817321761361
+PCACFMDA-no-leak,5,243,58,hsa-mir-409,"Carcinoma, Hepatocellular",1,0.8959949556454551
+PCACFMDA-no-leak,5,244,49,hsa-mir-411,Breast Neoplasms,1,0.37855424575129143
+PCACFMDA-no-leak,5,245,52,hsa-mir-423,Carcinoma,1,0.7960010555914052
+PCACFMDA-no-leak,5,246,125,hsa-mir-425,Esophageal Neoplasms,1,0.6083619024712972
+PCACFMDA-no-leak,5,246,144,hsa-mir-425,Glioblastoma,1,0.5785515975076783
+PCACFMDA-no-leak,5,251,124,hsa-mir-451a,Erythropoiesis,1,0.0222532322984755
+PCACFMDA-no-leak,5,251,306,hsa-mir-451a,Pancreatic Neoplasms,1,0.8825161929967233
+PCACFMDA-no-leak,5,254,49,hsa-mir-495,Breast Neoplasms,1,0.8016717736351334
+PCACFMDA-no-leak,5,254,344,hsa-mir-495,Salivary Gland Neoplasms,1,0.2588790008055975
+PCACFMDA-no-leak,5,256,49,hsa-mir-510,Breast Neoplasms,1,0.7766073489272368
+PCACFMDA-no-leak,5,257,340,hsa-mir-513a,Retinoblastoma,1,0.4006933110199729
+PCACFMDA-no-leak,5,258,49,hsa-mir-515,Breast Neoplasms,1,0.3862328119251661
+PCACFMDA-no-leak,5,258,284,hsa-mir-515,"Neoplasms, Squamous Cell",1,0.10871936694924816
+PCACFMDA-no-leak,5,259,49,hsa-mir-516a,Breast Neoplasms,1,0.7061098827722025
+PCACFMDA-no-leak,5,259,363,hsa-mir-516a,Stomach Neoplasms,1,0.6324750947708946
+PCACFMDA-no-leak,5,260,238,hsa-mir-516b,Lupus Vulgaris,1,0.7686339763897956
+PCACFMDA-no-leak,5,261,49,hsa-mir-519c,Breast Neoplasms,1,0.3938343332335955
+PCACFMDA-no-leak,5,261,281,hsa-mir-519c,Neoplasms,1,0.10618371321599337
+PCACFMDA-no-leak,5,261,335,hsa-mir-519c,Rectal Neoplasms,1,0.2757701179843609
+PCACFMDA-no-leak,5,261,363,hsa-mir-519c,Stomach Neoplasms,1,0.16058625958215292
+PCACFMDA-no-leak,5,262,149,hsa-mir-519d,Gout,1,0.13293870487191872
+PCACFMDA-no-leak,5,262,323,hsa-mir-519d,"Pregnancy, Ectopic",1,0.061342134224853746
+PCACFMDA-no-leak,5,263,58,hsa-mir-519e,"Carcinoma, Hepatocellular",1,0.4017953419964219
+PCACFMDA-no-leak,5,263,149,hsa-mir-519e,Gout,1,0.08346491547491137
+PCACFMDA-no-leak,5,264,60,hsa-mir-520a,"Carcinoma, Non-Small-Cell Lung",1,0.9075811408865087
+PCACFMDA-no-leak,5,264,162,hsa-mir-520a,Heart Failure,1,0.9669439326208323
+PCACFMDA-no-leak,5,265,49,hsa-mir-520b,Breast Neoplasms,1,0.7684231333034115
+PCACFMDA-no-leak,5,265,60,hsa-mir-520b,"Carcinoma, Non-Small-Cell Lung",1,0.8998536941777376
+PCACFMDA-no-leak,5,267,119,hsa-mir-520h,Endometriosis,1,0.8943663726068949
+PCACFMDA-no-leak,5,267,281,hsa-mir-520h,Neoplasms,1,0.7559315404818051
+PCACFMDA-no-leak,5,267,284,hsa-mir-520h,"Neoplasms, Squamous Cell",1,0.2759184173774536
+PCACFMDA-no-leak,5,268,58,hsa-mir-526a,"Carcinoma, Hepatocellular",1,0.039855604536288135
+PCACFMDA-no-leak,5,268,162,hsa-mir-526a,Heart Failure,1,0.36024836327410514
+PCACFMDA-no-leak,5,268,363,hsa-mir-526a,Stomach Neoplasms,1,0.22797491330906733
+PCACFMDA-no-leak,5,269,49,hsa-mir-584,Breast Neoplasms,1,0.6641109684958124
+PCACFMDA-no-leak,5,269,252,hsa-mir-584,Melanoma,1,0.6863622487632721
+PCACFMDA-no-leak,5,271,62,hsa-mir-625,"Carcinoma, Renal Cell",1,0.8534301620649856
+PCACFMDA-no-leak,5,271,303,hsa-mir-625,Ovarian Neoplasms,1,0.8824710291001143
+PCACFMDA-no-leak,5,271,306,hsa-mir-625,Pancreatic Neoplasms,1,0.819594145431223
+PCACFMDA-no-leak,5,272,49,hsa-mir-629,Breast Neoplasms,1,0.727999688674333
+PCACFMDA-no-leak,5,273,49,hsa-mir-632,Breast Neoplasms,1,0.055421494864819607
+PCACFMDA-no-leak,5,274,53,hsa-mir-638,"Carcinoma, Basal Cell",1,0.42436534078960186
+PCACFMDA-no-leak,5,279,49,hsa-mir-96,Breast Neoplasms,1,0.8487733944269764
+PCACFMDA-no-leak,5,279,163,hsa-mir-96,"Helplessness, Learned",1,0.24615194407881494
+PCACFMDA-no-leak,5,279,251,hsa-mir-96,Medulloblastoma,1,0.9211030617261514
+PCACFMDA-no-leak,5,279,303,hsa-mir-96,Ovarian Neoplasms,1,0.8920440982696054
+PCACFMDA-no-leak,5,279,306,hsa-mir-96,Pancreatic Neoplasms,1,0.8665330282718885
+PCACFMDA-no-leak,5,280,62,hsa-mir-184,"Carcinoma, Renal Cell",1,0.8329068485564969
+PCACFMDA-no-leak,5,280,144,hsa-mir-184,Glioblastoma,1,0.8755025062319861
+PCACFMDA-no-leak,5,280,370,hsa-mir-184,Tongue Neoplasms,1,0.0876292529231148
+PCACFMDA-no-leak,5,281,322,hsa-mir-302e,Pre-Eclampsia,1,0.25624601826523363
+PCACFMDA-no-leak,5,281,363,hsa-mir-302e,Stomach Neoplasms,1,0.25721217955982917
+PCACFMDA-no-leak,5,282,322,hsa-mir-302f,Pre-Eclampsia,1,0.406971391518461
+PCACFMDA-no-leak,5,282,363,hsa-mir-302f,Stomach Neoplasms,1,0.49343523434244896
+PCACFMDA-no-leak,5,285,376,hsa-mir-378b,Urinary Bladder Neoplasms,1,0.8916323464011712
+PCACFMDA-no-leak,5,287,62,hsa-mir-378d,"Carcinoma, Renal Cell",1,0.8660097536742218
+PCACFMDA-no-leak,5,288,62,hsa-mir-378e,"Carcinoma, Renal Cell",1,0.6091975281091191
+PCACFMDA-no-leak,5,288,376,hsa-mir-378e,Urinary Bladder Neoplasms,1,0.7581375741570208
+PCACFMDA-no-leak,5,289,376,hsa-mir-378f,Urinary Bladder Neoplasms,1,0.8916323464011712
+PCACFMDA-no-leak,5,292,62,hsa-mir-378i,"Carcinoma, Renal Cell",1,0.7608190807099598
+PCACFMDA-no-leak,5,292,327,hsa-mir-378i,Prostatic Neoplasms,1,0.7053839778643974
+PCACFMDA-no-leak,5,293,125,hsa-mir-455,Esophageal Neoplasms,1,0.5937957485667452
+PCACFMDA-no-leak,5,293,144,hsa-mir-455,Glioblastoma,1,0.40265388562580834
+PCACFMDA-no-leak,5,294,92,hsa-mir-542,Colorectal Neoplasms,1,0.8805774633901641
+PCACFMDA-no-leak,5,296,58,hsa-mir-1202,"Carcinoma, Hepatocellular",1,0.0024501488708943094
+PCACFMDA-no-leak,5,297,129,hsa-mir-1224,Fatty Liver,1,0.15035661784624155
+PCACFMDA-no-leak,5,297,281,hsa-mir-1224,Neoplasms,1,0.23680650507900863
+PCACFMDA-no-leak,5,297,376,hsa-mir-1224,Urinary Bladder Neoplasms,1,0.6694161090829315
+PCACFMDA-no-leak,5,298,58,hsa-mir-1231,"Carcinoma, Hepatocellular",1,0.0024501488708943094
+PCACFMDA-no-leak,5,301,58,hsa-mir-1271,"Carcinoma, Hepatocellular",1,0.07991623576032249
+PCACFMDA-no-leak,5,304,217,hsa-mir-130b,"Leukemia, Myeloid",1,0.1888054685272758
+PCACFMDA-no-leak,5,305,62,hsa-mir-134,"Carcinoma, Renal Cell",1,0.8178010822651044
+PCACFMDA-no-leak,5,305,94,hsa-mir-134,Coronary Artery Disease,1,0.19586465187377186
+PCACFMDA-no-leak,5,305,144,hsa-mir-134,Glioblastoma,1,0.8353522855333416
+PCACFMDA-no-leak,5,307,65,hsa-mir-208a,Cardiomegaly,1,0.15483395583836904
+PCACFMDA-no-leak,5,307,68,hsa-mir-208a,"Cardiomyopathy, Hypertrophic",1,0.1853457519626701
+PCACFMDA-no-leak,5,307,120,hsa-mir-208a,Endomyocardial Fibrosis,1,0.10431942924114437
+PCACFMDA-no-leak,5,307,141,hsa-mir-208a,Gastrointestinal Neoplasms,1,0.42872693855349486
+PCACFMDA-no-leak,5,307,274,hsa-mir-208a,Myocardium,1,0.1072551779109121
+PCACFMDA-no-leak,5,310,58,hsa-mir-217,"Carcinoma, Hepatocellular",1,0.947069695469519
+PCACFMDA-no-leak,5,313,235,hsa-mir-330,Lung Neoplasms,1,0.8509037080404361
+PCACFMDA-no-leak,5,314,252,hsa-mir-361,Melanoma,1,0.6969999573330937
+PCACFMDA-no-leak,5,315,139,hsa-mir-370,Gastric Neoplasms,1,0.10288364589144701
+PCACFMDA-no-leak,5,316,58,hsa-mir-371,"Carcinoma, Hepatocellular",1,0.005158594362089136
+PCACFMDA-no-leak,5,317,58,hsa-mir-379,"Carcinoma, Hepatocellular",1,0.7895158828496804
+PCACFMDA-no-leak,5,318,58,hsa-mir-489,"Carcinoma, Hepatocellular",1,0.11665171206501487
+PCACFMDA-no-leak,5,318,262,hsa-mir-489,Muscular Dystrophies,1,0.06270286763254702
+PCACFMDA-no-leak,5,318,284,hsa-mir-489,"Neoplasms, Squamous Cell",1,0.07324676028287491
+PCACFMDA-no-leak,5,319,347,hsa-mir-490,"Sarcoma, Ewing's",1,0.07195075278864357
+PCACFMDA-no-leak,5,321,64,hsa-mir-499b,"Carcinoma, Squamous Cell",1,0.003622715413411873
+PCACFMDA-no-leak,5,325,58,hsa-mir-508,"Carcinoma, Hepatocellular",1,0.8436385124778759
+PCACFMDA-no-leak,5,325,62,hsa-mir-508,"Carcinoma, Renal Cell",1,0.7749792540066913
+PCACFMDA-no-leak,5,326,162,hsa-mir-512,Heart Failure,1,0.8888216731718104
+PCACFMDA-no-leak,5,326,251,hsa-mir-512,Medulloblastoma,1,0.3492607958709676
+PCACFMDA-no-leak,5,329,58,hsa-mir-518b,"Carcinoma, Hepatocellular",1,0.6360952521164691
+PCACFMDA-no-leak,5,329,239,hsa-mir-518b,Lymphoma,1,0.17199711102321646
+PCACFMDA-no-leak,5,330,119,hsa-mir-520e,Endometriosis,1,0.9192880344471149
+PCACFMDA-no-leak,5,334,252,hsa-mir-532,Melanoma,1,0.7625273906328384
+PCACFMDA-no-leak,5,337,58,hsa-mir-615,"Carcinoma, Hepatocellular",1,0.8857279979078222
+PCACFMDA-no-leak,5,338,259,hsa-mir-636,Multiple Myeloma,1,0.05497936825585862
+PCACFMDA-no-leak,5,339,300,hsa-mir-637,Osteoporosis,1,0.023915667140964488
+PCACFMDA-no-leak,5,342,162,hsa-mir-98,Heart Failure,1,0.8905427963049785
+PCACFMDA-no-leak,5,343,60,hsa-mir-1254,"Carcinoma, Non-Small-Cell Lung",1,0.0057215040981340864
+PCACFMDA-no-leak,5,345,290,hsa-mir-337,Neurodegenerative Diseases,1,0.18901978329229707
+PCACFMDA-no-leak,5,346,60,hsa-mir-3940,"Carcinoma, Non-Small-Cell Lung",1,0.0057215040981340864
+PCACFMDA-no-leak,5,347,216,hsa-mir-451b,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",1,0.15326272970395416
+PCACFMDA-no-leak,5,348,92,hsa-mir-574,Colorectal Neoplasms,1,0.9129612943200813
+PCACFMDA-no-leak,5,348,355,hsa-mir-574,Sepsis,1,0.20316364246723068
+PCACFMDA-no-leak,5,348,376,hsa-mir-574,Urinary Bladder Neoplasms,1,0.9064621613211681
+PCACFMDA-no-leak,5,350,62,hsa-mir-124a,"Carcinoma, Renal Cell",1,0.040627352324508356
+PCACFMDA-no-leak,5,357,158,hsa-mir-211,Head and Neck Neoplasms,1,0.88714096943134
+PCACFMDA-no-leak,5,359,64,hsa-mir-885,"Carcinoma, Squamous Cell",1,0.21132504225825238
+PCACFMDA-no-leak,5,359,289,hsa-mir-885,Neuroblastoma,1,0.16969949926005648
+PCACFMDA-no-leak,5,361,162,hsa-mir-494,Heart Failure,1,0.9365690266065381
+PCACFMDA-no-leak,5,361,197,hsa-mir-494,Ischemia,1,0.18514463040504076
+PCACFMDA-no-leak,5,361,238,hsa-mir-494,Lupus Vulgaris,1,0.8758414205307814
+PCACFMDA-no-leak,5,361,324,hsa-mir-494,Prion Diseases,1,0.10836171049181227
+PCACFMDA-no-leak,5,361,381,hsa-mir-494,Waldenstrom Macroglobulinemia,1,0.17593856635245358
+PCACFMDA-no-leak,5,363,264,hsa-mir-32,"Muscular Dystrophy, Facioscapulohumeral",1,0.16559769552864548
+PCACFMDA-no-leak,5,366,335,hsa-mir-622,Rectal Neoplasms,1,0.14078980539457342
+PCACFMDA-no-leak,5,366,363,hsa-mir-622,Stomach Neoplasms,1,0.420384215077359
+PCACFMDA-no-leak,5,371,252,hsa-mir-1280,Melanoma,1,0.1500109241473776
+PCACFMDA-no-leak,5,371,376,hsa-mir-1280,Urinary Bladder Neoplasms,1,0.17280624876579062
+PCACFMDA-no-leak,5,372,129,hsa-mir-216b,Fatty Liver,1,0.1720945030151026
+PCACFMDA-no-leak,5,372,280,hsa-mir-216b,Nasopharyngeal Neoplasms,1,0.1574583691754575
+PCACFMDA-no-leak,5,373,92,hsa-mir-297,Colorectal Neoplasms,1,0.35003244526559135
+PCACFMDA-no-leak,5,373,162,hsa-mir-297,Heart Failure,1,0.5517715267973609
+PCACFMDA-no-leak,5,377,100,hsa-mir-659,Dementia,1,0.010025032911362182
+PCACFMDA-no-leak,5,381,162,hsa-mir-520f,Heart Failure,1,0.90986840002442
+PCACFMDA-no-leak,5,385,122,hsa-mir-592,Eosinophilic Esophagitis,1,0.018231447468902873
+PCACFMDA-no-leak,5,387,180,hsa-mir-1286,HPV Infection,1,0.060154564242367106
+PCACFMDA-no-leak,5,393,125,hsa-mir-766,Esophageal Neoplasms,1,0.056814126929480735
+PCACFMDA-no-leak,5,397,144,hsa-mir-1305,Glioblastoma,1,0.01186953697600333
+PCACFMDA-no-leak,5,399,144,hsa-mir-323a,Glioblastoma,1,0.7611159590110939
+PCACFMDA-no-leak,5,399,218,hsa-mir-323a,"Leukemia, Myeloid, Acute",1,0.25138077631294203
+PCACFMDA-no-leak,5,400,144,hsa-mir-329,Glioblastoma,1,0.10543710453625706
+PCACFMDA-no-leak,5,406,289,hsa-mir-628,Neuroblastoma,1,0.17673796527234045
+PCACFMDA-no-leak,5,407,235,hsa-mir-136,Lung Neoplasms,1,0.3655008816812163
+PCACFMDA-no-leak,5,411,323,hsa-mir-525,"Pregnancy, Ectopic",1,0.029402096401263768
+PCACFMDA-no-leak,5,412,168,hsa-mir-501,Hepatitis B,1,0.10597647418807025
+PCACFMDA-no-leak,5,414,168,hsa-mir-663,Hepatitis B,1,0.017835858631409716
+PCACFMDA-no-leak,5,417,180,hsa-mir-1287,HPV Infection,1,0.01956591679942728
+PCACFMDA-no-leak,5,420,235,hsa-mir-33b,Lung Neoplasms,1,0.6615587105266978
+PCACFMDA-no-leak,5,420,251,hsa-mir-33b,Medulloblastoma,1,0.6350889365890469
+PCACFMDA-no-leak,5,424,363,hsa-mir-331,Stomach Neoplasms,1,0.6514752101135911
+PCACFMDA-no-leak,5,425,209,hsa-mir-575,Leukemia,1,0.06567161709722635
+PCACFMDA-no-leak,5,426,209,hsa-mir-660,Leukemia,1,0.019441067997253904
+PCACFMDA-no-leak,5,432,340,hsa-mir-513b,Retinoblastoma,1,0.15955651077439897
+PCACFMDA-no-leak,5,433,340,hsa-mir-513c,Retinoblastoma,1,0.15955651077439897
+PCACFMDA-no-leak,5,436,261,hsa-mir-487b,"Muscular Disorders, Atrophic",1,0.6799710693906962
+PCACFMDA-no-leak,5,436,363,hsa-mir-487b,Stomach Neoplasms,1,0.40986690006146925
+PCACFMDA-no-leak,5,440,238,hsa-mir-557,Lupus Vulgaris,1,0.853397087414017
+PCACFMDA-no-leak,5,444,376,hsa-mir-642a,Urinary Bladder Neoplasms,1,0.7057807457105854
+PCACFMDA-no-leak,5,445,238,hsa-mir-654,Lupus Vulgaris,1,0.34574841874227746
+PCACFMDA-no-leak,5,446,363,hsa-mir-658,Stomach Neoplasms,1,0.17129510000571235
+PCACFMDA-no-leak,5,447,238,hsa-mir-662,Lupus Vulgaris,1,0.34574841874227746
+PCACFMDA-no-leak,5,450,252,hsa-mir-518e,Melanoma,1,0.005112664675298629
+PCACFMDA-no-leak,5,452,252,hsa-mir-664,Melanoma,1,0.041821550631993096
+PCACFMDA-no-leak,5,455,259,hsa-mir-561,Multiple Myeloma,1,0.06481892449406915
+PCACFMDA-no-leak,5,459,325,hsa-mir-671,Prolactinoma,1,0.1820511965140275
+PCACFMDA-no-leak,5,461,281,hsa-mir-663b,Neoplasms,1,0.0001927377182756018
+PCACFMDA-no-leak,5,470,327,hsa-mir-642b,Prostatic Neoplasms,1,0.23329565701267654
+PCACFMDA-no-leak,5,474,335,hsa-mir-1909,Rectal Neoplasms,1,0.06155156697969789
+PCACFMDA-no-leak,5,475,348,hsa-mir-1293,"Sarcoma, Kaposi",1,0.006697789876662771
+PCACFMDA-no-leak,5,483,363,hsa-mir-591,Stomach Neoplasms,1,0.0005459333266760041
+PCACFMDA-no-leak,5,485,363,hsa-mir-605,Stomach Neoplasms,1,0.0005459333266760041
+PCACFMDA-no-leak,5,134,49,hsa-mir-424,Breast Neoplasms,0,0.8329593807144071
+PCACFMDA-no-leak,5,246,69,hsa-mir-425,Cardiovascular Diseases,0,0.019070827353690197
+PCACFMDA-no-leak,5,373,86,hsa-mir-297,Cicatrix,0,0.0028277926026825675
+PCACFMDA-no-leak,5,462,262,hsa-mir-190b,Muscular Dystrophies,0,0.06648523865590146
+PCACFMDA-no-leak,5,41,243,hsa-mir-205,"Lymphoma, Large-Cell, Anaplastic",0,0.7149686203365271
+PCACFMDA-no-leak,5,287,175,hsa-mir-378d,HIV,0,0.15543676651639002
+PCACFMDA-no-leak,5,403,10,hsa-mir-1207,Adrenocortical Carcinoma,0,0.12967330474510608
+PCACFMDA-no-leak,5,411,312,hsa-mir-525,Periodontal Diseases,0,0.051177556894026144
+PCACFMDA-no-leak,5,34,54,hsa-mir-194,"Carcinoma, Ductal, Breast",0,0.03506851246976922
+PCACFMDA-no-leak,5,237,382,hsa-mir-339,Wounds and Injuries,0,0.10746059608819002
+PCACFMDA-no-leak,5,213,41,hsa-mir-151b,Behcet Syndrome,0,0.09659470302792737
+PCACFMDA-no-leak,5,248,365,hsa-mir-4306,Stroke,0,0.036048627236261135
+PCACFMDA-no-leak,5,268,310,hsa-mir-526a,Patau Syndrome,0,0.0064855303522543956
+PCACFMDA-no-leak,5,97,370,hsa-mir-566,Tongue Neoplasms,0,0.026419591867968256
+PCACFMDA-no-leak,5,171,98,hsa-mir-127,Cystic Fibrosis,0,0.03585635502506623
+PCACFMDA-no-leak,5,0,86,hsa-mir-125a,Cicatrix,0,0.025634992897571485
+PCACFMDA-no-leak,5,89,38,hsa-mir-374b,Autoimmune Diseases,0,0.019830284930607334
+PCACFMDA-no-leak,5,128,144,hsa-mir-301b,Glioblastoma,0,0.6051086852960652
+PCACFMDA-no-leak,5,12,174,hsa-mir-16,HEV,0,0.3279724881479678
+PCACFMDA-no-leak,5,309,139,hsa-mir-216a,Gastric Neoplasms,0,0.11049032143385931
+PCACFMDA-no-leak,5,162,39,hsa-let-7g,Azoospermia,0,0.4784998117548934
+PCACFMDA-no-leak,5,384,135,hsa-mir-873,Focal Epithelial Hyperplasia,0,0.011855317497796374
+PCACFMDA-no-leak,5,171,203,hsa-mir-127,"Kidney Failure, Chronic",0,0.2769464186517571
+PCACFMDA-no-leak,5,348,210,hsa-mir-574,"Leukemia, Acute",0,0.039187727120814295
+PCACFMDA-no-leak,5,9,221,hsa-mir-145,"Leukemia-Lymphoma, Adult T-Cell",0,0.906552440501209
+PCACFMDA-no-leak,5,443,45,hsa-mir-611,Brain Injuries,0,0.015420481391398884
+PCACFMDA-no-leak,5,33,15,hsa-mir-193b,Alzheimer Disease,0,0.6154288945581561
+PCACFMDA-no-leak,5,144,108,hsa-mir-181c,Diabetic Retinopathy,0,0.0882604388530842
+PCACFMDA-no-leak,5,486,379,hsa-mir-610,Vascular Diseases,0,0.04272256296257291
+PCACFMDA-no-leak,5,342,182,hsa-mir-98,Hyperglycemia,0,0.028347350247527693
+PCACFMDA-no-leak,5,296,168,hsa-mir-1202,Hepatitis B,0,0.009284247058058533
+PCACFMDA-no-leak,5,48,197,hsa-mir-26b,Ischemia,0,0.3773401106722221
+PCACFMDA-no-leak,5,133,343,hsa-mir-376c,RNA Virus Infections,0,0.03196451615322031
+PCACFMDA-no-leak,5,66,308,hsa-mir-1302,Papilary thyroid carcinoma,0,0.01198906357456538
+PCACFMDA-no-leak,5,473,46,hsa-mir-1183,Brain Injury,0,0.014990461983930616
+PCACFMDA-no-leak,5,196,209,hsa-mir-105,Leukemia,0,0.09951268240135777
+PCACFMDA-no-leak,5,383,364,hsa-mir-720,Stomach Neoplasms ,0,0.10414030344184129
+PCACFMDA-no-leak,5,350,363,hsa-mir-124a,Stomach Neoplasms,0,0.0005459333266760041
+PCACFMDA-no-leak,5,10,255,hsa-mir-150,Metabolic Diseases,0,0.08742099055981777
+PCACFMDA-no-leak,5,86,338,hsa-mir-345,Retinal Degeneration,0,0.18310985665336071
+PCACFMDA-no-leak,5,70,283,hsa-mir-18a,"Neoplasms, Glandular and Epithelial",0,0.05646296595211888
+PCACFMDA-no-leak,5,356,214,hsa-mir-185,"Leukemia, lymphoblastic, Chronic",0,0.04696641881768125
+PCACFMDA-no-leak,5,254,271,hsa-mir-495,Myocardial Ischemia,0,0.17542773448997412
+PCACFMDA-no-leak,5,312,197,hsa-mir-323b,Ischemia,0,0.1482228520008836
+PCACFMDA-no-leak,5,200,24,hsa-mir-326,"Aortic Aneurysm, Abdominal",0,0.019565470712084428
+PCACFMDA-no-leak,5,479,313,hsa-mir-524,Periodontitis,0,0.05158224048462537
+PCACFMDA-no-leak,5,323,88,hsa-mir-500b,Colitis,0,0.005635613379592246
+PCACFMDA-no-leak,5,171,225,hsa-mir-127,Liposarcoma,0,0.1429282652262655
+PCACFMDA-no-leak,5,281,1,hsa-mir-302e,Acquired Immunodeficiency Syndrome,0,0.07796265461084011
+PCACFMDA-no-leak,5,120,106,hsa-mir-132,"Diabetes Mellitus, Type 2",0,0.5568622785293542
+PCACFMDA-no-leak,5,187,76,hsa-mir-598,Cerebral Ischemia,0,0.01711050749876018
+PCACFMDA-no-leak,5,80,117,hsa-mir-30c,"Encephalomyelitis, Autoimmune, Experimental",0,0.04423213907725201
+PCACFMDA-no-leak,5,372,367,hsa-mir-216b,Synapses,0,0.022560951382956905
+PCACFMDA-no-leak,5,183,294,hsa-mir-431,"Nevus, Pigmented",0,0.03330974992673017
+PCACFMDA-no-leak,5,29,45,hsa-mir-182,Brain Injuries,0,0.062001732716441896
+PCACFMDA-no-leak,5,89,191,hsa-mir-374b,Inflammatory Bowel Diseases,0,0.11290536083357637
+PCACFMDA-no-leak,5,98,162,hsa-mir-582,Heart Failure,0,0.026426880828156078
+PCACFMDA-no-leak,5,271,369,hsa-mir-625,Thyroid Neoplasms,0,0.6479245257890123
+PCACFMDA-no-leak,5,227,157,hsa-mir-298,HCV,0,0.010222152399081079
+PCACFMDA-no-leak,5,377,140,hsa-mir-659,"Gastritis, Atrophic",0,0.0035847530156499696
+PCACFMDA-no-leak,5,404,312,hsa-mir-154,Periodontal Diseases,0,0.170187125700654
+PCACFMDA-no-leak,5,22,248,hsa-mir-10b,Lymphoproliferative Disorders,0,0.08837823157779054
+PCACFMDA-no-leak,5,333,230,hsa-mir-527,Liver Failure,0,0.04080278156739502
+PCACFMDA-no-leak,5,126,155,hsa-mir-28,HBV Infection,0,0.18008307455895542
+PCACFMDA-no-leak,5,382,38,hsa-mir-520g,Autoimmune Diseases,0,0.038952296013219104
+PCACFMDA-no-leak,5,60,155,hsa-mir-1180,HBV Infection,0,0.07124055672704827
+PCACFMDA-no-leak,5,274,61,hsa-mir-638,"Carcinoma, Oral",0,0.02059471255807485
+PCACFMDA-no-leak,5,387,74,hsa-mir-1286,Cerebral Hemorrhage,0,0.029739125261766648
+PCACFMDA-no-leak,5,307,119,hsa-mir-208a,Endometriosis,0,0.8621879975952513
+PCACFMDA-no-leak,5,338,61,hsa-mir-636,"Carcinoma, Oral",0,0.011283320954989535
+PCACFMDA-no-leak,5,449,20,hsa-mir-935,Anoxia,0,0.009039931063435298
+PCACFMDA-no-leak,5,491,82,hsa-mir-1227,Cholesteatoma,0,0.014093707167531732
+PCACFMDA-no-leak,5,266,262,hsa-mir-520c,Muscular Dystrophies,0,0.1794838067207863
+PCACFMDA-no-leak,5,199,3,hsa-mir-708,Acute Coronary Syndrome,0,0.19224635809939083
+PCACFMDA-no-leak,5,268,103,hsa-mir-526a,Diabetes Complications,0,0.001327559657386305
+PCACFMDA-no-leak,5,451,272,hsa-mir-621,Myocardial Reperfusion Injury,0,0.017110116680184802
+PCACFMDA-no-leak,5,160,123,hsa-mir-498,Ependymoma,0,0.17221252144127586
+PCACFMDA-no-leak,5,468,337,hsa-mir-521,Reperfusion Injury,0,0.06317000776725437
+PCACFMDA-no-leak,5,204,112,hsa-mir-1245a,Drug-Induced Liver Injury,0,0.006786249559936644
+PCACFMDA-no-leak,5,401,357,hsa-mir-544a,SIV Infection,0,0.015619336644086447
+PCACFMDA-no-leak,5,223,30,hsa-mir-22,"Arthritis, Psoriatic",0,0.12878195642913284
+PCACFMDA-no-leak,5,295,181,hsa-mir-572,Huntington Disease,0,0.10287380833827824
+PCACFMDA-no-leak,5,123,326,hsa-mir-15b,Prostate Neoplasms,0,0.8002156673986567
+PCACFMDA-no-leak,5,211,324,hsa-mir-1471,Prion Diseases,0,0.03860160133069101
+PCACFMDA-no-leak,5,99,318,hsa-mir-589,Polycythemia Vera,0,0.05102102621343995
+PCACFMDA-no-leak,5,273,246,hsa-mir-632,"Lymphoma, Primary Effusion",0,0.030424757705131505
+PCACFMDA-no-leak,5,22,286,hsa-mir-10b,Nerve Sheath Neoplasms,0,0.07337101343956835
+PCACFMDA-no-leak,5,378,211,hsa-mir-377,"Leukemia, B-Cell",0,0.08481203279562105
+PCACFMDA-no-leak,5,186,99,hsa-mir-550a,"Cystitis, Interstitial",0,0.19848247172216454
+PCACFMDA-no-leak,5,198,251,hsa-mir-302c,Medulloblastoma,0,0.8467788723839912
+PCACFMDA-no-leak,5,198,217,hsa-mir-302c,"Leukemia, Myeloid",0,0.20483461100753142
+PCACFMDA-no-leak,5,252,331,hsa-mir-488,"Pulmonary Disease, Chronic Obstructive",0,0.15807603695985512
+PCACFMDA-no-leak,5,456,210,hsa-mir-599,"Leukemia, Acute",0,0.00630313609401011
+PCACFMDA-no-leak,5,410,198,hsa-mir-523,Ischemic Preconditioning,0,0.0016377032748202912
+PCACFMDA-no-leak,5,408,334,hsa-mir-300,Radiation Injuries,0,0.022011039333212128
+PCACFMDA-no-leak,5,434,303,hsa-mir-668,Ovarian Neoplasms,0,0.021823892400581878
+PCACFMDA-no-leak,5,177,286,hsa-mir-486,Nerve Sheath Neoplasms,0,0.058635075329982134
+PCACFMDA-no-leak,5,315,370,hsa-mir-370,Tongue Neoplasms,0,0.07931056621150011
+PCACFMDA-no-leak,5,152,269,hsa-mir-765,Myeloproliferative Disorders,0,0.1500162162897791
+PCACFMDA-no-leak,5,322,225,hsa-mir-500a,Liposarcoma,0,0.1256727401723069
+PCACFMDA-no-leak,5,325,171,hsa-mir-508,"Hepatitis C, Chronic",0,0.031295349475594876
+PCACFMDA-no-leak,5,459,364,hsa-mir-671,Stomach Neoplasms ,0,0.07467620826285086
+PCACFMDA-no-leak,5,262,168,hsa-mir-519d,Hepatitis B,0,0.07515526229246419
+PCACFMDA-no-leak,5,168,37,hsa-mir-497,Autistic Disorder,0,0.6884736886600044
+PCACFMDA-no-leak,5,3,178,hsa-mir-198,HIV-1,0,0.0937427506132904
+PCACFMDA-no-leak,5,266,249,hsa-mir-520c,Marek Disease,0,0.16737293577504217
+PCACFMDA-no-leak,5,70,194,hsa-mir-18a,Intervertebral Disk,0,0.009911483230344435
+PCACFMDA-no-leak,5,374,40,hsa-mir-567,Barrett Esophagus,0,0.028691112030231638
+PCACFMDA-no-leak,5,317,10,hsa-mir-379,Adrenocortical Carcinoma,0,0.337179621331294
+PCACFMDA-no-leak,5,114,221,hsa-mir-382,"Leukemia-Lymphoma, Adult T-Cell",0,0.14832661084968538
+PCACFMDA-no-leak,5,91,124,hsa-mir-421,Erythropoiesis,0,0.010035496378829308
+PCACFMDA-no-leak,5,294,151,hsa-mir-542,Granulosa Cell Tumor,0,0.03851662767307474
+PCACFMDA-no-leak,5,108,120,hsa-mir-100,Endomyocardial Fibrosis,0,0.17856228172689936
+PCACFMDA-no-leak,5,382,348,hsa-mir-520g,"Sarcoma, Kaposi",0,0.11142445313570629
+PCACFMDA-no-leak,5,50,228,hsa-mir-34b,Liver Diseases,0,0.33219213827935956
+PCACFMDA-no-leak,5,128,185,hsa-mir-301b,Hypertrophy,0,0.14226674479706097
+PCACFMDA-no-leak,5,461,297,hsa-mir-663b,Oligodendroglioma,0,0.004449185805586656
+PCACFMDA-no-leak,5,80,360,hsa-mir-30c,Small Cell Lung Carcinoma,0,0.04331268451462936
+PCACFMDA-no-leak,5,316,274,hsa-mir-371,Myocardium,0,0.023769297580591157
+PCACFMDA-no-leak,5,480,104,hsa-mir-551a,Diabetes Mellitus,0,0.05103250033021538
+PCACFMDA-no-leak,5,115,183,hsa-mir-483,Hyperlipidemias,0,0.03063159708454161
+PCACFMDA-no-leak,5,273,119,hsa-mir-632,Endometriosis,0,0.23725188958708193
+PCACFMDA-no-leak,5,358,27,hsa-mir-504,Aortic Valve Stenosis,0,0.14409854279315978
+PCACFMDA-no-leak,5,451,157,hsa-mir-621,HCV,0,0.004911835371425701
+PCACFMDA-no-leak,5,193,378,hsa-mir-373,Vascular Calcification,0,0.03589347601686659
+PCACFMDA-no-leak,5,354,31,hsa-mir-760,"Arthritis, Rheumatoid",0,0.059811454036151415
+PCACFMDA-no-leak,5,333,340,hsa-mir-527,Retinoblastoma,0,0.013767342780031694
+PCACFMDA-no-leak,5,424,129,hsa-mir-331,Fatty Liver,0,0.14994859765546917
+PCACFMDA-no-leak,5,60,280,hsa-mir-1180,Nasopharyngeal Neoplasms,0,0.010255593667943482
+PCACFMDA-no-leak,5,139,287,hsa-mir-107,Nervous System Diseases,0,0.037354519252241584
+PCACFMDA-no-leak,5,422,95,hsa-mir-487a,Creutzfeldt-Jakob Syndrome,0,0.013475845652127201
+PCACFMDA-no-leak,5,313,374,hsa-mir-330,Trophoblasts,0,0.14586930041432766
+PCACFMDA-no-leak,5,390,353,hsa-mir-593,"Scleroderma, Localized",0,0.003493363795652986
+PCACFMDA-no-leak,5,230,94,hsa-mir-302d,Coronary Artery Disease,0,0.19723524633709297
+PCACFMDA-no-leak,5,402,148,hsa-mir-544b,"Glomerulonephritis, IGA",0,0.11421518630151326
+PCACFMDA-no-leak,5,478,183,hsa-mir-518f,Hyperlipidemias,0,0.009296688446591806
+PCACFMDA-no-leak,5,390,44,hsa-mir-593,Bladder Neoplasms,0,0.014898629863576863
+PCACFMDA-no-leak,5,367,263,hsa-mir-630,"Muscular Dystrophy, Duchenne",0,0.16184596105010218
+PCACFMDA-no-leak,5,316,325,hsa-mir-371,Prolactinoma,0,0.035962604476764304
+PCACFMDA-no-leak,5,362,355,hsa-mir-941,Sepsis,0,0.07795140383418728
+PCACFMDA-no-leak,5,76,74,hsa-mir-27a,Cerebral Hemorrhage,0,0.25207651885178
+PCACFMDA-no-leak,5,150,265,hsa-mir-485,Musculoskeletal Abnormalities,0,0.17211598722515856
+PCACFMDA-no-leak,5,62,164,hsa-mir-1246,Hemangioma,0,0.05013554334587881
+PCACFMDA-no-leak,5,142,312,hsa-mir-144,Periodontal Diseases,0,0.14385151964156487
+PCACFMDA-no-leak,5,473,114,hsa-mir-1183,Dyspepsia,0,0.010614941880080697
+PCACFMDA-no-leak,5,254,97,hsa-mir-495,Cryptosporidium,0,0.09675155052512784
+PCACFMDA-no-leak,5,369,358,hsa-mir-1273c,Sjogren's Syndrome,0,0.015427004749268967
+PCACFMDA-no-leak,5,291,280,hsa-mir-378h,Nasopharyngeal Neoplasms,0,0.2388912630143606
+PCACFMDA-no-leak,5,446,39,hsa-mir-658,Azoospermia,0,0.06187398633535868
+PCACFMDA-no-leak,5,295,216,hsa-mir-572,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",0,0.18701960508483903
+PCACFMDA-no-leak,5,84,32,hsa-mir-33a,Asthma,0,0.18481458810030366
+PCACFMDA-no-leak,5,223,117,hsa-mir-22,"Encephalomyelitis, Autoimmune, Experimental",0,0.08032308806727088
+PCACFMDA-no-leak,5,93,28,hsa-mir-452,"Arrhythmias, Cardiac",0,0.06810026970713219
+PCACFMDA-no-leak,5,388,30,hsa-mir-1322,"Arthritis, Psoriatic",0,0.020384091470190987
+PCACFMDA-no-leak,5,197,242,hsa-mir-147b,"Lymphoma, Large B-Cell, Diffuse",0,0.1023501898082148
+PCACFMDA-no-leak,5,350,181,hsa-mir-124a,Huntington Disease,0,0.009350601844764677
+PCACFMDA-no-leak,5,278,101,hsa-mir-922,Demyelinating Diseases,0,0.03662858286515244
+PCACFMDA-no-leak,5,353,296,hsa-mir-571,Odontogenic Tumors,0,0.030499438177788957
+PCACFMDA-no-leak,5,283,224,hsa-mir-2861,Lipid Metabolism Disorders,0,0.00922680246285604
+PCACFMDA-no-leak,5,420,51,hsa-mir-33b,Burns,0,0.02872155206141381
+PCACFMDA-no-leak,5,165,142,hsa-mir-149,Gerstmann-Straussler-Scheinker Disease,0,0.04356648692226964
+PCACFMDA-no-leak,5,437,286,hsa-mir-511,Nerve Sheath Neoplasms,0,0.029633546197118922
+PCACFMDA-no-leak,5,356,374,hsa-mir-185,Trophoblasts,0,0.1210890855846059
+PCACFMDA-no-leak,5,278,202,hsa-mir-922,"Kidney Failure, Acute",0,0.016688876097532536
+PCACFMDA-no-leak,5,288,277,hsa-mir-378e,Myositis Ossificans,0,0.034470411239540255
+PCACFMDA-no-leak,5,474,125,hsa-mir-1909,Esophageal Neoplasms,0,0.056814126929480735
+PCACFMDA-no-leak,5,257,342,hsa-mir-513a,"Rhinitis, Allergic, Perennial",0,0.19495771853358426
+PCACFMDA-no-leak,5,102,377,hsa-mir-635,Uterine Cervical Neoplasms,0,0.04216442853175825
+PCACFMDA-no-leak,5,187,362,hsa-mir-598,Stomach Diseases,0,0.024313843559030622
+PCACFMDA-no-leak,5,177,131,hsa-mir-486,"Fatty Liver, Non-Alcoholic",0,0.20357953863453962
+PCACFMDA-no-leak,5,173,182,hsa-mir-422a,Hyperglycemia,0,0.026314447996712075
+PCACFMDA-no-leak,5,44,87,hsa-mir-215,Cocaine-Related Disorders,0,0.06580496371436656
+PCACFMDA-no-leak,5,488,26,hsa-mir-189,Aortic Valve Insufficiency,0,0.03965418915578741
+PCACFMDA-no-leak,5,454,23,hsa-mir-933,Anxiety Disorders,0,0.060482823655494254
+PCACFMDA-no-leak,5,86,200,hsa-mir-345,Keratoconus,0,0.03265911141431512
+PCACFMDA-no-leak,5,50,288,hsa-mir-34b,Neurilemmoma,0,0.10422649246546639
+PCACFMDA-no-leak,5,187,226,hsa-mir-598,Liver Cirrhosis,0,0.07557505482537319
+PCACFMDA-no-leak,5,94,280,hsa-mir-454,Nasopharyngeal Neoplasms,0,0.25183749355905644
+PCACFMDA-no-leak,5,46,244,hsa-mir-223,"Lymphoma, Mantle-Cell",0,0.8595746511899585
+PCACFMDA-no-leak,5,457,381,hsa-mir-614,Waldenstrom Macroglobulinemia,0,0.05510969254445657
+PCACFMDA-no-leak,5,426,362,hsa-mir-660,Stomach Diseases,0,0.011174749991923296
+PCACFMDA-no-leak,5,460,358,hsa-mir-188,Sjogren's Syndrome,0,0.09471508463583427
+PCACFMDA-no-leak,5,484,6,hsa-mir-595,Adenoma,0,0.011538013438526562
+PCACFMDA-no-leak,5,387,277,hsa-mir-1286,Myositis Ossificans,0,0.012028301024953118
+PCACFMDA-no-leak,5,479,260,hsa-mir-524,Multiple Sclerosis,0,0.09531238250417581
+PCACFMDA-no-leak,5,29,200,hsa-mir-182,Keratoconus,0,0.11168675164800945
+PCACFMDA-no-leak,5,246,345,hsa-mir-425,Sarcoma,0,0.06425483481034748
+PCACFMDA-no-leak,5,93,103,hsa-mir-452,Diabetes Complications,0,0.006729670758547357
+PCACFMDA-no-leak,5,122,104,hsa-mir-139,Diabetes Mellitus,0,0.19145566725066987
+PCACFMDA-no-leak,5,163,160,hsa-let-7i,"Heart Defects, Congenital",0,0.5933491807859533
+PCACFMDA-no-leak,5,150,112,hsa-mir-485,Drug-Induced Liver Injury,0,0.045947147508201495
+PCACFMDA-no-leak,5,152,240,hsa-mir-765,"Lymphoma, B-Cell",0,0.14243394853132796
+PCACFMDA-no-leak,5,432,291,hsa-mir-513b,Neurofibromatosis 2,0,0.0924238022268854
+PCACFMDA-no-leak,5,410,320,hsa-mir-523,Precursor Cell Lymphoblastic Leukemia-Lymphoma,0,0.017611490033534447
+PCACFMDA-no-leak,5,172,143,hsa-mir-296,Giant Cell Tumors,0,0.014963062690019518
+PCACFMDA-no-leak,5,27,127,hsa-mir-17,Eye Abnormalities,0,0.12078782592399415
+PCACFMDA-no-leak,5,155,327,hsa-mir-30e,Prostatic Neoplasms,0,0.8582987789779092
+PCACFMDA-no-leak,5,309,101,hsa-mir-216a,Demyelinating Diseases,0,0.0773921817140526
+PCACFMDA-no-leak,5,176,179,hsa-mir-328,Hodgkin Disease,0,0.3666965761332112
+PCACFMDA-no-leak,5,296,76,hsa-mir-1202,Cerebral Ischemia,0,0.0031707438691246474
+PCACFMDA-no-leak,5,12,292,hsa-mir-16,"Neuroma, Acoustic",0,0.1872851318518387
+PCACFMDA-no-leak,5,257,209,hsa-mir-513a,Leukemia,0,0.3121230412986554
+PCACFMDA-no-leak,5,313,288,hsa-mir-330,Neurilemmoma,0,0.09242136945979623
+PCACFMDA-no-leak,5,181,265,hsa-mir-212,Musculoskeletal Abnormalities,0,0.21589565741310066
+PCACFMDA-no-leak,5,248,375,hsa-mir-4306,"Tuberculosis, Pulmonary",0,0.04771019757060658
+PCACFMDA-no-leak,5,47,313,hsa-mir-25,Periodontitis,0,0.4623288727369204
+PCACFMDA-no-leak,5,133,269,hsa-mir-376c,Myeloproliferative Disorders,0,0.17244226162952023
+PCACFMDA-no-leak,5,226,244,hsa-mir-24,"Lymphoma, Mantle-Cell",0,0.6934578282448056
+PCACFMDA-no-leak,5,412,50,hsa-mir-501,Burkitt Lymphoma,0,0.10060320407685897
+PCACFMDA-no-leak,5,261,38,hsa-mir-519c,Autoimmune Diseases,0,0.020952203915415687
+PCACFMDA-no-leak,5,9,359,hsa-mir-145,Skin Neoplasms,0,0.9185149829764342
+PCACFMDA-no-leak,5,488,200,hsa-mir-189,Keratoconus,0,0.008490035843273826
+PCACFMDA-no-leak,5,310,319,hsa-mir-217,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,0,0.16380448413594945
+PCACFMDA-no-leak,5,11,133,hsa-mir-15a,Fibrosarcoma,0,0.7462611290318718
+PCACFMDA-no-leak,5,415,346,hsa-mir-1181,"Sarcoma, Ewing",0,0.06898135941401248
+PCACFMDA-no-leak,5,405,224,hsa-mir-545,Lipid Metabolism Disorders,0,0.00953043881636842
+PCACFMDA-no-leak,5,407,65,hsa-mir-136,Cardiomegaly,0,0.09473410146666146
+PCACFMDA-no-leak,5,349,242,hsa-mir-1233,"Lymphoma, Large B-Cell, Diffuse",0,0.03881854911241063
+PCACFMDA-no-leak,5,12,190,hsa-mir-16,Inflammation,0,0.8791349326690261
+PCACFMDA-no-leak,5,242,141,hsa-mir-374a,Gastrointestinal Neoplasms,0,0.2131031001315599
+PCACFMDA-no-leak,5,63,25,hsa-mir-1247,"Aortic Aneurysm, Thoracic",0,0.0585758913723736
+PCACFMDA-no-leak,5,254,298,hsa-mir-495,Osteoarthritis,0,0.18334562232067864
+PCACFMDA-no-leak,5,20,222,hsa-mir-103a,"Leukoplakia, Oral",0,0.08226124295839572
+PCACFMDA-no-leak,5,379,194,hsa-mir-325,Intervertebral Disk,0,0.024881185819368677
+PCACFMDA-no-leak,5,247,200,hsa-mir-4257,Keratoconus,0,0.004031248368091005
+PCACFMDA-no-leak,5,153,292,hsa-mir-29c,"Neuroma, Acoustic",0,0.2304141380455178
+PCACFMDA-no-leak,5,144,261,hsa-mir-181c,"Muscular Disorders, Atrophic",0,0.883208184283304
+PCACFMDA-no-leak,5,22,353,hsa-mir-10b,"Scleroderma, Localized",0,0.006723912808826236
+PCACFMDA-no-leak,5,67,257,hsa-mir-146b,Moyamoya Disease,0,0.17302208081417694
+PCACFMDA-no-leak,5,117,19,hsa-let-7c,"Angina, Unstable",0,0.005276979351999045
+PCACFMDA-no-leak,5,320,288,hsa-mir-492,Neurilemmoma,0,0.08409074211518687
+PCACFMDA-no-leak,5,85,127,hsa-mir-342,Eye Abnormalities,0,0.09495716427139353
+PCACFMDA-no-leak,5,463,227,hsa-mir-1299,"Liver Cirrhosis, Biliary",0,0.010293853293597648
+PCACFMDA-no-leak,5,127,201,hsa-mir-301a,Kidney Diseases,0,0.09286339114941414
+PCACFMDA-no-leak,5,293,298,hsa-mir-455,Osteoarthritis,0,0.1387886998936415
+PCACFMDA-no-leak,5,22,121,hsa-mir-10b,"Endothelium, Vascular",0,0.0037086511779629325
+PCACFMDA-no-leak,5,78,38,hsa-mir-30a,Autoimmune Diseases,0,0.08598966512361951
+PCACFMDA-no-leak,5,325,215,hsa-mir-508,"Leukemia, Lymphocytic, Chronic, B-Cell",0,0.15580970182474665
+PCACFMDA-no-leak,5,480,349,hsa-mir-551a,"Sarcoma, Synovial",0,0.039893156347616233
+PCACFMDA-no-leak,5,48,186,hsa-mir-26b,"Hypertrophy, Left Ventricular",0,0.3325719934696483
+PCACFMDA-no-leak,5,427,346,hsa-mir-640,"Sarcoma, Ewing",0,0.16478819708791606
+PCACFMDA-no-leak,5,193,209,hsa-mir-373,Leukemia,0,0.6634172733095254
+PCACFMDA-no-leak,5,201,347,hsa-mir-92b,"Sarcoma, Ewing's",0,0.14292039071449178
+PCACFMDA-no-leak,5,455,365,hsa-mir-561,Stroke,0,0.12440844800864846
+PCACFMDA-no-leak,5,285,377,hsa-mir-378b,Uterine Cervical Neoplasms,0,0.12390448707801775
+PCACFMDA-no-leak,5,273,153,hsa-mir-632,"Hamartoma Syndrome, Multiple",0,0.02058697191477786
+PCACFMDA-no-leak,5,282,268,hsa-mir-302f,Myelodysplastic Syndromes,0,0.4917660963426025
+PCACFMDA-no-leak,5,200,138,hsa-mir-326,Frontotemporal Lobar Degeneration,0,0.1893495243951772
+PCACFMDA-no-leak,5,448,52,hsa-mir-769,Carcinoma,0,0.09146041689037104
+PCACFMDA-no-leak,5,15,227,hsa-mir-133a,"Liver Cirrhosis, Biliary",0,0.37432465688065586
+PCACFMDA-no-leak,5,349,164,hsa-mir-1233,Hemangioma,0,0.010681206060086363
+PCACFMDA-no-leak,5,173,347,hsa-mir-422a,"Sarcoma, Ewing's",0,0.13162223889870922
+PCACFMDA-no-leak,5,485,280,hsa-mir-605,Nasopharyngeal Neoplasms,0,0.0010072171428608002
+PCACFMDA-no-leak,5,463,25,hsa-mir-1299,"Aortic Aneurysm, Thoracic",0,0.06299453247320892
+PCACFMDA-no-leak,5,129,236,hsa-mir-335,"Lupus Erythematosus, Systemic",0,0.6649990158696323
+PCACFMDA-no-leak,5,488,6,hsa-mir-189,Adenoma,0,0.013942617034690926
+PCACFMDA-no-leak,5,389,28,hsa-mir-548d,"Arrhythmias, Cardiac",0,0.07017655694936714
+PCACFMDA-no-leak,5,332,3,hsa-mir-526b,Acute Coronary Syndrome,0,0.06934603738545142
+PCACFMDA-no-leak,5,361,361,hsa-mir-494,Spinal Cord Injuries,0,0.1278501589305461
+PCACFMDA-no-leak,5,352,145,hsa-mir-514a,Glioblastoma ,0,0.020103240520275387
+PCACFMDA-no-leak,5,386,6,hsa-mir-596,Adenoma,0,0.040773423968972405
+PCACFMDA-no-leak,5,83,283,hsa-mir-338,"Neoplasms, Glandular and Epithelial",0,0.037962221702841026
+PCACFMDA-no-leak,5,285,77,hsa-mir-378b,Cervical Intraepithelial Neoplasia,0,0.036358962559136086
+PCACFMDA-no-leak,5,473,149,hsa-mir-1183,Gout,0,0.07434692582049399
+PCACFMDA-no-leak,5,361,248,hsa-mir-494,Lymphoproliferative Disorders,0,0.09431843884224678
+PCACFMDA-no-leak,5,356,268,hsa-mir-185,Myelodysplastic Syndromes,0,0.5430140750666754
+PCACFMDA-no-leak,5,161,36,hsa-let-7f,Atrophy,0,0.2447439314980435
+PCACFMDA-no-leak,5,16,146,hsa-mir-133b,Glioma,0,0.971099085011591
+PCACFMDA-no-leak,5,428,186,hsa-mir-369,"Hypertrophy, Left Ventricular",0,0.056477374693830254
+PCACFMDA-no-leak,5,480,70,hsa-mir-551a,Carotid Artery Diseases,0,0.024048018054163636
+PCACFMDA-no-leak,5,22,261,hsa-mir-10b,"Muscular Disorders, Atrophic",0,0.8647452676398717
+PCACFMDA-no-leak,5,332,335,hsa-mir-526b,Rectal Neoplasms,0,0.13383657764368576
+PCACFMDA-no-leak,5,377,379,hsa-mir-659,Vascular Diseases,0,0.016365785398349496
+PCACFMDA-no-leak,5,38,146,hsa-mir-200c,Glioma,0,0.8507849682204461
+PCACFMDA-no-leak,5,256,309,hsa-mir-510,Parkinson Disease,0,0.36290460076759007
+PCACFMDA-no-leak,5,281,132,hsa-mir-302e,Fibroblasts,0,0.009010074838398874
+PCACFMDA-no-leak,5,154,90,hsa-mir-30d,Colon Neoplasms,0,0.11465326941765207
+PCACFMDA-no-leak,5,144,333,hsa-mir-181c,Pulmonary Fibrosis,0,0.011535322140798526
+PCACFMDA-no-leak,5,142,330,hsa-mir-144,Psychotic Disorders,0,0.051502681559817506
+PCACFMDA-no-leak,5,150,92,hsa-mir-485,Colorectal Neoplasms,0,0.9340682249181924
+PCACFMDA-no-leak,5,194,23,hsa-mir-383,Anxiety Disorders,0,0.18978677904877567
+PCACFMDA-no-leak,5,402,282,hsa-mir-544b,"Neoplasms, Germ Cell and Embryonal",0,0.030213097931323114
+PCACFMDA-no-leak,5,314,279,hsa-mir-361,Nasal Polyps,0,0.05037697076462853
+PCACFMDA-no-leak,5,440,130,hsa-mir-557,"Fatty Liver, Alcoholic",0,0.04762239680247821
+PCACFMDA-no-leak,5,279,238,hsa-mir-96,Lupus Vulgaris,0,0.923228671902271
+PCACFMDA-no-leak,5,472,159,hsa-mir-1266,Hearing Loss,0,0.01847368081711983
+PCACFMDA-no-leak,5,214,321,hsa-mir-181,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,0,0.01031724562403497
+PCACFMDA-no-leak,5,66,217,hsa-mir-1302,"Leukemia, Myeloid",0,0.08887456753558959
+PCACFMDA-no-leak,5,397,297,hsa-mir-1305,Oligodendroglioma,0,0.004449185805586656
+PCACFMDA-no-leak,5,242,208,hsa-mir-374a,Leprosy,0,0.024172326352003684
+PCACFMDA-no-leak,5,217,275,hsa-mir-1915,"Myocytes, Cardiac",0,0.07851567678071684
+PCACFMDA-no-leak,5,452,236,hsa-mir-664,"Lupus Erythematosus, Systemic",0,0.04793330190213234
+PCACFMDA-no-leak,5,5,323,hsa-mir-29b,"Pregnancy, Ectopic",0,0.6296306810244272
+PCACFMDA-no-leak,5,119,242,hsa-mir-106b,"Lymphoma, Large B-Cell, Diffuse",0,0.5215756112674002
+PCACFMDA-no-leak,5,391,366,hsa-mir-617,"Supranuclear Palsy, Progressive",0,0.016775073173142925
+PCACFMDA-no-leak,5,182,274,hsa-mir-381,Myocardium,0,0.11043892793924893
+PCACFMDA-no-leak,5,288,206,hsa-mir-378e,Leiomyoma,0,0.133458869205881
+PCACFMDA-no-leak,5,127,69,hsa-mir-301a,Cardiovascular Diseases,0,0.025944839911557674
+PCACFMDA-no-leak,5,265,117,hsa-mir-520b,"Encephalomyelitis, Autoimmune, Experimental",0,0.08159209510329313
+PCACFMDA-no-leak,5,10,160,hsa-mir-150,"Heart Defects, Congenital",0,0.7644408964146019
+PCACFMDA-no-leak,5,169,197,hsa-mir-548b,Ischemia,0,0.1787601379855794
+PCACFMDA-no-leak,5,402,102,hsa-mir-544b,"Dermatitis, Atopic",0,0.02164773524154031
+PCACFMDA-no-leak,5,385,24,hsa-mir-592,"Aortic Aneurysm, Abdominal",0,0.0006468700706978763
+PCACFMDA-no-leak,5,432,275,hsa-mir-513b,"Myocytes, Cardiac",0,0.16727203077134883
+PCACFMDA-no-leak,5,145,233,hsa-mir-34c,Lung Diseases,0,0.001221368285026354
+PCACFMDA-no-leak,5,97,197,hsa-mir-566,Ischemia,0,0.055230063964177914
+PCACFMDA-no-leak,5,358,179,hsa-mir-504,Hodgkin Disease,0,0.17443924987379653
+PCACFMDA-no-leak,5,322,72,hsa-mir-500a,Central Nervous System Diseases,0,0.05440718730751984
+PCACFMDA-no-leak,5,275,353,hsa-mir-661,"Scleroderma, Localized",0,0.00669177733734087
+PCACFMDA-no-leak,5,170,382,hsa-mir-10a,Wounds and Injuries,0,0.18525789637001847
+PCACFMDA-no-leak,5,111,263,hsa-mir-503,"Muscular Dystrophy, Duchenne",0,0.18266469346339995
+PCACFMDA-no-leak,5,155,301,hsa-mir-30e,Osteosarcoma,0,0.7686913354192727
+PCACFMDA-no-leak,5,314,245,hsa-mir-361,"Lymphoma, Non-Hodgkin",0,0.12474703310610707
+PCACFMDA-no-leak,5,491,166,hsa-mir-1227,Hematologic Neoplasms,0,0.043204693971178695
+PCACFMDA-no-leak,5,5,0,hsa-mir-29b,"Abortion, Habitual",0,0.7210976237838097
+PCACFMDA-no-leak,5,126,211,hsa-mir-28,"Leukemia, B-Cell",0,0.17645696997268775
+PCACFMDA-no-leak,5,27,25,hsa-mir-17,"Aortic Aneurysm, Thoracic",0,0.8055029862772081
+PCACFMDA-no-leak,5,338,274,hsa-mir-636,Myocardium,0,0.08810826983729106
+PCACFMDA-no-leak,5,18,331,hsa-mir-155,"Pulmonary Disease, Chronic Obstructive",0,0.9122708132377513
+PCACFMDA-no-leak,5,385,184,hsa-mir-592,Hypertension,0,0.02018332205661608
+PCACFMDA-no-leak,5,44,266,hsa-mir-215,Myasthenia Gravis,0,0.03474760879831592
+PCACFMDA-no-leak,5,60,234,hsa-mir-1180,"Lung Diseases, Interstitial",0,0.07067772163509038
+PCACFMDA-no-leak,5,471,261,hsa-mir-647,"Muscular Disorders, Atrophic",0,0.2172560944716831
+PCACFMDA-no-leak,5,203,113,hsa-mir-122,Dyslipidemias,0,0.3623359044035399
+PCACFMDA-no-leak,5,428,212,hsa-mir-369,"Leukemia, Biphenotypic, Acute",0,0.030740376987808946
+PCACFMDA-no-leak,5,137,120,hsa-mir-199a,Endomyocardial Fibrosis,0,0.7940698902044148
+PCACFMDA-no-leak,5,95,366,hsa-mir-505,"Supranuclear Palsy, Progressive",0,0.02634117413881955
+PCACFMDA-no-leak,5,289,159,hsa-mir-378f,Hearing Loss,0,0.046597396945231226
+PCACFMDA-no-leak,5,454,204,hsa-mir-933,Kidney Neoplasms,0,0.05239442634786742
+PCACFMDA-no-leak,5,343,320,hsa-mir-1254,Precursor Cell Lymphoblastic Leukemia-Lymphoma,0,0.004030439707077814
+PCACFMDA-no-leak,5,59,43,hsa-mir-101,Biliary Tract Neoplasms,0,0.5922030493255724
+PCACFMDA-no-leak,5,331,83,hsa-mir-522,Chondrodysplasia Punctata,0,0.0013675231413307811
+PCACFMDA-no-leak,5,407,324,hsa-mir-136,Prion Diseases,0,0.060810531392263154
+PCACFMDA-no-leak,5,368,183,hsa-mir-1179,Hyperlipidemias,0,0.007672072159960878
+PCACFMDA-no-leak,5,279,175,hsa-mir-96,HIV,0,0.43817073318005395
+PCACFMDA-no-leak,5,478,172,hsa-mir-518f,"Hepatitis, Chronic",0,0.045252323302720034
+PCACFMDA-no-leak,5,493,27,hsa-mir-944,Aortic Valve Stenosis,0,0.04971037266633519
+PCACFMDA-no-leak,5,422,187,hsa-mir-487a,Hypopharyngeal Neoplasms,0,0.017347267157439002
+PCACFMDA-no-leak,5,151,7,hsa-mir-509,Adenoviridae Infections,0,0.6991614352178291
+PCACFMDA-no-leak,5,478,68,hsa-mir-518f,"Cardiomyopathy, Hypertrophic",0,0.0397772558226747
+PCACFMDA-no-leak,5,489,166,hsa-mir-3179,Hematologic Neoplasms,0,0.04945390073890043
+PCACFMDA-no-leak,5,413,242,hsa-mir-583,"Lymphoma, Large B-Cell, Diffuse",0,0.10212571759785433
+PCACFMDA-no-leak,5,352,159,hsa-mir-514a,Hearing Loss,0,0.024957518127688632
+PCACFMDA-no-leak,5,318,6,hsa-mir-489,Adenoma,0,0.011502931414446523
+PCACFMDA-no-leak,5,327,26,hsa-mir-517a,Aortic Valve Insufficiency,0,0.13217476219418114
+PCACFMDA-no-leak,5,207,144,hsa-mir-1290,Glioblastoma,0,0.17346311333901562
+PCACFMDA-no-leak,5,390,184,hsa-mir-593,Hypertension,0,0.13044797536720334
+PCACFMDA-no-leak,5,469,322,hsa-mir-616,Pre-Eclampsia,0,0.04951269466577191
+PCACFMDA-no-leak,5,350,176,hsa-mir-124a,HIV Infection,0,0.005400077771243783
+PCACFMDA-no-leak,5,46,184,hsa-mir-223,Hypertension,0,0.9618872966820773
+PCACFMDA-no-leak,5,393,121,hsa-mir-766,"Endothelium, Vascular",0,0.0002831687493795289
+PCACFMDA-no-leak,5,180,238,hsa-mir-181d,Lupus Vulgaris,0,0.8400329449934284
+PCACFMDA-no-leak,5,46,30,hsa-mir-223,"Arthritis, Psoriatic",0,0.7613776815524856
+PCACFMDA-no-leak,5,20,381,hsa-mir-103a,Waldenstrom Macroglobulinemia,0,0.3596190048300676
+PCACFMDA-no-leak,5,312,341,hsa-mir-323b,Rhabdomyosarcoma,0,0.16577828796131155
+PCACFMDA-no-leak,5,462,48,hsa-mir-190b,Brain Neoplasms,0,0.07033262530274542
+PCACFMDA-no-leak,5,421,12,hsa-mir-384,AIDS Dementia Complex,0,0.10203357995088463
+PCACFMDA-no-leak,5,474,156,hsa-mir-1909,HCMV Infection,0,0.0002831687493795289
+PCACFMDA-no-leak,5,193,79,hsa-mir-373,"Child Development Disorders, Pervasive",0,0.08240276972162972
+PCACFMDA-no-leak,5,211,241,hsa-mir-1471,"Lymphoma, Extranodal NK-T-Cell",0,0.04388713153067299
+PCACFMDA-no-leak,5,430,234,hsa-mir-3151,"Lung Diseases, Interstitial",0,0.0900475203449299
+PCACFMDA-no-leak,5,205,176,hsa-mir-1245b,HIV Infection,0,0.012378009266978672
+PCACFMDA-no-leak,5,122,51,hsa-mir-139,Burns,0,0.02151626840434943
+PCACFMDA-no-leak,5,87,366,hsa-mir-34a,"Supranuclear Palsy, Progressive",0,0.24543667931846455
+PCACFMDA-no-leak,5,385,169,hsa-mir-592,"Hepatitis B, Chronic",0,0.0050521818014994235
+PCACFMDA-no-leak,5,94,48,hsa-mir-454,Brain Neoplasms,0,0.17944777580387572
+PCACFMDA-no-leak,5,408,194,hsa-mir-300,Intervertebral Disk,0,0.016910130962272566
+PCACFMDA-no-leak,5,62,319,hsa-mir-1246,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,0,0.14997061865623765
+PCACFMDA-no-leak,5,184,358,hsa-mir-432,Sjogren's Syndrome,0,0.067120974641934
+PCACFMDA-no-leak,5,88,153,hsa-mir-362,"Hamartoma Syndrome, Multiple",0,0.05325482579228041
+PCACFMDA-no-leak,5,403,250,hsa-mir-1207,"Mastocytosis, Systemic",0,0.021704459031927463
+PCACFMDA-no-leak,5,392,365,hsa-mir-758,Stroke,0,0.07848391940151428
+PCACFMDA-no-leak,5,388,83,hsa-mir-1322,Chondrodysplasia Punctata,0,0.0015713315564595508
+PCACFMDA-no-leak,5,278,255,hsa-mir-922,Metabolic Diseases,0,0.012370786347577996
+PCACFMDA-no-leak,5,303,234,hsa-mir-1303,"Lung Diseases, Interstitial",0,0.09007762774490238
+PCACFMDA-no-leak,5,218,114,hsa-mir-199b,Dyspepsia,0,0.04712371122475305
+PCACFMDA-no-leak,5,494,23,hsa-mir-518a,Anxiety Disorders,0,0.08298446130044772
+PCACFMDA-no-leak,5,194,144,hsa-mir-383,Glioblastoma,0,0.9077591661984782
+PCACFMDA-no-leak,5,369,162,hsa-mir-1273c,Heart Failure,0,0.22755288005853613
+PCACFMDA-no-leak,5,300,217,hsa-mir-1249,"Leukemia, Myeloid",0,0.06758242017681847
+PCACFMDA-no-leak,5,399,156,hsa-mir-323a,HCMV Infection,0,0.006811444899264762
+PCACFMDA-no-leak,5,309,146,hsa-mir-216a,Glioma,0,0.7632139074768342
+PCACFMDA-no-leak,5,186,132,hsa-mir-550a,Fibroblasts,0,0.019731591081078987
+PCACFMDA-no-leak,5,115,30,hsa-mir-483,"Arthritis, Psoriatic",0,0.08766786776179016
+PCACFMDA-no-leak,5,276,381,hsa-mir-718,Waldenstrom Macroglobulinemia,0,0.029078637125027954
+PCACFMDA-no-leak,5,38,84,hsa-mir-200c,Chordoma,0,0.11040207380822514
+PCACFMDA-no-leak,5,456,52,hsa-mir-599,Carcinoma,0,0.1216478985677634
+PCACFMDA-no-leak,5,28,302,hsa-mir-181b,Osteosarcoma ,0,0.10826407282567556
+PCACFMDA-no-leak,5,251,227,hsa-mir-451a,"Liver Cirrhosis, Biliary",0,0.08635381778321502
+PCACFMDA-no-leak,5,62,326,hsa-mir-1246,Prostate Neoplasms,0,0.1664967386242588
+PCACFMDA-no-leak,5,227,236,hsa-mir-298,"Lupus Erythematosus, Systemic",0,0.08587568599806564
+PCACFMDA-no-leak,5,426,34,hsa-mir-660,Atherosclerosis,0,0.031958556026426506
+PCACFMDA-no-leak,5,395,340,hsa-mir-548c,Retinoblastoma,0,0.0204362664313984
+PCACFMDA-no-leak,5,263,270,hsa-mir-519e,Myocardial Infarction,0,0.04697178379582635
+PCACFMDA-no-leak,5,128,248,hsa-mir-301b,Lymphoproliferative Disorders,0,0.061562763169345176
+PCACFMDA-no-leak,5,346,234,hsa-mir-3940,"Lung Diseases, Interstitial",0,0.03295267945302883
+PCACFMDA-no-leak,5,4,169,hsa-mir-29a,"Hepatitis B, Chronic",0,0.5426245562383415
+PCACFMDA-no-leak,5,392,122,hsa-mir-758,Eosinophilic Esophagitis,0,0.06886496582720777
+PCACFMDA-no-leak,5,231,126,hsa-mir-3130,Esophagus,0,0.007714813220145287
+PCACFMDA-no-leak,5,459,108,hsa-mir-671,Diabetic Retinopathy,0,0.04137880910382238
+PCACFMDA-no-leak,5,450,280,hsa-mir-518e,Nasopharyngeal Neoplasms,0,0.0010072171428608002
+PCACFMDA-no-leak,5,336,221,hsa-mir-612,"Leukemia-Lymphoma, Adult T-Cell",0,0.03690249023861918
+PCACFMDA-no-leak,5,447,215,hsa-mir-662,"Leukemia, Lymphocytic, Chronic, B-Cell",0,0.003130196021080383
+PCACFMDA-no-leak,5,462,287,hsa-mir-190b,Nervous System Diseases,0,0.016667251702135507
+PCACFMDA-no-leak,5,195,335,hsa-mir-520d,Rectal Neoplasms,0,0.2723045286909202
+PCACFMDA-no-leak,5,69,211,hsa-mir-148b,"Leukemia, B-Cell",0,0.1841399633344057
+PCACFMDA-no-leak,5,319,237,hsa-mir-490,Lupus Nephritis,0,0.13422577229284163
+PCACFMDA-no-leak,5,245,189,hsa-mir-423,"Infertility, Male",0,0.18766172387161956
+PCACFMDA-no-leak,5,165,362,hsa-mir-149,Stomach Diseases,0,0.09366151408616567
+PCACFMDA-no-leak,5,355,279,hsa-mir-1827,Nasal Polyps,0,0.010769597250185909
+PCACFMDA-no-leak,5,188,336,hsa-mir-652,Renal Insufficiency,0,0.007676652251706529
+PCACFMDA-no-leak,5,353,70,hsa-mir-571,Carotid Artery Diseases,0,0.0738485868814447
+PCACFMDA-no-leak,5,69,251,hsa-mir-148b,Medulloblastoma,0,0.8687171854994644
+PCACFMDA-no-leak,5,481,200,hsa-mir-570,Keratoconus,0,0.006884461192310602
+PCACFMDA-no-leak,5,66,124,hsa-mir-1302,Erythropoiesis,0,0.002715189527591809
+PCACFMDA-no-leak,5,250,344,hsa-mir-450b,Salivary Gland Neoplasms,0,0.06981361228156321
+PCACFMDA-no-leak,5,94,147,hsa-mir-454,Glomerulonephritis,0,0.03036052709681456
+PCACFMDA-no-leak,5,229,26,hsa-mir-302b,Aortic Valve Insufficiency,0,0.13910780093261668
+PCACFMDA-no-leak,5,223,62,hsa-mir-22,"Carcinoma, Renal Cell",0,0.8995222637654244
+PCACFMDA-no-leak,5,392,364,hsa-mir-758,Stomach Neoplasms ,0,0.0333617444811933
+PCACFMDA-no-leak,5,331,101,hsa-mir-522,Demyelinating Diseases,0,0.015365687847309838
+PCACFMDA-no-leak,5,69,38,hsa-mir-148b,Autoimmune Diseases,0,0.031400693864806054
+PCACFMDA-no-leak,5,318,9,hsa-mir-489,Adrenocortical Adenoma,0,0.05765832407854396
+PCACFMDA-no-leak,5,281,59,hsa-mir-302e,"Carcinoma, Neuroendocrine",0,0.04400298187973255
+PCACFMDA-no-leak,5,268,23,hsa-mir-526a,Anxiety Disorders,0,0.03276202844565335
+PCACFMDA-no-leak,5,76,103,hsa-mir-27a,Diabetes Complications,0,0.03849927632214059
+PCACFMDA-no-leak,5,360,330,hsa-mir-151,Psychotic Disorders,0,0.035910728000611986
+PCACFMDA-no-leak,5,43,335,hsa-mir-210,Rectal Neoplasms,0,0.9185193327762936
+PCACFMDA-no-leak,5,139,68,hsa-mir-107,"Cardiomyopathy, Hypertrophic",0,0.3817843260421558
+PCACFMDA-no-leak,5,438,10,hsa-mir-3148,Adrenocortical Carcinoma,0,0.1452178080520565
+PCACFMDA-no-leak,5,264,127,hsa-mir-520a,Eye Abnormalities,0,0.05141591776405008
+PCACFMDA-no-leak,5,413,106,hsa-mir-583,"Diabetes Mellitus, Type 2",0,0.08932981925736218
+PCACFMDA-no-leak,5,299,264,hsa-mir-1234,"Muscular Dystrophy, Facioscapulohumeral",0,0.03272168597342279
+PCACFMDA-no-leak,5,88,367,hsa-mir-362,Synapses,0,0.01950240897868763
+PCACFMDA-no-leak,5,9,14,hsa-mir-145,Alopecia,0,0.7239680557520178
+PCACFMDA-no-leak,5,160,30,hsa-mir-498,"Arthritis, Psoriatic",0,0.09565296355518998
+PCACFMDA-no-leak,5,142,131,hsa-mir-144,"Fatty Liver, Non-Alcoholic",0,0.10539905307932987
+PCACFMDA-no-leak,5,255,375,hsa-mir-506,"Tuberculosis, Pulmonary",0,0.508371759576568
+PCACFMDA-no-leak,5,128,26,hsa-mir-301b,Aortic Valve Insufficiency,0,0.09892434391233836
+PCACFMDA-no-leak,5,174,348,hsa-mir-142,"Sarcoma, Kaposi",0,0.8760410188806925
+PCACFMDA-no-leak,5,288,22,hsa-mir-378e,Anus Neoplasms,0,0.048798333841445864
+PCACFMDA-no-leak,5,430,105,hsa-mir-3151,"Diabetes Mellitus, Type 1",0,0.016698440712129607
+PCACFMDA-no-leak,5,265,240,hsa-mir-520b,"Lymphoma, B-Cell",0,0.21947438355165033
+PCACFMDA-no-leak,5,242,120,hsa-mir-374a,Endomyocardial Fibrosis,0,0.11493883333341515
+PCACFMDA-no-leak,5,349,40,hsa-mir-1233,Barrett Esophagus,0,0.030437027761098193
+PCACFMDA-no-leak,5,196,62,hsa-mir-105,"Carcinoma, Renal Cell",0,0.5694284463811056
+PCACFMDA-no-leak,5,40,53,hsa-mir-204,"Carcinoma, Basal Cell",0,0.5957494394889108
+PCACFMDA-no-leak,5,210,93,hsa-mir-1469,"Colorectal Neoplasms, Hereditary Nonpolyposis",0,0.017229558578586837
+PCACFMDA-no-leak,5,204,5,hsa-mir-1245a,Adenocarcinoma,0,0.010820210785317936
+PCACFMDA-no-leak,5,388,203,hsa-mir-1322,"Kidney Failure, Chronic",0,0.0679568685814219
+PCACFMDA-no-leak,5,466,374,hsa-mir-1256,Trophoblasts,0,0.04347841798083233
+PCACFMDA-no-leak,5,130,46,hsa-mir-375,Brain Injury,0,0.03552608738981552
+PCACFMDA-no-leak,5,55,379,hsa-mir-93,Vascular Diseases,0,0.6610938966681361
+PCACFMDA-no-leak,5,365,220,hsa-mir-552,"Leukemia, Promyelocytic, Acute",0,0.06171194862427356
+PCACFMDA-no-leak,5,103,344,hsa-mir-650,Salivary Gland Neoplasms,0,0.2134749591722401
+PCACFMDA-no-leak,5,244,42,hsa-mir-411,Biliary Atresia,0,0.08069939415744103
+PCACFMDA-no-leak,5,308,250,hsa-mir-2110,"Mastocytosis, Systemic",0,0.028148750318227875
+PCACFMDA-no-leak,5,378,151,hsa-mir-377,Granulosa Cell Tumor,0,0.05914459214723331
+PCACFMDA-no-leak,5,341,213,hsa-mir-92,"Leukemia, lymphoblastic, Acute",0,0.011522147369344562
+PCACFMDA-no-leak,5,353,220,hsa-mir-571,"Leukemia, Promyelocytic, Acute",0,0.15572745427092374
+PCACFMDA-no-leak,5,5,90,hsa-mir-29b,Colon Neoplasms,0,0.6010206621189795
+PCACFMDA-no-leak,5,437,336,hsa-mir-511,Renal Insufficiency,0,0.0027596902801908835
+PCACFMDA-no-leak,5,487,51,hsa-mir-938,Burns,0,0.006980368301616
+PCACFMDA-no-leak,5,97,193,hsa-mir-566,Intellectual Disability,0,0.014832768566173443
+PCACFMDA-no-leak,5,140,125,hsa-mir-124,Esophageal Neoplasms,0,0.9571845861514091
+PCACFMDA-no-leak,5,400,363,hsa-mir-329,Stomach Neoplasms,0,0.020034205896367018
+PCACFMDA-no-leak,5,363,10,hsa-mir-32,Adrenocortical Carcinoma,0,0.8287335139069523
+PCACFMDA-no-leak,5,454,247,hsa-mir-933,"Lymphoma, T-Cell",0,0.028061370825565167
+PCACFMDA-no-leak,5,368,169,hsa-mir-1179,"Hepatitis B, Chronic",0,0.013392779388213986
+PCACFMDA-no-leak,5,350,282,hsa-mir-124a,"Neoplasms, Germ Cell and Embryonal",0,0.003328907595329508
+PCACFMDA-no-leak,5,378,150,hsa-mir-377,Graft vs Host Disease,0,0.03317529063816562
+PCACFMDA-no-leak,5,371,197,hsa-mir-1280,Ischemia,0,0.057416614693224004
+PCACFMDA-no-leak,5,332,321,hsa-mir-526b,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,0,0.03312929134660136
+PCACFMDA-no-leak,5,124,91,hsa-mir-222,Colonic Neoplasms,0,0.8955992355868635
+PCACFMDA-no-leak,5,85,260,hsa-mir-342,Multiple Sclerosis,0,0.7019108092698172
+PCACFMDA-no-leak,5,154,13,hsa-mir-30d,Albuminuria,0,0.03448790184515039
+PCACFMDA-no-leak,5,196,226,hsa-mir-105,Liver Cirrhosis,0,0.12235515034450235
+PCACFMDA-no-leak,5,451,53,hsa-mir-621,"Carcinoma, Basal Cell",0,0.5162302415752453
+PCACFMDA-no-leak,5,173,319,hsa-mir-422a,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,0,0.15659707593846933
+PCACFMDA-no-leak,5,193,337,hsa-mir-373,Reperfusion Injury,0,0.30756283382039157
+PCACFMDA-no-leak,5,212,59,hsa-mir-147a,"Carcinoma, Neuroendocrine",0,0.06213992789469984
+PCACFMDA-no-leak,5,374,143,hsa-mir-567,Giant Cell Tumors,0,0.006394174043871921
+PCACFMDA-no-leak,5,453,150,hsa-mir-767,Graft vs Host Disease,0,0.01850814083429537
+PCACFMDA-no-leak,5,174,49,hsa-mir-142,Breast Neoplasms,0,0.918681889883733
+PCACFMDA-no-leak,5,108,349,hsa-mir-100,"Sarcoma, Synovial",0,0.2686746541753696
+PCACFMDA-no-leak,5,289,199,hsa-mir-378f,Keloid,0,0.036190396258483276
+PCACFMDA-no-leak,5,326,198,hsa-mir-512,Ischemic Preconditioning,0,0.00306947024734537
+PCACFMDA-no-leak,5,75,86,hsa-mir-219,Cicatrix,0,0.010590445012137628
+PCACFMDA-no-leak,5,404,166,hsa-mir-154,Hematologic Neoplasms,0,0.16642249924183072
+PCACFMDA-no-leak,5,283,25,hsa-mir-2861,"Aortic Aneurysm, Thoracic",0,0.061327376408016686
+PCACFMDA-no-leak,5,404,220,hsa-mir-154,"Leukemia, Promyelocytic, Acute",0,0.17741027986869704
+PCACFMDA-no-leak,5,331,26,hsa-mir-522,Aortic Valve Insufficiency,0,0.022476310283861524
+PCACFMDA-no-leak,5,334,28,hsa-mir-532,"Arrhythmias, Cardiac",0,0.10256715799126619
+PCACFMDA-no-leak,5,218,78,hsa-mir-199b,Cervical Neoplasms,0,0.18243110052376216
+PCACFMDA-no-leak,5,196,172,hsa-mir-105,"Hepatitis, Chronic",0,0.09383690556873332
+PCACFMDA-no-leak,5,469,92,hsa-mir-616,Colorectal Neoplasms,0,0.11323444707065698
+PCACFMDA-no-leak,5,157,308,hsa-mir-19a,Papilary thyroid carcinoma,0,0.04127095695635126
+PCACFMDA-no-leak,5,0,144,hsa-mir-125a,Glioblastoma,0,0.9360610464650254
+PCACFMDA-no-leak,5,115,241,hsa-mir-483,"Lymphoma, Extranodal NK-T-Cell",0,0.0908674444770979
+PCACFMDA-no-leak,5,210,260,hsa-mir-1469,Multiple Sclerosis,0,0.045938687466240545
+PCACFMDA-no-leak,5,168,364,hsa-mir-497,Stomach Neoplasms ,0,0.08708723239468213
+PCACFMDA-no-leak,5,301,67,hsa-mir-1271,"Cardiomyopathy, Dilated",0,0.0458631300392829
+PCACFMDA-no-leak,5,401,75,hsa-mir-544a,Cerebral Infarction,0,0.08550782512068501
+PCACFMDA-no-leak,5,337,90,hsa-mir-615,Colon Neoplasms,0,0.1296634286023084
+PCACFMDA-no-leak,5,32,174,hsa-mir-192,HEV,0,0.023661190554325123
+PCACFMDA-no-leak,5,110,174,hsa-mir-484,HEV,0,0.02714561782653902
+PCACFMDA-no-leak,5,77,355,hsa-mir-27b,Sepsis,0,0.6129689329078994
+PCACFMDA-no-leak,5,386,113,hsa-mir-596,Dyslipidemias,0,0.031950588543625286
+PCACFMDA-no-leak,5,236,281,hsa-mir-320e,Neoplasms,0,0.013319913233455445
+PCACFMDA-no-leak,5,85,98,hsa-mir-342,Cystic Fibrosis,0,0.11994336292002616
+PCACFMDA-no-leak,5,117,251,hsa-let-7c,Medulloblastoma,0,0.9176434697321934
+PCACFMDA-no-leak,5,240,136,hsa-mir-365b,Fragile X Syndrome,0,0.0781320744567199
+PCACFMDA-no-leak,5,171,223,hsa-mir-127,"Lichen Planus, Oral",0,0.26781546467377315
+PCACFMDA-no-leak,5,214,54,hsa-mir-181,"Carcinoma, Ductal, Breast",0,0.009360306772125482
+PCACFMDA-no-leak,5,259,357,hsa-mir-516a,SIV Infection,0,0.024324692793438178
+PCACFMDA-no-leak,5,131,5,hsa-mir-376a,Adenocarcinoma,0,0.628986278341759
+PCACFMDA-no-leak,5,324,234,hsa-mir-502,"Lung Diseases, Interstitial",0,0.1766267546558219
+PCACFMDA-no-leak,5,413,131,hsa-mir-583,"Fatty Liver, Non-Alcoholic",0,0.09400033965930578
+PCACFMDA-no-leak,5,308,95,hsa-mir-2110,Creutzfeldt-Jakob Syndrome,0,0.018356765734237588
+PCACFMDA-no-leak,5,6,61,hsa-let-7a,"Carcinoma, Oral",0,0.022247315936173538
+PCACFMDA-no-leak,5,345,338,hsa-mir-337,Retinal Degeneration,0,0.19502942735040196
+PCACFMDA-no-leak,5,99,141,hsa-mir-589,Gastrointestinal Neoplasms,0,0.04308807460460252
+PCACFMDA-no-leak,5,193,294,hsa-mir-373,"Nevus, Pigmented",0,0.06131961991788503
+PCACFMDA-no-leak,5,392,292,hsa-mir-758,"Neuroma, Acoustic",0,0.02175650038606799
+PCACFMDA-no-leak,5,467,320,hsa-mir-1296,Precursor Cell Lymphoblastic Leukemia-Lymphoma,0,0.02147884103313499
+PCACFMDA-no-leak,5,235,3,hsa-mir-320d,Acute Coronary Syndrome,0,0.10762320655248167
+PCACFMDA-no-leak,5,17,2,hsa-mir-146a,ACTH-Secreting Pituitary Adenoma,0,0.9511323957686896
+PCACFMDA-no-leak,5,92,136,hsa-mir-433,Fragile X Syndrome,0,0.08661323844408357
+PCACFMDA-no-leak,5,393,62,hsa-mir-766,"Carcinoma, Renal Cell",0,0.040627352324508356
+PCACFMDA-no-leak,5,392,166,hsa-mir-758,Hematologic Neoplasms,0,0.046743202662915796
+PCACFMDA-no-leak,5,395,44,hsa-mir-548c,Bladder Neoplasms,0,0.010525092034184719
+PCACFMDA-no-leak,5,67,290,hsa-mir-146b,Neurodegenerative Diseases,0,0.6600253684794343
+PCACFMDA-no-leak,5,319,270,hsa-mir-490,Myocardial Infarction,0,0.0823442511481352
+PCACFMDA-no-leak,5,235,136,hsa-mir-320d,Fragile X Syndrome,0,0.050000001099316814
+PCACFMDA-no-leak,5,15,91,hsa-mir-133a,Colonic Neoplasms,0,0.9297241215573828
+PCACFMDA-no-leak,5,284,355,hsa-mir-3196,Sepsis,0,0.0697320096228898
+PCACFMDA-no-leak,5,452,114,hsa-mir-664,Dyspepsia,0,0.011047006809122168
+PCACFMDA-no-leak,5,161,100,hsa-let-7f,Dementia,0,0.07782012321523929
+PCACFMDA-no-leak,5,232,216,hsa-mir-3186,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",0,0.03638485077532632
+PCACFMDA-no-leak,5,123,159,hsa-mir-15b,Hearing Loss,0,0.17610482796828753
+PCACFMDA-no-leak,5,207,15,hsa-mir-1290,Alzheimer Disease,0,0.11565969423548235
+PCACFMDA-no-leak,5,347,263,hsa-mir-451b,"Muscular Dystrophy, Duchenne",0,0.11792057485175436
+PCACFMDA-no-leak,5,355,201,hsa-mir-1827,Kidney Diseases,0,0.04511235339203757
+PCACFMDA-no-leak,5,213,219,hsa-mir-151b,"Leukemia, Myeloid, Chronic-Phase",0,0.1312848243493071
+PCACFMDA-no-leak,5,82,86,hsa-mir-324,Cicatrix,0,0.011462846142545849
+PCACFMDA-no-leak,5,266,130,hsa-mir-520c,"Fatty Liver, Alcoholic",0,0.14822400269231056
+PCACFMDA-no-leak,5,46,283,hsa-mir-223,"Neoplasms, Glandular and Epithelial",0,0.292220659419053
+PCACFMDA-no-leak,5,55,307,hsa-mir-93,Panic Disorder,0,0.4646442085579926
+PCACFMDA-no-leak,5,87,275,hsa-mir-34a,"Myocytes, Cardiac",0,0.8610615706824124
+PCACFMDA-no-leak,5,307,106,hsa-mir-208a,"Diabetes Mellitus, Type 2",0,0.21490349055208063
+PCACFMDA-no-leak,5,208,131,hsa-mir-1323,"Fatty Liver, Non-Alcoholic",0,0.026950869545997267
+PCACFMDA-no-leak,5,112,123,hsa-mir-99a,Ependymoma,0,0.28457238411464464
+PCACFMDA-no-leak,5,440,53,hsa-mir-557,"Carcinoma, Basal Cell",0,0.5
+PCACFMDA-no-leak,5,362,292,hsa-mir-941,"Neuroma, Acoustic",0,0.02648319582356441
+PCACFMDA-no-leak,5,68,300,hsa-mir-148a,Osteoporosis,0,0.16040463554999126
+PCACFMDA-no-leak,5,215,250,hsa-mir-181a,"Mastocytosis, Systemic",0,0.5223648264861654
+PCACFMDA-no-leak,5,338,319,hsa-mir-636,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,0,0.08128771759294103
+PCACFMDA-no-leak,5,225,127,hsa-mir-2355,Eye Abnormalities,0,0.0056164893519447595
+PCACFMDA-no-leak,5,194,364,hsa-mir-383,Stomach Neoplasms ,0,0.11546911207256887
+PCACFMDA-no-leak,5,311,79,hsa-mir-26,"Child Development Disorders, Pervasive",0,0.012650922800967955
+PCACFMDA-no-leak,5,486,73,hsa-mir-610,Cerebellar Neoplasms,0,0.02407469540569795
+PCACFMDA-no-leak,5,406,306,hsa-mir-628,Pancreatic Neoplasms,0,0.5905867300374595
+PCACFMDA-no-leak,5,384,109,hsa-mir-873,Digestive System Neoplasms,0,0.10203442304073598
+PCACFMDA-no-leak,5,425,377,hsa-mir-575,Uterine Cervical Neoplasms,0,0.058142705941789226
+PCACFMDA-no-leak,5,444,245,hsa-mir-642a,"Lymphoma, Non-Hodgkin",0,0.10044273034300204
+PCACFMDA-no-leak,5,33,50,hsa-mir-193b,Burkitt Lymphoma,0,0.33470030929514544
+PCACFMDA-no-leak,5,236,208,hsa-mir-320e,Leprosy,0,0.007764073485099028
+PCACFMDA-no-leak,5,36,17,hsa-mir-200a,Amyotrophic Lateral Sclerosis,0,0.07933892856438084
+PCACFMDA-no-leak,5,386,166,hsa-mir-596,Hematologic Neoplasms,0,0.15225082924206632
+PCACFMDA-no-leak,5,19,218,hsa-mir-208b,"Leukemia, Myeloid, Acute",0,0.5551717197286674
+PCACFMDA-no-leak,5,18,138,hsa-mir-155,Frontotemporal Lobar Degeneration,0,0.8367966755609323
+PCACFMDA-no-leak,5,220,61,hsa-mir-202,"Carcinoma, Oral",0,0.015291965385460148
+PCACFMDA-no-leak,5,35,97,hsa-mir-195,Cryptosporidium,0,0.2473310691865948
+PCACFMDA-no-leak,5,372,112,hsa-mir-216b,Drug-Induced Liver Injury,0,0.0371990749150063
+PCACFMDA-no-leak,5,172,358,hsa-mir-296,Sjogren's Syndrome,0,0.06208611921643298
+PCACFMDA-no-leak,5,84,69,hsa-mir-33a,Cardiovascular Diseases,0,0.03597971550859128
+PCACFMDA-no-leak,5,61,61,hsa-mir-1184,"Carcinoma, Oral",0,0.0012148846660970736
+PCACFMDA-no-leak,5,215,361,hsa-mir-181a,Spinal Cord Injuries,0,0.43863301805834115
+PCACFMDA-no-leak,5,382,328,hsa-mir-520g,PRRSV Infection,0,0.11263773012744338
+PCACFMDA-no-leak,5,459,304,hsa-mir-671,Ovary Syndrome,0,0.0149739896674054
+PCACFMDA-no-leak,5,379,170,hsa-mir-325,Hepatitis C,0,0.4225208967401601
+PCACFMDA-no-leak,5,42,321,hsa-mir-20a,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,0,0.26317480345019095
+PCACFMDA-no-leak,5,458,63,hsa-mir-648,"Carcinoma, Small Cell",0,0.1256297497556729
+PCACFMDA-no-leak,5,320,148,hsa-mir-492,"Glomerulonephritis, IGA",0,0.18372644040652175
+PCACFMDA-no-leak,5,52,311,hsa-mir-449a,"Pemphigus, Benign Familial",0,0.03635612860101991
+PCACFMDA-no-leak,5,409,127,hsa-mir-507,Eye Abnormalities,0,0.02133744970060629
+PCACFMDA-no-leak,5,15,27,hsa-mir-133a,Aortic Valve Stenosis,0,0.8612816724948674
+PCACFMDA-no-leak,5,452,21,hsa-mir-664,Antiphospholipid Syndrome,0,0.010468936072229536
+PCACFMDA-no-leak,5,43,340,hsa-mir-210,Retinoblastoma,0,0.9509488720230787
+PCACFMDA-no-leak,5,345,224,hsa-mir-337,Lipid Metabolism Disorders,0,0.03737475153202064
+PCACFMDA-no-leak,5,99,323,hsa-mir-589,"Pregnancy, Ectopic",0,0.024460421032645303
+PCACFMDA-no-leak,5,175,337,hsa-mir-193a,Reperfusion Injury,0,0.43031487101325216
+PCACFMDA-no-leak,5,426,37,hsa-mir-660,Autistic Disorder,0,0.10542436310451077
+PCACFMDA-no-leak,5,18,23,hsa-mir-155,Anxiety Disorders,0,0.9030074704604201
+PCACFMDA-no-leak,5,389,290,hsa-mir-548d,Neurodegenerative Diseases,0,0.1589269281040174
+PCACFMDA-no-leak,5,275,351,hsa-mir-661,Schistosomiasis,0,0.017607446858483807
+PCACFMDA-no-leak,5,434,269,hsa-mir-668,Myeloproliferative Disorders,0,0.06103797989085111
+PCACFMDA-no-leak,5,325,311,hsa-mir-508,"Pemphigus, Benign Familial",0,0.019906564768247825
+PCACFMDA-no-leak,5,114,166,hsa-mir-382,Hematologic Neoplasms,0,0.1742947097095193
+PCACFMDA-no-leak,5,192,67,hsa-mir-372,"Cardiomyopathy, Dilated",0,0.12289657939248425
+PCACFMDA-no-leak,5,299,177,hsa-mir-1234,HIV Infections,0,0.04273438765755387
+PCACFMDA-no-leak,5,363,219,hsa-mir-32,"Leukemia, Myeloid, Chronic-Phase",0,0.11829476722033537
+PCACFMDA-no-leak,5,335,206,hsa-mir-602,Leiomyoma,0,0.1608753601776872
+PCACFMDA-no-leak,5,244,125,hsa-mir-411,Esophageal Neoplasms,0,0.7431900350244781
+PCACFMDA-no-leak,5,179,149,hsa-mir-129,Gout,0,0.20549955619898932
+PCACFMDA-no-leak,5,226,133,hsa-mir-24,Fibrosarcoma,0,0.21890206057746417
+PCACFMDA-no-leak,5,92,231,hsa-mir-433,Liver Neoplasms,0,0.20119314697264978
+PCACFMDA-no-leak,5,403,381,hsa-mir-1207,Waldenstrom Macroglobulinemia,0,0.055349946437255985
+PCACFMDA-no-leak,5,120,331,hsa-mir-132,"Pulmonary Disease, Chronic Obstructive",0,0.5114596860981295
+PCACFMDA-no-leak,5,59,271,hsa-mir-101,Myocardial Ischemia,0,0.30573620274772734
+PCACFMDA-no-leak,5,57,243,hsa-mir-99b,"Lymphoma, Large-Cell, Anaplastic",0,0.1662590889427036
+PCACFMDA-no-leak,5,358,287,hsa-mir-504,Nervous System Diseases,0,0.05574644866226511
+PCACFMDA-no-leak,5,404,8,hsa-mir-154,Adrenal Cortex Neoplasms,0,0.18348471477673448
+PCACFMDA-no-leak,5,10,126,hsa-mir-150,Esophagus,0,0.19635331471674697
+PCACFMDA-no-leak,5,301,40,hsa-mir-1271,Barrett Esophagus,0,0.03821335169888567
+PCACFMDA-no-leak,5,452,162,hsa-mir-664,Heart Failure,0,0.10067160433221274
+PCACFMDA-no-leak,5,19,290,hsa-mir-208b,Neurodegenerative Diseases,0,0.17207431623161706
+PCACFMDA-no-leak,5,431,265,hsa-mir-711,Musculoskeletal Abnormalities,0,0.046866835356586145
+PCACFMDA-no-leak,5,394,302,hsa-mir-451,Osteosarcoma ,0,0.042180789486095285
+PCACFMDA-no-leak,5,482,365,hsa-mir-577,Stroke,0,0.06615237895317982
+PCACFMDA-no-leak,5,178,131,hsa-mir-519b,"Fatty Liver, Non-Alcoholic",0,0.10619717038269921
+PCACFMDA-no-leak,5,26,46,hsa-mir-152,Brain Injury,0,0.04076501728631783
+PCACFMDA-no-leak,5,374,286,hsa-mir-567,Nerve Sheath Neoplasms,0,0.02223894943264506
+PCACFMDA-no-leak,5,146,80,hsa-mir-590,Chlamydia Infections,0,0.04972758433795698
+PCACFMDA-no-leak,5,486,43,hsa-mir-610,Biliary Tract Neoplasms,0,0.061208763028653614
+PCACFMDA-no-leak,5,409,265,hsa-mir-507,Musculoskeletal Abnormalities,0,0.07918011550764258
+PCACFMDA-no-leak,5,177,180,hsa-mir-486,HPV Infection,0,0.20870484420685248
+PCACFMDA-no-leak,5,333,265,hsa-mir-527,Musculoskeletal Abnormalities,0,0.0249160666360608
+PCACFMDA-no-leak,5,218,138,hsa-mir-199b,Frontotemporal Lobar Degeneration,0,0.43737451240092085
+PCACFMDA-no-leak,5,99,264,hsa-mir-589,"Muscular Dystrophy, Facioscapulohumeral",0,0.050385108852414186
+PCACFMDA-no-leak,5,36,197,hsa-mir-200a,Ischemia,0,0.7843512628784375
+PCACFMDA-no-leak,5,219,128,hsa-mir-200,Fanconi Anemia,0,0.028706144526557047
+PCACFMDA-no-leak,5,231,8,hsa-mir-3130,Adrenal Cortex Neoplasms,0,0.02768757234374585
+PCACFMDA-no-leak,5,301,140,hsa-mir-1271,"Gastritis, Atrophic",0,0.00794348278628591
+PCACFMDA-no-leak,5,327,270,hsa-mir-517a,Myocardial Infarction,0,0.4248098572212032
+PCACFMDA-no-leak,5,298,348,hsa-mir-1231,"Sarcoma, Kaposi",0,0.006697789876662771
+PCACFMDA-no-leak,5,53,192,hsa-mir-449b,"Influenza, Human",0,0.06568807903882007
+PCACFMDA-no-leak,5,224,74,hsa-mir-224,Cerebral Hemorrhage,0,0.10388029781692325
+PCACFMDA-no-leak,5,272,41,hsa-mir-629,Behcet Syndrome,0,0.059987498852000935
+PCACFMDA-no-leak,5,244,265,hsa-mir-411,Musculoskeletal Abnormalities,0,0.1355350407086352
+PCACFMDA-no-leak,5,333,209,hsa-mir-527,Leukemia,0,0.022450450689297116
+PCACFMDA-no-leak,5,37,142,hsa-mir-200b,Gerstmann-Straussler-Scheinker Disease,0,0.03844833147014654
+PCACFMDA-no-leak,5,468,78,hsa-mir-521,Cervical Neoplasms,0,0.04403648634523254
+PCACFMDA-no-leak,5,190,82,hsa-mir-302a,Cholesteatoma,0,0.07236582022088645
+PCACFMDA-no-leak,5,129,50,hsa-mir-335,Burkitt Lymphoma,0,0.2928960794298317
+PCACFMDA-no-leak,5,487,6,hsa-mir-938,Adenoma,0,0.011538013438526562
+PCACFMDA-no-leak,5,274,219,hsa-mir-638,"Leukemia, Myeloid, Chronic-Phase",0,0.12850115142394553
+PCACFMDA-no-leak,5,349,303,hsa-mir-1233,Ovarian Neoplasms,0,0.047891666489709876
+PCACFMDA-no-leak,5,416,322,hsa-mir-448,Pre-Eclampsia,0,0.10899772463204309
+PCACFMDA-no-leak,5,150,163,hsa-mir-485,"Helplessness, Learned",0,0.10660998993287088
+PCACFMDA-no-leak,5,230,78,hsa-mir-302d,Cervical Neoplasms,0,0.07462079965790264
+PCACFMDA-no-leak,5,342,22,hsa-mir-98,Anus Neoplasms,0,0.046463880680199
+PCACFMDA-no-leak,5,442,222,hsa-mir-601,"Leukoplakia, Oral",0,0.05292391392702595
+PCACFMDA-no-leak,5,209,328,hsa-mir-135b,PRRSV Infection,0,0.07041036407733268
+PCACFMDA-no-leak,5,352,356,hsa-mir-514a,Sezary Syndrome,0,0.08451293216584356
+PCACFMDA-no-leak,5,4,344,hsa-mir-29a,Salivary Gland Neoplasms,0,0.9254929398705349
+PCACFMDA-no-leak,5,312,71,hsa-mir-323b,Cataract,0,0.028524950040316042
+PCACFMDA-no-leak,5,383,139,hsa-mir-720,Gastric Neoplasms,0,0.11747496996199892
+PCACFMDA-no-leak,5,123,265,hsa-mir-15b,Musculoskeletal Abnormalities,0,0.7238466681730578
+PCACFMDA-no-leak,5,398,229,hsa-mir-3163,"Liver Diseases, Alcoholic",0,0.012914119775304156
+PCACFMDA-no-leak,5,93,198,hsa-mir-452,Ischemic Preconditioning,0,0.003956837341876817
+PCACFMDA-no-leak,5,462,88,hsa-mir-190b,Colitis,0,0.00971163827380462
+PCACFMDA-no-leak,5,236,104,hsa-mir-320e,Diabetes Mellitus,0,0.05748450623240958
+PCACFMDA-no-leak,5,7,82,hsa-mir-141,Cholesteatoma,0,0.11159978380728793
+PCACFMDA-no-leak,5,70,263,hsa-mir-18a,"Muscular Dystrophy, Duchenne",0,0.6141080179991164
+PCACFMDA-no-leak,5,184,4,hsa-mir-432,Acute Lung Injury,0,0.032828218443289106
+PCACFMDA-no-leak,5,241,77,hsa-mir-367,Cervical Intraepithelial Neoplasia,0,0.05858987217309523
+PCACFMDA-no-leak,5,326,14,hsa-mir-512,Alopecia,0,0.05399420615295948
+PCACFMDA-no-leak,5,196,13,hsa-mir-105,Albuminuria,0,0.024662766312134238
+PCACFMDA-no-leak,5,376,30,hsa-mir-624,"Arthritis, Psoriatic",0,0.023872966740594418
+PCACFMDA-no-leak,5,169,173,hsa-mir-548b,Hepatoblastoma,0,0.1762454752031731
+PCACFMDA-no-leak,5,360,25,hsa-mir-151,"Aortic Aneurysm, Thoracic",0,0.1056622569753594
+PCACFMDA-no-leak,5,280,286,hsa-mir-184,Nerve Sheath Neoplasms,0,0.06998785157608745
+PCACFMDA-no-leak,5,439,277,hsa-mir-569,Myositis Ossificans,0,0.01452581456448702
+PCACFMDA-no-leak,5,77,128,hsa-mir-27b,Fanconi Anemia,0,0.18617046089869638
+PCACFMDA-no-leak,5,494,44,hsa-mir-518a,Bladder Neoplasms,0,0.01058933589501901
+PCACFMDA-no-leak,5,139,362,hsa-mir-107,Stomach Diseases,0,0.0731579427656306
+PCACFMDA-no-leak,5,300,145,hsa-mir-1249,Glioblastoma ,0,0.020559225318216964
+PCACFMDA-no-leak,5,303,18,hsa-mir-1303,"Anemia, Sickle Cell",0,0.04137419840225448
+PCACFMDA-no-leak,5,156,7,hsa-mir-140,Adenoviridae Infections,0,0.8693337583695865
+PCACFMDA-no-leak,5,245,292,hsa-mir-423,"Neuroma, Acoustic",0,0.06382890441050937
+PCACFMDA-no-leak,5,299,294,hsa-mir-1234,"Nevus, Pigmented",0,0.009292348736048266
+PCACFMDA-no-leak,5,320,61,hsa-mir-492,"Carcinoma, Oral",0,0.022381940833808144
+PCACFMDA-no-leak,5,414,291,hsa-mir-663,Neurofibromatosis 2,0,0.01893030800349695
+PCACFMDA-no-leak,5,274,206,hsa-mir-638,Leiomyoma,0,0.18471385287272502
+PCACFMDA-no-leak,5,270,174,hsa-mir-608,HEV,0,0.020367549764283923
+PCACFMDA-no-leak,5,38,207,hsa-mir-200c,Leiomyosarcoma,0,0.11181660350810839
+PCACFMDA-no-leak,5,445,109,hsa-mir-654,Digestive System Neoplasms,0,0.009563849746492024
+PCACFMDA-no-leak,5,282,120,hsa-mir-302f,Endomyocardial Fibrosis,0,0.09919271645836064
+PCACFMDA-no-leak,5,70,354,hsa-mir-18a,"Scleroderma, Systemic",0,0.7115582937074932
+PCACFMDA-no-leak,5,229,230,hsa-mir-302b,Liver Failure,0,0.18317281684172437
+PCACFMDA-no-leak,5,193,195,hsa-mir-373,Intracranial Aneurysm,0,0.09697375662452791
+PCACFMDA-no-leak,5,410,347,hsa-mir-523,"Sarcoma, Ewing's",0,0.03562845642233469
+PCACFMDA-no-leak,5,199,289,hsa-mir-708,Neuroblastoma,0,0.7557240176160325
+PCACFMDA-no-leak,5,417,364,hsa-mir-1287,Stomach Neoplasms ,0,0.00900512156108982
+PCACFMDA-no-leak,5,153,184,hsa-mir-29c,Hypertension,0,0.9493312210212519
+PCACFMDA-no-leak,5,53,84,hsa-mir-449b,Chordoma,0,0.038572769508966424
+PCACFMDA-no-leak,5,113,212,hsa-mir-130a,"Leukemia, Biphenotypic, Acute",0,0.11833365546547053
+PCACFMDA-no-leak,5,467,29,hsa-mir-1296,Arthritis,0,0.001745743961467037
+PCACFMDA-no-leak,5,357,148,hsa-mir-211,"Glomerulonephritis, IGA",0,0.1826707677325744
+PCACFMDA-no-leak,5,316,66,hsa-mir-371,Cardiomyopathies,0,0.014520414988639893
+PCACFMDA-no-leak,5,398,72,hsa-mir-3163,Central Nervous System Diseases,0,0.012000412813091707
+PCACFMDA-no-leak,5,297,301,hsa-mir-1224,Osteosarcoma,0,0.4945561357574105
+PCACFMDA-no-leak,5,333,64,hsa-mir-527,"Carcinoma, Squamous Cell",0,0.003622715413411873
+PCACFMDA-no-leak,5,243,379,hsa-mir-409,Vascular Diseases,0,0.17487912531136982
+PCACFMDA-no-leak,5,255,90,hsa-mir-506,Colon Neoplasms,0,0.1323004513445456
+PCACFMDA-no-leak,5,323,306,hsa-mir-500b,Pancreatic Neoplasms,0,0.38784517467078694
+PCACFMDA-no-leak,5,160,38,hsa-mir-498,Autoimmune Diseases,0,0.05418792171492498
+PCACFMDA-no-leak,5,292,38,hsa-mir-378i,Autoimmune Diseases,0,0.0186903553001658
+PCACFMDA-no-leak,5,479,206,hsa-mir-524,Leiomyoma,0,0.05439342761021277
+PCACFMDA-no-leak,5,317,48,hsa-mir-379,Brain Neoplasms,0,0.13449206070030983
+PCACFMDA-no-leak,5,350,58,hsa-mir-124a,"Carcinoma, Hepatocellular",0,0.0024501488708943094
+PCACFMDA-no-leak,5,196,219,hsa-mir-105,"Leukemia, Myeloid, Chronic-Phase",0,0.07797742119392655
+PCACFMDA-no-leak,5,23,273,hsa-mir-126,Myocarditis,0,0.09639198635059056
+PCACFMDA-no-leak,5,156,110,hsa-mir-140,Distal Myopathies,0,0.14765411136727855
+PCACFMDA-no-leak,5,282,360,hsa-mir-302f,Small Cell Lung Carcinoma,0,0.05228690295897793
+PCACFMDA-no-leak,5,64,125,hsa-mir-125b,Esophageal Neoplasms,0,0.9102785090872414
+PCACFMDA-no-leak,5,450,176,hsa-mir-518e,HIV Infection,0,0.005400077771243783
+PCACFMDA-no-leak,5,145,174,hsa-mir-34c,HEV,0,0.008932286065495456
+PCACFMDA-no-leak,5,177,248,hsa-mir-486,Lymphoproliferative Disorders,0,0.08798486898078102
+PCACFMDA-no-leak,5,382,66,hsa-mir-520g,Cardiomyopathies,0,0.1203527926487306
+PCACFMDA-no-leak,5,200,302,hsa-mir-326,Osteosarcoma ,0,0.05247253666071327
+PCACFMDA-no-leak,5,438,123,hsa-mir-3148,Ependymoma,0,0.06309579836873465
+PCACFMDA-no-leak,5,475,344,hsa-mir-1293,Salivary Gland Neoplasms,0,0.02545007574908387
+PCACFMDA-no-leak,5,128,44,hsa-mir-301b,Bladder Neoplasms,0,0.029762305486809505
+PCACFMDA-no-leak,5,309,33,hsa-mir-216a,Astrocytoma,0,0.20304470823037007
+PCACFMDA-no-leak,5,457,230,hsa-mir-614,Liver Failure,0,0.06310035850481054
+PCACFMDA-no-leak,5,168,373,hsa-mir-497,Toxoplasmosis,0,0.1806766897389031
+PCACFMDA-no-leak,5,71,214,hsa-mir-18b,"Leukemia, lymphoblastic, Chronic",0,0.05110859363531745
+PCACFMDA-no-leak,5,132,184,hsa-mir-376b,Hypertension,0,0.15697833201870515
+PCACFMDA-no-leak,5,384,349,hsa-mir-873,"Sarcoma, Synovial",0,0.09699375694340716
+PCACFMDA-no-leak,5,372,355,hsa-mir-216b,Sepsis,0,0.17005095035688667
+PCACFMDA-no-leak,5,118,94,hsa-let-7d,Coronary Artery Disease,0,0.7493809978339145
+PCACFMDA-no-leak,5,348,378,hsa-mir-574,Vascular Calcification,0,0.04429955419731885
+PCACFMDA-no-leak,5,132,9,hsa-mir-376b,Adrenocortical Adenoma,0,0.1477746637915948
+PCACFMDA-no-leak,5,207,27,hsa-mir-1290,Aortic Valve Stenosis,0,0.1059327857964493
+PCACFMDA-no-leak,5,350,68,hsa-mir-124a,"Cardiomyopathy, Hypertrophic",0,0.01356422400046454
+PCACFMDA-no-leak,5,482,132,hsa-mir-577,Fibroblasts,0,0.0044910279231553515
+PCACFMDA-no-leak,5,436,18,hsa-mir-487b,"Anemia, Sickle Cell",0,0.06724271042379575
+PCACFMDA-no-leak,5,71,133,hsa-mir-18b,Fibrosarcoma,0,0.11519247608068742
+PCACFMDA-no-leak,5,164,282,hsa-mir-138,"Neoplasms, Germ Cell and Embryonal",0,0.07465335345308954
+PCACFMDA-no-leak,5,235,33,hsa-mir-320d,Astrocytoma,0,0.11055420331225942
+PCACFMDA-no-leak,5,457,219,hsa-mir-614,"Leukemia, Myeloid, Chronic-Phase",0,0.049597483954911994
+PCACFMDA-no-leak,5,105,362,hsa-mir-7,Stomach Diseases,0,0.14651476459436105
+PCACFMDA-no-leak,5,307,195,hsa-mir-208a,Intracranial Aneurysm,0,0.08915878147526929
+PCACFMDA-no-leak,5,199,32,hsa-mir-708,Asthma,0,0.24723818903724923
+PCACFMDA-no-leak,5,111,342,hsa-mir-503,"Rhinitis, Allergic, Perennial",0,0.19637830872065798
+PCACFMDA-no-leak,5,104,202,hsa-mir-655,"Kidney Failure, Acute",0,0.01397183402640006
+PCACFMDA-no-leak,5,430,282,hsa-mir-3151,"Neoplasms, Germ Cell and Embryonal",0,0.012584887827675969
+PCACFMDA-no-leak,5,286,249,hsa-mir-378c,Marek Disease,0,0.13729216722809828
+PCACFMDA-no-leak,5,92,360,hsa-mir-433,Small Cell Lung Carcinoma,0,0.06827793917157539
+PCACFMDA-no-leak,5,224,122,hsa-mir-224,Eosinophilic Esophagitis,0,0.6873234747938568
+PCACFMDA-no-leak,5,426,217,hsa-mir-660,"Leukemia, Myeloid",0,0.0147556417748672
+PCACFMDA-no-leak,5,105,305,hsa-mir-7,Pain,0,0.586341939076192
+PCACFMDA-no-leak,5,86,336,hsa-mir-345,Renal Insufficiency,0,0.011867072413389319
+PCACFMDA-no-leak,5,476,188,hsa-mir-1228,"Hypoxia-Ischemia, Brain",0,0.013091342528630805
+PCACFMDA-no-leak,5,342,24,hsa-mir-98,"Aortic Aneurysm, Abdominal",0,0.011084790624913929
+PCACFMDA-no-leak,5,189,192,hsa-mir-663a,"Influenza, Human",0,0.06632189884963381
+PCACFMDA-no-leak,5,347,144,hsa-mir-451b,Glioblastoma,0,0.47058218537388946
+PCACFMDA-no-leak,5,290,86,hsa-mir-378g,Cicatrix,0,0.006894631422561271
+PCACFMDA-no-leak,5,205,116,hsa-mir-1245b,Eczema,0,0.003732375912396267
+PCACFMDA-no-leak,5,55,316,hsa-mir-93,Pituitary Neoplasms,0,0.7088965676691036
+PCACFMDA-no-leak,5,53,77,hsa-mir-449b,Cervical Intraepithelial Neoplasia,0,0.041908565649476065
+PCACFMDA-no-leak,5,263,379,hsa-mir-519e,Vascular Diseases,0,0.060669592842133364
+PCACFMDA-no-leak,5,328,20,hsa-mir-517c,Anoxia,0,0.0060463675052465
+PCACFMDA-no-leak,5,254,78,hsa-mir-495,Cervical Neoplasms,0,0.0820921183273383
+PCACFMDA-no-leak,5,275,198,hsa-mir-661,Ischemic Preconditioning,0,0.004523213427981014
+PCACFMDA-no-leak,5,127,362,hsa-mir-301a,Stomach Diseases,0,0.06198906198358529
+PCACFMDA-no-leak,5,442,47,hsa-mir-601,Brain Ischemia,0,0.039715462528728936
+PCACFMDA-no-leak,5,205,172,hsa-mir-1245b,"Hepatitis, Chronic",0,0.030288003886429476
+PCACFMDA-no-leak,5,246,294,hsa-mir-425,"Nevus, Pigmented",0,0.030553015073696923
+PCACFMDA-no-leak,5,248,32,hsa-mir-4306,Asthma,0,0.017392013847916284
+PCACFMDA-no-leak,5,125,258,hsa-mir-23b,Multiple Endocrine Neoplasia Type 1,0,0.051719300612806406
+PCACFMDA-no-leak,5,298,284,hsa-mir-1231,"Neoplasms, Squamous Cell",0,0.01539883307087658
+PCACFMDA-no-leak,5,475,121,hsa-mir-1293,"Endothelium, Vascular",0,0.0002831687493795289
+PCACFMDA-no-leak,5,188,256,hsa-mir-652,Mouth Neoplasms,0,0.19733577831348528
+PCACFMDA-no-leak,5,27,229,hsa-mir-17,"Liver Diseases, Alcoholic",0,0.23471831389554434
+PCACFMDA-no-leak,5,45,157,hsa-mir-221,HCV,0,0.4538393581530618
+PCACFMDA-no-leak,5,336,381,hsa-mir-612,Waldenstrom Macroglobulinemia,0,0.08025532316431698
+PCACFMDA-no-leak,5,121,81,hsa-mir-137,Cholangiocarcinoma,0,0.546445185949426
+PCACFMDA-no-leak,5,56,181,hsa-mir-95,Huntington Disease,0,0.1601957231117943
+PCACFMDA-no-leak,5,399,161,hsa-mir-323a,Heart Diseases,0,0.11051061867458392
+PCACFMDA-no-leak,5,28,236,hsa-mir-181b,"Lupus Erythematosus, Systemic",0,0.8701853273764298
+PCACFMDA-no-leak,5,431,229,hsa-mir-711,"Liver Diseases, Alcoholic",0,0.014052570711348187
+PCACFMDA-no-leak,5,218,4,hsa-mir-199b,Acute Lung Injury,0,0.03351629264370702
+PCACFMDA-no-leak,5,333,91,hsa-mir-527,Colonic Neoplasms,0,0.02530525910682309
+PCACFMDA-no-leak,5,469,326,hsa-mir-616,Prostate Neoplasms,0,0.06078874553885512
+PCACFMDA-no-leak,5,215,16,hsa-mir-181a,Amyloidosis,0,0.5117267010426727
+PCACFMDA-no-leak,5,83,364,hsa-mir-338,Stomach Neoplasms ,0,0.09256840261078195
+PCACFMDA-no-leak,5,295,225,hsa-mir-572,Liposarcoma,0,0.09085874926419912
+PCACFMDA-no-leak,5,322,9,hsa-mir-500a,Adrenocortical Adenoma,0,0.17591462030487048
+PCACFMDA-no-leak,5,90,309,hsa-mir-378a,Parkinson Disease,0,0.8909465705525345
+PCACFMDA-no-leak,5,368,302,hsa-mir-1179,Osteosarcoma ,0,0.013162955051966093
+PCACFMDA-no-leak,5,335,70,hsa-mir-602,Carotid Artery Diseases,0,0.08189396921781368
+PCACFMDA-no-leak,5,276,230,hsa-mir-718,Liver Failure,0,0.03134490270776367
+PCACFMDA-no-leak,5,353,154,hsa-mir-571,"Hand, Foot and Mouth Disease",0,0.16396062629319946
+PCACFMDA-no-leak,5,463,239,hsa-mir-1299,Lymphoma,0,0.034888607775399344
+PCACFMDA-no-leak,5,263,142,hsa-mir-519e,Gerstmann-Straussler-Scheinker Disease,0,0.012070079634283953
+PCACFMDA-no-leak,5,484,102,hsa-mir-595,"Dermatitis, Atopic",0,0.008045952895697685
+PCACFMDA-no-leak,5,172,228,hsa-mir-296,Liver Diseases,0,0.15007688285031895
+PCACFMDA-no-leak,5,182,95,hsa-mir-381,Creutzfeldt-Jakob Syndrome,0,0.03938933978503019
+PCACFMDA-no-leak,5,397,311,hsa-mir-1305,"Pemphigus, Benign Familial",0,0.0021482331731938233
+PCACFMDA-no-leak,5,398,70,hsa-mir-3163,Carotid Artery Diseases,0,0.02595150335000541
+PCACFMDA-no-leak,5,116,349,hsa-let-7b,"Sarcoma, Synovial",0,0.5299306309415168
+PCACFMDA-no-leak,5,409,250,hsa-mir-507,"Mastocytosis, Systemic",0,0.03743998420563192
+PCACFMDA-no-leak,5,319,222,hsa-mir-490,"Leukoplakia, Oral",0,0.0470713732603944
+PCACFMDA-no-leak,5,106,68,hsa-mir-744,"Cardiomyopathy, Hypertrophic",0,0.14276315112424773
+PCACFMDA-no-leak,5,408,220,hsa-mir-300,"Leukemia, Promyelocytic, Acute",0,0.1446396583193152
+PCACFMDA-no-leak,5,454,342,hsa-mir-933,"Rhinitis, Allergic, Perennial",0,0.08971239862101296
+PCACFMDA-no-leak,5,238,2,hsa-mir-340,ACTH-Secreting Pituitary Adenoma,0,0.1700533695116724
+PCACFMDA-no-leak,5,459,149,hsa-mir-671,Gout,0,0.1617588316786658
+PCACFMDA-no-leak,5,360,276,hsa-mir-151,Myopia,0,0.004050257750241933
+PCACFMDA-no-leak,5,247,167,hsa-mir-4257,Hepatitis,0,0.006440459001963518
+PCACFMDA-no-leak,5,244,327,hsa-mir-411,Prostatic Neoplasms,0,0.4784883295094144
+PCACFMDA-no-leak,5,173,30,hsa-mir-422a,"Arthritis, Psoriatic",0,0.07673269721213066
+PCACFMDA-no-leak,5,332,21,hsa-mir-526b,Antiphospholipid Syndrome,0,0.018160143867454428
+PCACFMDA-no-leak,5,9,213,hsa-mir-145,"Leukemia, lymphoblastic, Acute",0,0.7113365709724611
+PCACFMDA-no-leak,5,470,288,hsa-mir-642b,Neurilemmoma,0,0.02398488897908099
+PCACFMDA-no-leak,5,472,119,hsa-mir-1266,Endometriosis,0,0.1678826209698524
+PCACFMDA-no-leak,5,234,135,hsa-mir-320b,Focal Epithelial Hyperplasia,0,0.013015025001622257
+PCACFMDA-no-leak,5,306,176,hsa-mir-190a,HIV Infection,0,0.0683875911413447
+PCACFMDA-no-leak,5,291,214,hsa-mir-378h,"Leukemia, lymphoblastic, Chronic",0,0.04886067148985445
+PCACFMDA-no-leak,5,243,7,hsa-mir-409,Adenoviridae Infections,0,0.7145230745222476
+PCACFMDA-no-leak,5,430,327,hsa-mir-3151,Prostatic Neoplasms,0,0.21303071341525245
+PCACFMDA-no-leak,5,202,12,hsa-mir-103b,AIDS Dementia Complex,0,0.13278530192153049
+PCACFMDA-no-leak,5,331,216,hsa-mir-522,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",0,0.06672421982904413
+PCACFMDA-no-leak,5,101,215,hsa-mir-627,"Leukemia, Lymphocytic, Chronic, B-Cell",0,0.02828311920292371
+PCACFMDA-no-leak,5,455,130,hsa-mir-561,"Fatty Liver, Alcoholic",0,0.09816997279562922
+PCACFMDA-no-leak,5,163,304,hsa-let-7i,Ovary Syndrome,0,0.028976391689441546
+PCACFMDA-no-leak,5,31,243,hsa-mir-191,"Lymphoma, Large-Cell, Anaplastic",0,0.2236212994831272
+PCACFMDA-no-leak,5,68,52,hsa-mir-148a,Carcinoma,0,0.9374001818216043
+PCACFMDA-no-leak,5,466,350,hsa-mir-1256,SARS Virus,0,0.03351605988036684
+PCACFMDA-no-leak,5,369,98,hsa-mir-1273c,Cystic Fibrosis,0,0.012271075567952226
+PCACFMDA-no-leak,5,301,328,hsa-mir-1271,PRRSV Infection,0,0.03273442314264806
+PCACFMDA-no-leak,5,445,248,hsa-mir-654,Lymphoproliferative Disorders,0,0.005638980345414409
+PCACFMDA-no-leak,5,228,212,hsa-mir-299,"Leukemia, Biphenotypic, Acute",0,0.09940314794100547
+PCACFMDA-no-leak,5,494,73,hsa-mir-518a,Cerebellar Neoplasms,0,0.029602487299181513
+PCACFMDA-no-leak,5,302,382,hsa-mir-1301,Wounds and Injuries,0,0.026255982184700315
+PCACFMDA-no-leak,5,144,314,hsa-mir-181c,Pheochromocytoma,0,0.05778671649510504
+PCACFMDA-no-leak,5,344,137,hsa-mir-186,Francisella,0,0.0071726874980438254
+PCACFMDA-no-leak,5,4,56,hsa-mir-29a,"Carcinoma, Embryonal",0,0.14994272251669313
+PCACFMDA-no-leak,5,68,265,hsa-mir-148a,Musculoskeletal Abnormalities,0,0.669687307347498
+PCACFMDA-no-leak,5,75,140,hsa-mir-219,"Gastritis, Atrophic",0,0.039762169984142205
+PCACFMDA-no-leak,5,280,58,hsa-mir-184,"Carcinoma, Hepatocellular",0,0.9400318568495745
+PCACFMDA-no-leak,5,5,59,hsa-mir-29b,"Carcinoma, Neuroendocrine",0,0.44449378832888503
+PCACFMDA-no-leak,5,107,251,hsa-mir-942,Medulloblastoma,0,0.036443417938847956
+PCACFMDA-no-leak,5,150,363,hsa-mir-485,Stomach Neoplasms,0,0.8644641836204539
+PCACFMDA-no-leak,5,52,22,hsa-mir-449a,Anus Neoplasms,0,0.0586320004166475
+PCACFMDA-no-leak,5,185,80,hsa-mir-539,Chlamydia Infections,0,0.05345187708166738
+PCACFMDA-no-leak,5,82,114,hsa-mir-324,Dyspepsia,0,0.037993307287032055
+PCACFMDA-no-leak,5,116,103,hsa-let-7b,Diabetes Complications,0,0.03340779004344949
+PCACFMDA-no-leak,5,59,77,hsa-mir-101,Cervical Intraepithelial Neoplasia,0,0.06086011644953353
+PCACFMDA-no-leak,5,291,158,hsa-mir-378h,Head and Neck Neoplasms,0,0.7028838535399896
+PCACFMDA-no-leak,5,246,266,hsa-mir-425,Myasthenia Gravis,0,0.023257400097717748
+PCACFMDA-no-leak,5,398,369,hsa-mir-3163,Thyroid Neoplasms,0,0.03808613524435042
+PCACFMDA-no-leak,5,139,192,hsa-mir-107,"Influenza, Human",0,0.07800993789027508
+PCACFMDA-no-leak,5,377,276,hsa-mir-659,Myopia,0,0.0007341305349622587
+PCACFMDA-no-leak,5,284,89,hsa-mir-3196,"Colitis, Ulcerative",0,0.08565330950887294
+PCACFMDA-no-leak,5,448,134,hsa-mir-769,Fibrosis,0,0.05514759458249508
+PCACFMDA-no-leak,5,234,284,hsa-mir-320b,"Neoplasms, Squamous Cell",0,0.2553195866648724
+PCACFMDA-no-leak,5,222,184,hsa-mir-218,Hypertension,0,0.7698215547610928
+PCACFMDA-no-leak,5,144,122,hsa-mir-181c,Eosinophilic Esophagitis,0,0.568620432239754
+PCACFMDA-no-leak,5,128,16,hsa-mir-301b,Amyloidosis,0,0.053708248437452
+PCACFMDA-no-leak,5,465,271,hsa-mir-548a,Myocardial Ischemia,0,0.06696852636166908
+PCACFMDA-no-leak,5,231,77,hsa-mir-3130,Cervical Intraepithelial Neoplasia,0,0.008503192172974896
+PCACFMDA-no-leak,5,10,143,hsa-mir-150,Giant Cell Tumors,0,0.07399390541941075
+PCACFMDA-no-leak,5,305,74,hsa-mir-134,Cerebral Hemorrhage,0,0.16287063560932374
+PCACFMDA-no-leak,5,343,83,hsa-mir-1254,Chondrodysplasia Punctata,0,0.00041678825866057605
+PCACFMDA-no-leak,5,274,310,hsa-mir-638,Patau Syndrome,0,0.04731121450289727
+PCACFMDA-no-leak,5,35,46,hsa-mir-195,Brain Injury,0,0.05489183461799312
+PCACFMDA-no-leak,5,408,45,hsa-mir-300,Brain Injuries,0,0.04582085194165118
+PCACFMDA-no-leak,5,268,335,hsa-mir-526a,Rectal Neoplasms,0,0.05441828704199967
+PCACFMDA-no-leak,5,115,56,hsa-mir-483,"Carcinoma, Embryonal",0,0.04269288479778772
+PCACFMDA-no-leak,5,237,187,hsa-mir-339,Hypopharyngeal Neoplasms,0,0.038675026735707406
+PCACFMDA-no-leak,5,429,0,hsa-mir-564,"Abortion, Habitual",0,0.053359240962188546
+PCACFMDA-no-leak,5,291,91,hsa-mir-378h,Colonic Neoplasms,0,0.5330007579746444
+PCACFMDA-no-leak,5,459,133,hsa-mir-671,Fibrosarcoma,0,0.06663521466627632
+PCACFMDA-no-leak,5,226,124,hsa-mir-24,Erythropoiesis,0,0.004050465538738464
+PCACFMDA-no-leak,5,173,2,hsa-mir-422a,ACTH-Secreting Pituitary Adenoma,0,0.17714698429349085
+PCACFMDA-no-leak,5,375,148,hsa-mir-646,"Glomerulonephritis, IGA",0,0.1083135466665528
+PCACFMDA-no-leak,5,71,114,hsa-mir-18b,Dyspepsia,0,0.026537116232459003
+PCACFMDA-no-leak,5,431,258,hsa-mir-711,Multiple Endocrine Neoplasia Type 1,0,0.0237889976984772
+PCACFMDA-no-leak,5,175,78,hsa-mir-193a,Cervical Neoplasms,0,0.08880562948193552
+PCACFMDA-no-leak,5,432,103,hsa-mir-513b,Diabetes Complications,0,0.007376394223115753
+PCACFMDA-no-leak,5,435,71,hsa-mir-1297,Cataract,0,0.008283473565233556
+PCACFMDA-no-leak,5,405,150,hsa-mir-545,Graft vs Host Disease,0,0.009854013457323675
+PCACFMDA-no-leak,5,201,372,hsa-mir-92b,Toxoplasma,0,0.1875429854918547
+PCACFMDA-no-leak,5,61,357,hsa-mir-1184,SIV Infection,0,0.001346801411778851
+PCACFMDA-no-leak,5,422,33,hsa-mir-487a,Astrocytoma,0,0.06222649727446507
+PCACFMDA-no-leak,5,144,240,hsa-mir-181c,"Lymphoma, B-Cell",0,0.5
+PCACFMDA-no-leak,5,104,360,hsa-mir-655,Small Cell Lung Carcinoma,0,0.030239259790310433
+PCACFMDA-no-leak,5,154,132,hsa-mir-30d,Fibroblasts,0,0.017166751359819876
+PCACFMDA-no-leak,5,446,92,hsa-mir-658,Colorectal Neoplasms,0,0.12704269138857432
+PCACFMDA-no-leak,5,233,64,hsa-mir-320a,"Carcinoma, Squamous Cell",0,0.8241972227016863
+PCACFMDA-no-leak,5,442,14,hsa-mir-601,Alopecia,0,0.06416161555707736
+PCACFMDA-no-leak,5,424,214,hsa-mir-331,"Leukemia, lymphoblastic, Chronic",0,0.055858129200434335
+PCACFMDA-no-leak,5,359,240,hsa-mir-885,"Lymphoma, B-Cell",0,0.091358792104393
+PCACFMDA-no-leak,5,234,144,hsa-mir-320b,Glioblastoma,0,0.6449544231963724
+PCACFMDA-no-leak,5,291,44,hsa-mir-378h,Bladder Neoplasms,0,0.02089025910552464
+PCACFMDA-no-leak,5,122,123,hsa-mir-139,Ependymoma,0,0.21690866555802119
+PCACFMDA-no-leak,5,484,337,hsa-mir-595,Reperfusion Injury,0,0.04575003248357254
+PCACFMDA-no-leak,5,485,185,hsa-mir-605,Hypertrophy,0,0.008869819898585943
+PCACFMDA-no-leak,5,274,247,hsa-mir-638,"Lymphoma, T-Cell",0,0.1627193653232416
+PCACFMDA-no-leak,5,270,137,hsa-mir-608,Francisella,0,0.005000186757383641
+PCACFMDA-no-leak,5,276,317,hsa-mir-718,Polycystic Kidney Diseases,0,0.023841665343779052
+PCACFMDA-no-leak,5,275,265,hsa-mir-661,Musculoskeletal Abnormalities,0,0.10185309553301042
+PCACFMDA-no-leak,5,67,181,hsa-mir-146b,Huntington Disease,0,0.6870767565622153
+PCACFMDA-no-leak,5,353,357,hsa-mir-571,SIV Infection,0,0.014650618689615796
+PCACFMDA-no-leak,5,191,133,hsa-mir-371a,Fibrosarcoma,0,0.10764364674447495
+PCACFMDA-no-leak,5,440,293,hsa-mir-557,Neutropenia,0,0.022041338894378325
+PCACFMDA-no-leak,5,401,338,hsa-mir-544a,Retinal Degeneration,0,0.12211757888377109
+PCACFMDA-no-leak,5,357,138,hsa-mir-211,Frontotemporal Lobar Degeneration,0,0.176541701827306
+PCACFMDA-no-leak,5,123,380,hsa-mir-15b,Vitiligo,0,0.16154210635978095
+PCACFMDA-no-leak,5,170,178,hsa-mir-10a,HIV-1,0,0.11365993787168709
+PCACFMDA-no-leak,5,418,116,hsa-mir-641,Eczema,0,0.00812906667728804
+PCACFMDA-no-leak,5,251,106,hsa-mir-451a,"Diabetes Mellitus, Type 2",0,0.7834190539181398
+PCACFMDA-no-leak,5,136,365,hsa-mir-675,Stroke,0,0.14282399353126168
+PCACFMDA-no-leak,5,308,84,hsa-mir-2110,Chordoma,0,0.023254355477521405
+PCACFMDA-no-leak,5,456,11,hsa-mir-599,Aging,0,0.033404261958051316
+PCACFMDA-no-leak,5,173,206,hsa-mir-422a,Leiomyoma,0,0.19186639636991948
+PCACFMDA-no-leak,5,221,135,hsa-mir-20b,Focal Epithelial Hyperplasia,0,0.012147872718435258
+PCACFMDA-no-leak,5,348,312,hsa-mir-574,Periodontal Diseases,0,0.16226161323735896
+PCACFMDA-no-leak,5,24,217,hsa-mir-135a,"Leukemia, Myeloid",0,0.21949166705145018
+PCACFMDA-no-leak,5,175,338,hsa-mir-193a,Retinal Degeneration,0,0.40138293577334716
+PCACFMDA-no-leak,5,398,222,hsa-mir-3163,"Leukoplakia, Oral",0,0.026316796463784493
+PCACFMDA-no-leak,5,200,291,hsa-mir-326,Neurofibromatosis 2,0,0.12669037156100219
+PCACFMDA-no-leak,5,330,135,hsa-mir-520e,Focal Epithelial Hyperplasia,0,0.025979772823156375
+PCACFMDA-no-leak,5,181,161,hsa-mir-212,Heart Diseases,0,0.1726250037847341
+PCACFMDA-no-leak,5,88,33,hsa-mir-362,Astrocytoma,0,0.21686499548461485
+PCACFMDA-no-leak,5,167,382,hsa-mir-23a,Wounds and Injuries,0,0.6235947458452112
+PCACFMDA-no-leak,5,205,25,hsa-mir-1245b,"Aortic Aneurysm, Thoracic",0,0.03689442105098864
+PCACFMDA-no-leak,5,108,223,hsa-mir-100,"Lichen Planus, Oral",0,0.41222827786411237
+PCACFMDA-no-leak,5,303,257,hsa-mir-1303,Moyamoya Disease,0,0.046026322207677425
+PCACFMDA-no-leak,5,66,41,hsa-mir-1302,Behcet Syndrome,0,0.05362489114436863
+PCACFMDA-no-leak,5,330,71,hsa-mir-520e,Cataract,0,0.04444372813618835
+PCACFMDA-no-leak,5,448,71,hsa-mir-769,Cataract,0,0.008517404492971762
+PCACFMDA-no-leak,5,211,294,hsa-mir-1471,"Nevus, Pigmented",0,0.020697942306893584
+PCACFMDA-no-leak,5,231,330,hsa-mir-3130,Psychotic Disorders,0,0.008614298868644057
+PCACFMDA-no-leak,5,461,91,hsa-mir-663b,Colonic Neoplasms,0,0.015050865960205013
+PCACFMDA-no-leak,5,15,311,hsa-mir-133a,"Pemphigus, Benign Familial",0,0.40919179748925244
+PCACFMDA-no-leak,5,209,374,hsa-mir-135b,Trophoblasts,0,0.12258233384765128
+PCACFMDA-no-leak,5,136,364,hsa-mir-675,Stomach Neoplasms ,0,0.07656228940739153
+PCACFMDA-no-leak,5,72,340,hsa-mir-196b,Retinoblastoma,0,0.7661758027948403
+PCACFMDA-no-leak,5,295,220,hsa-mir-572,"Leukemia, Promyelocytic, Acute",0,0.13024435321653752
+PCACFMDA-no-leak,5,258,192,hsa-mir-515,"Influenza, Human",0,0.05931746290545488
+PCACFMDA-no-leak,5,491,215,hsa-mir-1227,"Leukemia, Lymphocytic, Chronic, B-Cell",0,0.03361682455009464
+PCACFMDA-no-leak,5,207,135,hsa-mir-1290,Focal Epithelial Hyperplasia,0,0.011384385995625593
+PCACFMDA-no-leak,5,257,159,hsa-mir-513a,Hearing Loss,0,0.0626410536994031
+PCACFMDA-no-leak,5,90,370,hsa-mir-378a,Tongue Neoplasms,0,0.16495246346541587
+PCACFMDA-no-leak,5,339,253,hsa-mir-637,Meningioma,0,0.1257210001033541
+PCACFMDA-no-leak,5,324,57,hsa-mir-502,"Carcinoma, Endometrioid",0,0.12000963501801556
+PCACFMDA-no-leak,5,81,303,hsa-mir-320c,Ovarian Neoplasms,0,0.7585840634435224
+PCACFMDA-no-leak,5,4,50,hsa-mir-29a,Burkitt Lymphoma,0,0.8186367903427998
+PCACFMDA-no-leak,5,488,308,hsa-mir-189,Papilary thyroid carcinoma,0,0.006405109638834235
+PCACFMDA-no-leak,5,52,314,hsa-mir-449a,Pheochromocytoma,0,0.041704595784967165
+PCACFMDA-no-leak,5,202,184,hsa-mir-103b,Hypertension,0,0.19838478708967477
+PCACFMDA-no-leak,5,333,107,hsa-mir-527,Diabetic Nephropathies,0,0.043048114166606734
+PCACFMDA-no-leak,5,177,229,hsa-mir-486,"Liver Diseases, Alcoholic",0,0.027112805380813898
+PCACFMDA-no-leak,5,303,87,hsa-mir-1303,Cocaine-Related Disorders,0,0.022840674639729937
+PCACFMDA-no-leak,5,465,179,hsa-mir-548a,Hodgkin Disease,0,0.02491816662931725
+PCACFMDA-no-leak,5,211,166,hsa-mir-1471,Hematologic Neoplasms,0,0.06862910377588405
+PCACFMDA-no-leak,5,195,379,hsa-mir-520d,Vascular Diseases,0,0.1802882885568029
+PCACFMDA-no-leak,5,49,25,hsa-mir-31,"Aortic Aneurysm, Thoracic",0,0.8292671616878076
+PCACFMDA-no-leak,5,172,95,hsa-mir-296,Creutzfeldt-Jakob Syndrome,0,0.02629516788569124
+PCACFMDA-no-leak,5,333,161,hsa-mir-527,Heart Diseases,0,0.02075862076779617
+PCACFMDA-no-leak,5,301,128,hsa-mir-1271,Fanconi Anemia,0,0.017582898614590274
+PCACFMDA-no-leak,5,279,121,hsa-mir-96,"Endothelium, Vascular",0,0.015679005663026165
+PCACFMDA-no-leak,5,48,161,hsa-mir-26b,Heart Diseases,0,0.20795314006204474
+PCACFMDA-no-leak,5,148,284,hsa-mir-26a,"Neoplasms, Squamous Cell",0,0.8910866716325591
+PCACFMDA-no-leak,5,33,161,hsa-mir-193b,Heart Diseases,0,0.1431523641499081
+PCACFMDA-no-leak,5,282,310,hsa-mir-302f,Patau Syndrome,0,0.035349965354158824
+PCACFMDA-no-leak,5,417,96,hsa-mir-1287,Crohn Disease,0,0.008098532924016945
+PCACFMDA-no-leak,5,317,198,hsa-mir-379,Ischemic Preconditioning,0,0.00305955886735202
+PCACFMDA-no-leak,5,118,234,hsa-let-7d,"Lung Diseases, Interstitial",0,0.5788783378069139
+PCACFMDA-no-leak,5,212,88,hsa-mir-147a,Colitis,0,0.028025807254855067
+PCACFMDA-no-leak,5,393,217,hsa-mir-766,"Leukemia, Myeloid",0,0.0100017596716251
+PCACFMDA-no-leak,5,168,63,hsa-mir-497,"Carcinoma, Small Cell",0,0.18402085674002538
+PCACFMDA-no-leak,5,128,365,hsa-mir-301b,Stroke,0,0.17045657391242913
+PCACFMDA-no-leak,5,84,237,hsa-mir-33a,Lupus Nephritis,0,0.19555003466235357
+PCACFMDA-no-leak,5,145,111,hsa-mir-34c,Down Syndrome,0,0.05015457825563499
+PCACFMDA-no-leak,5,66,143,hsa-mir-1302,Giant Cell Tumors,0,0.015300949173537495
+PCACFMDA-no-leak,5,433,206,hsa-mir-513c,Leiomyoma,0,0.1673593000156425
+PCACFMDA-no-leak,5,238,45,hsa-mir-340,Brain Injuries,0,0.07050959516314277
+PCACFMDA-no-leak,5,51,367,hsa-mir-429,Synapses,0,0.012564022861032382
+PCACFMDA-no-leak,5,464,8,hsa-mir-603,Adrenal Cortex Neoplasms,0,0.061980472222103344
+PCACFMDA-no-leak,5,54,2,hsa-mir-92a,ACTH-Secreting Pituitary Adenoma,0,0.7590040149774693
+PCACFMDA-no-leak,5,192,356,hsa-mir-372,Sezary Syndrome,0,0.1468420586599062
+PCACFMDA-no-leak,5,142,225,hsa-mir-144,Liposarcoma,0,0.10855628220008771
+PCACFMDA-no-leak,5,153,294,hsa-mir-29c,"Nevus, Pigmented",0,0.17629397323598592
+PCACFMDA-no-leak,5,479,76,hsa-mir-524,Cerebral Ischemia,0,0.01237386284052289
+PCACFMDA-no-leak,5,434,293,hsa-mir-668,Neutropenia,0,0.021627433806459012
+PCACFMDA-no-leak,5,85,79,hsa-mir-342,"Child Development Disorders, Pervasive",0,0.14203943603092248
+PCACFMDA-no-leak,5,151,177,hsa-mir-509,HIV Infections,0,0.1633858344154089
+PCACFMDA-no-leak,5,252,189,hsa-mir-488,"Infertility, Male",0,0.18231574848718896
+PCACFMDA-no-leak,5,434,111,hsa-mir-668,Down Syndrome,0,0.022473146421087217
+PCACFMDA-no-leak,5,246,186,hsa-mir-425,"Hypertrophy, Left Ventricular",0,0.11939838933367165
+PCACFMDA-no-leak,5,103,100,hsa-mir-650,Dementia,0,0.09537666913682909
+PCACFMDA-no-leak,5,369,351,hsa-mir-1273c,Schistosomiasis,0,0.00470462578435462
+PCACFMDA-no-leak,5,29,370,hsa-mir-182,Tongue Neoplasms,0,0.40431332839706535
+PCACFMDA-no-leak,5,174,134,hsa-mir-142,Fibrosis,0,0.5491317444292453
+PCACFMDA-no-leak,5,277,133,hsa-mir-874,Fibrosarcoma,0,0.0993730005512925
+PCACFMDA-no-leak,5,376,369,hsa-mir-624,Thyroid Neoplasms,0,0.03240193036243337
+PCACFMDA-no-leak,5,228,62,hsa-mir-299,"Carcinoma, Renal Cell",0,0.8071299009191576
+PCACFMDA-no-leak,5,96,374,hsa-mir-519a,Trophoblasts,0,0.14918314999064336
+PCACFMDA-no-leak,5,231,286,hsa-mir-3130,Nerve Sheath Neoplasms,0,0.014625487614261856
+PCACFMDA-no-leak,5,438,176,hsa-mir-3148,HIV Infection,0,0.022185989491981025
+PCACFMDA-no-leak,5,247,30,hsa-mir-4257,"Arthritis, Psoriatic",0,0.01218932937963115
+PCACFMDA-no-leak,5,219,381,hsa-mir-200,Waldenstrom Macroglobulinemia,0,0.07760732421486236
+PCACFMDA-no-leak,5,291,184,hsa-mir-378h,Hypertension,0,0.20750890962224944
+PCACFMDA-no-leak,5,208,58,hsa-mir-1323,"Carcinoma, Hepatocellular",0,0.0017466960324180093
+PCACFMDA-no-leak,5,35,93,hsa-mir-195,"Colorectal Neoplasms, Hereditary Nonpolyposis",0,0.191050172447797
+PCACFMDA-no-leak,5,316,69,hsa-mir-371,Cardiovascular Diseases,0,0.0027842702944314134
+PCACFMDA-no-leak,5,479,155,hsa-mir-524,HBV Infection,0,0.06924234470464752
+PCACFMDA-no-leak,5,10,215,hsa-mir-150,"Leukemia, Lymphocytic, Chronic, B-Cell",0,0.9496206395904297
+PCACFMDA-no-leak,5,465,178,hsa-mir-548a,HIV-1,0,0.026366439866297282
+PCACFMDA-no-leak,5,308,110,hsa-mir-2110,Distal Myopathies,0,0.0702396653619907
+PCACFMDA-no-leak,5,299,301,hsa-mir-1234,Osteosarcoma,0,0.02924906706602122
+PCACFMDA-no-leak,5,84,143,hsa-mir-33a,Giant Cell Tumors,0,0.027736438473072486
+PCACFMDA-no-leak,5,60,216,hsa-mir-1180,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",0,0.08672279007389772
+PCACFMDA-no-leak,5,444,228,hsa-mir-642a,Liver Diseases,0,0.139123967728528
+PCACFMDA-no-leak,5,39,165,hsa-mir-203,Hemangiosarcoma,0,0.5843629252048272
+PCACFMDA-no-leak,5,50,91,hsa-mir-34b,Colonic Neoplasms,0,0.8673600035941613
+PCACFMDA-no-leak,5,35,159,hsa-mir-195,Hearing Loss,0,0.12491357713180751
+PCACFMDA-no-leak,5,456,85,hsa-mir-599,Choriocarcinoma,0,0.05695268921358167
+PCACFMDA-no-leak,5,350,241,hsa-mir-124a,"Lymphoma, Extranodal NK-T-Cell",0,0.006696879958510217
+PCACFMDA-no-leak,5,44,67,hsa-mir-215,"Cardiomyopathy, Dilated",0,0.12965477463662864
+PCACFMDA-no-leak,5,344,16,hsa-mir-186,Amyloidosis,0,0.07307159523824881
+PCACFMDA-no-leak,5,449,298,hsa-mir-935,Osteoarthritis,0,0.0651788075745232
+PCACFMDA-no-leak,5,36,114,hsa-mir-200a,Dyspepsia,0,0.05456600068310766
+PCACFMDA-no-leak,5,122,37,hsa-mir-139,Autistic Disorder,0,0.7790868210825196
+PCACFMDA-no-leak,5,98,90,hsa-mir-582,Colon Neoplasms,0,0.04530708205284055
+PCACFMDA-no-leak,5,184,232,hsa-mir-432,Long QT Syndrome,0,0.06070491998587318
+PCACFMDA-no-leak,5,446,262,hsa-mir-658,Muscular Dystrophies,0,0.07767699757079259
+PCACFMDA-no-leak,5,68,267,hsa-mir-148a,Mycosis Fungoides,0,0.5193053364760161
+PCACFMDA-no-leak,5,341,324,hsa-mir-92,Prion Diseases,0,0.016153892277515448
+PCACFMDA-no-leak,5,399,93,hsa-mir-323a,"Colorectal Neoplasms, Hereditary Nonpolyposis",0,0.10419287836031454
+PCACFMDA-no-leak,5,449,65,hsa-mir-935,Cardiomegaly,0,0.054791245013212225
+PCACFMDA-no-leak,5,298,2,hsa-mir-1231,ACTH-Secreting Pituitary Adenoma,0,0.014161519346322189
+PCACFMDA-no-leak,5,181,249,hsa-mir-212,Marek Disease,0,0.18222550551031214
+PCACFMDA-no-leak,5,77,354,hsa-mir-27b,"Scleroderma, Systemic",0,0.4655720566470576
+PCACFMDA-no-leak,5,307,107,hsa-mir-208a,Diabetic Nephropathies,0,0.17471422050986526
+PCACFMDA-no-leak,5,494,336,hsa-mir-518a,Renal Insufficiency,0,0.0035649984407591768
+PCACFMDA-no-leak,5,147,277,hsa-mir-9,Myositis Ossificans,0,0.16959980842770603
+PCACFMDA-no-leak,5,493,247,hsa-mir-944,"Lymphoma, T-Cell",0,0.029831375571974038
+PCACFMDA-no-leak,5,311,2,hsa-mir-26,ACTH-Secreting Pituitary Adenoma,0,0.029773943943510062
+PCACFMDA-no-leak,5,135,194,hsa-mir-491,Intervertebral Disk,0,0.015239435318252455
+PCACFMDA-no-leak,5,55,79,hsa-mir-93,"Child Development Disorders, Pervasive",0,0.191009204026853
+PCACFMDA-no-leak,5,160,203,hsa-mir-498,"Kidney Failure, Chronic",0,0.1849015657120016
+PCACFMDA-no-leak,5,79,281,hsa-mir-30b,Neoplasms,0,0.9139737007236722
+PCACFMDA-no-leak,5,326,378,hsa-mir-512,Vascular Calcification,0,0.017160980822841045
+PCACFMDA-no-leak,5,438,271,hsa-mir-3148,Myocardial Ischemia,0,0.0633060601998725
+PCACFMDA-no-leak,5,374,50,hsa-mir-567,Burkitt Lymphoma,0,0.03236820493506283
+PCACFMDA-no-leak,5,471,325,hsa-mir-647,Prolactinoma,0,0.060731522532846756
+PCACFMDA-no-leak,5,179,173,hsa-mir-129,Hepatoblastoma,0,0.19039418153027665
+PCACFMDA-no-leak,5,35,157,hsa-mir-195,HCV,0,0.024412554230286498
+PCACFMDA-no-leak,5,124,377,hsa-mir-222,Uterine Cervical Neoplasms,0,0.9086667259310144
+PCACFMDA-no-leak,5,417,78,hsa-mir-1287,Cervical Neoplasms,0,0.005796236931966255
+PCACFMDA-no-leak,5,378,371,hsa-mir-377,Tourette Syndrome,0,0.09469523471490032
+PCACFMDA-no-leak,5,254,315,hsa-mir-495,Pituitary Adenomas,0,0.06425919425244574
+PCACFMDA-no-leak,5,347,97,hsa-mir-451b,Cryptosporidium,0,0.05615273541843487
+PCACFMDA-no-leak,5,231,147,hsa-mir-3130,Glomerulonephritis,0,0.00578104984978979
+PCACFMDA-no-leak,5,281,99,hsa-mir-302e,"Cystitis, Interstitial",0,0.1718387382137016
+PCACFMDA-no-leak,5,193,246,hsa-mir-373,"Lymphoma, Primary Effusion",0,0.31231116727980957
+PCACFMDA-no-leak,5,476,289,hsa-mir-1228,Neuroblastoma,0,0.029403400603959316
+PCACFMDA-no-leak,5,462,125,hsa-mir-190b,Esophageal Neoplasms,0,0.45263024861837736
+PCACFMDA-no-leak,5,305,2,hsa-mir-134,ACTH-Secreting Pituitary Adenoma,0,0.18009031725653263
+PCACFMDA-no-leak,5,18,330,hsa-mir-155,Psychotic Disorders,0,0.8840268536539936
+PCACFMDA-no-leak,5,326,366,hsa-mir-512,"Supranuclear Palsy, Progressive",0,0.0344259840263285
+PCACFMDA-no-leak,5,428,64,hsa-mir-369,"Carcinoma, Squamous Cell",0,0.017411222687834866
+PCACFMDA-no-leak,5,373,123,hsa-mir-297,Ependymoma,0,0.06040376219844035
+PCACFMDA-no-leak,5,434,270,hsa-mir-668,Myocardial Infarction,0,0.03457725322383255
+PCACFMDA-no-leak,5,314,21,hsa-mir-361,Antiphospholipid Syndrome,0,0.053071422390220495
+PCACFMDA-no-leak,5,317,88,hsa-mir-379,Colitis,0,0.01847931097809267
+PCACFMDA-no-leak,5,8,299,hsa-mir-143,Osteolysis,0,0.0942430523001017
+PCACFMDA-no-leak,5,424,284,hsa-mir-331,"Neoplasms, Squamous Cell",0,0.178177241696106
+PCACFMDA-no-leak,5,483,220,hsa-mir-591,"Leukemia, Promyelocytic, Acute",0,0.016503401238319053
+PCACFMDA-no-leak,5,446,223,hsa-mir-658,"Lichen Planus, Oral",0,0.08106399810638582
+PCACFMDA-no-leak,5,406,10,hsa-mir-628,Adrenocortical Carcinoma,0,0.3440684648890681
+PCACFMDA-no-leak,5,74,54,hsa-mir-19b,"Carcinoma, Ductal, Breast",0,0.20041755860900162
+PCACFMDA-no-leak,5,425,34,hsa-mir-575,Atherosclerosis,0,0.059449537111029016
+PCACFMDA-no-leak,5,308,4,hsa-mir-2110,Acute Lung Injury,0,0.011260366386147877
+PCACFMDA-no-leak,5,199,57,hsa-mir-708,"Carcinoma, Endometrioid",0,0.08508749659617398
+PCACFMDA-no-leak,5,299,21,hsa-mir-1234,Antiphospholipid Syndrome,0,0.006428780167293362
+PCACFMDA-no-leak,5,313,41,hsa-mir-330,Behcet Syndrome,0,0.09652111440923446
+PCACFMDA-no-leak,5,88,314,hsa-mir-362,Pheochromocytoma,0,0.041440607395296154
+PCACFMDA-no-leak,5,298,49,hsa-mir-1231,Breast Neoplasms,0,0.00045349434982800557

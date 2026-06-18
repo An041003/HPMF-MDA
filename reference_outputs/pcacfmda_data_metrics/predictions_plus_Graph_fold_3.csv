@@ -1,0 +1,2173 @@
+model,fold,miRNA_idx,disease_idx,miRNA,disease,label,score,alpha_feature,alpha_graph,sample_weight,negative_confidence
++ Graph,3,0,0,hsa-mir-125a,"Abortion, Habitual",1.0,0.1953067,0.5,0.5,1.0,0.37780625
++ Graph,3,0,64,hsa-mir-125a,"Carcinoma, Squamous Cell",1.0,0.97348243,0.5,0.5,1.0,0.47009492
++ Graph,3,0,91,hsa-mir-125a,Colonic Neoplasms,1.0,0.9695199,0.5,0.5,1.0,0.4834842
++ Graph,3,0,335,hsa-mir-125a,Rectal Neoplasms,1.0,0.83381885,0.5,0.5,1.0,0.48767012
++ Graph,3,1,96,hsa-mir-196a,Crohn Disease,1.0,0.6939754,0.5,0.5,1.0,0.52057886
++ Graph,3,1,141,hsa-mir-196a,Gastrointestinal Neoplasms,1.0,0.89425194,0.5,0.5,1.0,0.40948683
++ Graph,3,1,235,hsa-mir-196a,Lung Neoplasms,1.0,0.9810523,0.5,0.5,1.0,0.36192364
++ Graph,3,2,0,hsa-mir-499a,"Abortion, Habitual",1.0,0.13047913,0.5,0.5,1.0,0.59314966
++ Graph,3,2,31,hsa-mir-499a,"Arthritis, Rheumatoid",1.0,0.47217935,0.5,0.5,1.0,0.76901877
++ Graph,3,2,125,hsa-mir-499a,Esophageal Neoplasms,1.0,0.91746056,0.5,0.5,1.0,0.70539856
++ Graph,3,2,375,hsa-mir-499a,"Tuberculosis, Pulmonary",1.0,0.80669606,0.5,0.5,1.0,0.79246294
++ Graph,3,3,58,hsa-mir-198,"Carcinoma, Hepatocellular",1.0,0.9884404,0.5,0.5,1.0,0.6621269
++ Graph,3,3,238,hsa-mir-198,Lupus Vulgaris,1.0,0.86664844,0.5,0.5,1.0,0.67892826
++ Graph,3,4,15,hsa-mir-29a,Alzheimer Disease,1.0,0.93413186,0.5,0.5,1.0,0.43650472
++ Graph,3,4,25,hsa-mir-29a,"Aortic Aneurysm, Thoracic",1.0,0.7581745,0.5,0.5,1.0,0.27555156
++ Graph,3,4,91,hsa-mir-29a,Colonic Neoplasms,1.0,0.9808637,0.5,0.5,1.0,0.21717978
++ Graph,3,4,144,hsa-mir-29a,Glioblastoma,1.0,0.98736656,0.5,0.5,1.0,0.4882549
++ Graph,3,4,196,hsa-mir-29a,Irritable Bowel Syndrome,1.0,0.3579143,0.5,0.5,1.0,0.5421963
++ Graph,3,4,263,hsa-mir-29a,"Muscular Dystrophy, Duchenne",1.0,0.8302483,0.5,0.5,1.0,0.41985464
++ Graph,3,4,303,hsa-mir-29a,Ovarian Neoplasms,1.0,0.98882663,0.5,0.5,1.0,0.44389695
++ Graph,3,4,354,hsa-mir-29a,"Scleroderma, Systemic",1.0,0.8447163,0.5,0.5,1.0,0.49450916
++ Graph,3,5,60,hsa-mir-29b,"Carcinoma, Non-Small-Cell Lung",1.0,0.9850749,0.5,0.5,1.0,0.42307365
++ Graph,3,5,134,hsa-mir-29b,Fibrosis,1.0,0.61754745,0.5,0.5,1.0,0.24589556
++ Graph,3,5,226,hsa-mir-29b,Liver Cirrhosis,1.0,0.8601467,0.5,0.5,1.0,0.37350696
++ Graph,3,5,260,hsa-mir-29b,Multiple Sclerosis,1.0,0.95050156,0.5,0.5,1.0,0.49705142
++ Graph,3,5,263,hsa-mir-29b,"Muscular Dystrophy, Duchenne",1.0,0.79758644,0.5,0.5,1.0,0.46566546
++ Graph,3,5,320,hsa-mir-29b,Precursor Cell Lymphoblastic Leukemia-Lymphoma,1.0,0.9304156,0.5,0.5,1.0,0.2918327
++ Graph,3,5,322,hsa-mir-29b,Pre-Eclampsia,1.0,0.9703827,0.5,0.5,1.0,0.5697454
++ Graph,3,5,341,hsa-mir-29b,Rhabdomyosarcoma,1.0,0.6327112,0.5,0.5,1.0,0.24589556
++ Graph,3,5,354,hsa-mir-29b,"Scleroderma, Systemic",1.0,0.81437135,0.5,0.5,1.0,0.48172987
++ Graph,3,6,10,hsa-let-7a,Adrenocortical Carcinoma,1.0,0.9780027,0.5,0.5,1.0,0.37728596
++ Graph,3,6,58,hsa-let-7a,"Carcinoma, Hepatocellular",1.0,0.9950421,0.5,0.5,1.0,0.34654427
++ Graph,3,6,109,hsa-let-7a,Digestive System Neoplasms,1.0,0.7473223,0.5,0.5,1.0,0.19649553
++ Graph,3,6,218,hsa-let-7a,"Leukemia, Myeloid, Acute",1.0,0.9866436,0.5,0.5,1.0,0.4452585
++ Graph,3,6,254,hsa-let-7a,Mesothelioma,1.0,0.95060414,0.5,0.5,1.0,0.38726574
++ Graph,3,6,280,hsa-let-7a,Nasopharyngeal Neoplasms,1.0,0.9761445,0.5,0.5,1.0,0.42115927
++ Graph,3,6,348,hsa-let-7a,"Sarcoma, Kaposi",1.0,0.8381814,0.5,0.5,1.0,0.34085584
++ Graph,3,7,27,hsa-mir-141,Aortic Valve Stenosis,1.0,0.3258574,0.5,0.5,1.0,0.5486723
++ Graph,3,7,58,hsa-mir-141,"Carcinoma, Hepatocellular",1.0,0.9948632,0.5,0.5,1.0,0.45206833
++ Graph,3,7,85,hsa-mir-141,Choriocarcinoma,1.0,0.30442622,0.5,0.5,1.0,0.44342232
++ Graph,3,7,118,hsa-mir-141,Endometrial Neoplasms,1.0,0.9645248,0.5,0.5,1.0,0.38764775
++ Graph,3,7,204,hsa-mir-141,Kidney Neoplasms,1.0,0.61391145,0.5,0.5,1.0,0.43260586
++ Graph,3,7,256,hsa-mir-141,Mouth Neoplasms,1.0,0.89748746,0.5,0.5,1.0,0.4282006
++ Graph,3,8,40,hsa-mir-143,Barrett Esophagus,1.0,0.8357796,0.5,0.5,1.0,0.4261772
++ Graph,3,8,62,hsa-mir-143,"Carcinoma, Renal Cell",1.0,0.98067594,0.5,0.5,1.0,0.37847114
++ Graph,3,8,89,hsa-mir-143,"Colitis, Ulcerative",1.0,0.4909807,0.5,0.5,1.0,0.30515468
++ Graph,3,8,91,hsa-mir-143,Colonic Neoplasms,1.0,0.98228216,0.5,0.5,1.0,0.21962982
++ Graph,3,8,106,hsa-mir-143,"Diabetes Mellitus, Type 2",1.0,0.90061384,0.5,0.5,1.0,0.55961156
++ Graph,3,8,119,hsa-mir-143,Endometriosis,1.0,0.9814542,0.5,0.5,1.0,0.48109323
++ Graph,3,8,254,hsa-mir-143,Mesothelioma,1.0,0.9518418,0.5,0.5,1.0,0.54292405
++ Graph,3,8,306,hsa-mir-143,Pancreatic Neoplasms,1.0,0.98487407,0.5,0.5,1.0,0.43889576
++ Graph,3,9,90,hsa-mir-145,Colon Neoplasms,1.0,0.50275946,0.5,0.5,1.0,0.23730004
++ Graph,3,9,240,hsa-mir-145,"Lymphoma, B-Cell",1.0,0.9418553,0.5,0.5,1.0,0.5061132
++ Graph,3,9,303,hsa-mir-145,Ovarian Neoplasms,1.0,0.9895642,0.5,0.5,1.0,0.41060805
++ Graph,3,9,326,hsa-mir-145,Prostate Neoplasms,1.0,0.74371785,0.5,0.5,1.0,0.35450155
++ Graph,3,9,327,hsa-mir-145,Prostatic Neoplasms,1.0,0.9876211,0.5,0.5,1.0,0.4326765
++ Graph,3,9,354,hsa-mir-145,"Scleroderma, Systemic",1.0,0.830415,0.5,0.5,1.0,0.4807799
++ Graph,3,10,68,hsa-mir-150,"Cardiomyopathy, Hypertrophic",1.0,0.9034571,0.5,0.5,1.0,0.5003723
++ Graph,3,10,119,hsa-mir-150,Endometriosis,1.0,0.9795018,0.5,0.5,1.0,0.6442373
++ Graph,3,10,162,hsa-mir-150,Heart Failure,1.0,0.9882059,0.5,0.5,1.0,0.5821162
++ Graph,3,10,181,hsa-mir-150,Huntington Disease,1.0,0.5258153,0.5,0.5,1.0,0.51852983
++ Graph,3,10,184,hsa-mir-150,Hypertension,1.0,0.94358134,0.5,0.5,1.0,0.5977949
++ Graph,3,10,318,hsa-mir-150,Polycythemia Vera,1.0,0.660684,0.5,0.5,1.0,0.5529723
++ Graph,3,10,346,hsa-mir-150,"Sarcoma, Ewing",1.0,0.7721304,0.5,0.5,1.0,0.41954786
++ Graph,3,10,363,hsa-mir-150,Stomach Neoplasms,1.0,0.99134517,0.5,0.5,1.0,0.4700073
++ Graph,3,11,30,hsa-mir-15a,"Arthritis, Psoriatic",1.0,0.4089818,0.5,0.5,1.0,0.33138156
++ Graph,3,11,58,hsa-mir-15a,"Carcinoma, Hepatocellular",1.0,0.99506074,0.5,0.5,1.0,0.60055
++ Graph,3,11,60,hsa-mir-15a,"Carcinoma, Non-Small-Cell Lung",1.0,0.9872235,0.5,0.5,1.0,0.5840086
++ Graph,3,11,64,hsa-mir-15a,"Carcinoma, Squamous Cell",1.0,0.9857934,0.5,0.5,1.0,0.5509654
++ Graph,3,11,91,hsa-mir-15a,Colonic Neoplasms,1.0,0.98428845,0.5,0.5,1.0,0.53567505
++ Graph,3,11,197,hsa-mir-15a,Ischemia,1.0,0.8536107,0.5,0.5,1.0,0.5351558
++ Graph,3,11,209,hsa-mir-15a,Leukemia,1.0,0.95343316,0.5,0.5,1.0,0.52670926
++ Graph,3,11,289,hsa-mir-15a,Neuroblastoma,1.0,0.9689228,0.5,0.5,1.0,0.5438542
++ Graph,3,11,301,hsa-mir-15a,Osteosarcoma,1.0,0.9740956,0.5,0.5,1.0,0.56638175
++ Graph,3,11,306,hsa-mir-15a,Pancreatic Neoplasms,1.0,0.986379,0.5,0.5,1.0,0.5062095
++ Graph,3,12,4,hsa-mir-16,Acute Lung Injury,1.0,0.36018553,0.5,0.5,1.0,0.5421963
++ Graph,3,12,5,hsa-mir-16,Adenocarcinoma,1.0,0.98061943,0.5,0.5,1.0,0.39244956
++ Graph,3,12,58,hsa-mir-16,"Carcinoma, Hepatocellular",1.0,0.9952518,0.5,0.5,1.0,0.5036199
++ Graph,3,12,91,hsa-mir-16,Colonic Neoplasms,1.0,0.98470193,0.5,0.5,1.0,0.29542983
++ Graph,3,12,96,hsa-mir-16,Crohn Disease,1.0,0.8899585,0.5,0.5,1.0,0.5574788
++ Graph,3,12,209,hsa-mir-16,Leukemia,1.0,0.9587857,0.5,0.5,1.0,0.50540924
++ Graph,3,12,230,hsa-mir-16,Liver Failure,1.0,0.68805337,0.5,0.5,1.0,0.40294558
++ Graph,3,12,240,hsa-mir-16,"Lymphoma, B-Cell",1.0,0.954939,0.5,0.5,1.0,0.32314503
++ Graph,3,12,248,hsa-mir-16,Lymphoproliferative Disorders,1.0,0.40932378,0.5,0.5,1.0,0.35958153
++ Graph,3,12,310,hsa-mir-16,Patau Syndrome,1.0,0.41320327,0.5,0.5,1.0,0.2075463
++ Graph,3,12,355,hsa-mir-16,Sepsis,1.0,0.9202263,0.5,0.5,1.0,0.47577882
++ Graph,3,12,377,hsa-mir-16,Uterine Cervical Neoplasms,1.0,0.98330206,0.5,0.5,1.0,0.46885812
++ Graph,3,13,6,hsa-mir-21,Adenoma,1.0,0.79373455,0.5,0.5,1.0,0.5421963
++ Graph,3,13,34,hsa-mir-21,Atherosclerosis,1.0,0.9767659,0.5,0.5,1.0,0.46645844
++ Graph,3,13,48,hsa-mir-21,Brain Neoplasms,1.0,0.90589374,0.5,0.5,1.0,0.44450152
++ Graph,3,13,63,hsa-mir-21,"Carcinoma, Small Cell",1.0,0.9510974,0.5,0.5,1.0,0.45116746
++ Graph,3,13,97,hsa-mir-21,Cryptosporidium,1.0,0.860016,0.5,0.5,1.0,0.43220627
++ Graph,3,13,101,hsa-mir-21,Demyelinating Diseases,1.0,0.8574819,0.5,0.5,1.0,0.29443157
++ Graph,3,13,118,hsa-mir-21,Endometrial Neoplasms,1.0,0.98535085,0.5,0.5,1.0,0.36849535
++ Graph,3,13,126,hsa-mir-21,Esophagus,1.0,0.7606868,0.5,0.5,1.0,0.5421963
++ Graph,3,13,131,hsa-mir-21,"Fatty Liver, Non-Alcoholic",1.0,0.9063359,0.5,0.5,1.0,0.41364557
++ Graph,3,13,161,hsa-mir-21,Heart Diseases,1.0,0.9070145,0.5,0.5,1.0,0.42719555
++ Graph,3,13,162,hsa-mir-21,Heart Failure,1.0,0.9905245,0.5,0.5,1.0,0.46728748
++ Graph,3,13,184,hsa-mir-21,Hypertension,1.0,0.97725016,0.5,0.5,1.0,0.47757995
++ Graph,3,13,185,hsa-mir-21,Hypertrophy,1.0,0.9799326,0.5,0.5,1.0,0.5323135
++ Graph,3,13,191,hsa-mir-21,Inflammatory Bowel Diseases,1.0,0.88254565,0.5,0.5,1.0,0.3621956
++ Graph,3,13,208,hsa-mir-21,Leprosy,1.0,0.7505412,0.5,0.5,1.0,0.5421963
++ Graph,3,13,226,hsa-mir-21,Liver Cirrhosis,1.0,0.95984024,0.5,0.5,1.0,0.5485231
++ Graph,3,13,235,hsa-mir-21,Lung Neoplasms,1.0,0.98989993,0.5,0.5,1.0,0.42287362
++ Graph,3,13,259,hsa-mir-21,Multiple Myeloma,1.0,0.98166037,0.5,0.5,1.0,0.46566093
++ Graph,3,13,261,hsa-mir-21,"Muscular Disorders, Atrophic",1.0,0.9853099,0.5,0.5,1.0,0.6587995
++ Graph,3,13,263,hsa-mir-21,"Muscular Dystrophy, Duchenne",1.0,0.9368563,0.5,0.5,1.0,0.44190466
++ Graph,3,13,274,hsa-mir-21,Myocardium,1.0,0.9105283,0.5,0.5,1.0,0.43455154
++ Graph,3,13,284,hsa-mir-21,"Neoplasms, Squamous Cell",1.0,0.9845977,0.5,0.5,1.0,0.47043443
++ Graph,3,13,322,hsa-mir-21,Pre-Eclampsia,1.0,0.9841816,0.5,0.5,1.0,0.36628425
++ Graph,3,13,327,hsa-mir-21,Prostatic Neoplasms,1.0,0.9899956,0.5,0.5,1.0,0.52325606
++ Graph,3,13,337,hsa-mir-21,Reperfusion Injury,1.0,0.9680913,0.5,0.5,1.0,0.45927083
++ Graph,3,13,356,hsa-mir-21,Sezary Syndrome,1.0,0.83884275,0.5,0.5,1.0,0.35270625
++ Graph,3,14,3,hsa-mir-1,Acute Coronary Syndrome,1.0,0.6814476,0.5,0.5,1.0,0.44199556
++ Graph,3,14,25,hsa-mir-1,"Aortic Aneurysm, Thoracic",1.0,0.7055636,0.5,0.5,1.0,0.32295465
++ Graph,3,14,64,hsa-mir-1,"Carcinoma, Squamous Cell",1.0,0.98258936,0.5,0.5,1.0,0.4706961
++ Graph,3,14,168,hsa-mir-1,Hepatitis B,1.0,0.96547747,0.5,0.5,1.0,0.6576891
++ Graph,3,14,170,hsa-mir-1,Hepatitis C,1.0,0.957934,0.5,0.5,1.0,0.65083873
++ Graph,3,14,252,hsa-mir-1,Melanoma,1.0,0.9857653,0.5,0.5,1.0,0.46015757
++ Graph,3,14,265,hsa-mir-1,Musculoskeletal Abnormalities,1.0,0.80239904,0.5,0.5,1.0,0.34781635
++ Graph,3,14,268,hsa-mir-1,Myelodysplastic Syndromes,1.0,0.9614062,0.5,0.5,1.0,0.67725223
++ Graph,3,14,270,hsa-mir-1,Myocardial Infarction,1.0,0.971199,0.5,0.5,1.0,0.41722214
++ Graph,3,14,341,hsa-mir-1,Rhabdomyosarcoma,1.0,0.64135474,0.5,0.5,1.0,0.2661456
++ Graph,3,15,3,hsa-mir-133a,Acute Coronary Syndrome,1.0,0.5968384,0.5,0.5,1.0,0.44244558
++ Graph,3,15,10,hsa-mir-133a,Adrenocortical Carcinoma,1.0,0.97534966,0.5,0.5,1.0,0.446936
++ Graph,3,15,28,hsa-mir-133a,"Arrhythmias, Cardiac",1.0,0.4193403,0.5,0.5,1.0,0.19838154
++ Graph,3,15,34,hsa-mir-133a,Atherosclerosis,1.0,0.934484,0.5,0.5,1.0,0.61171967
++ Graph,3,15,110,hsa-mir-133a,Distal Myopathies,1.0,0.4821835,0.5,0.5,1.0,0.23375624
++ Graph,3,15,226,hsa-mir-133a,Liver Cirrhosis,1.0,0.82622176,0.5,0.5,1.0,0.58757544
++ Graph,3,15,275,hsa-mir-133a,"Myocytes, Cardiac",1.0,0.7112588,0.5,0.5,1.0,0.5080298
++ Graph,3,15,327,hsa-mir-133a,Prostatic Neoplasms,1.0,0.9860729,0.5,0.5,1.0,0.45047647
++ Graph,3,16,49,hsa-mir-133b,Breast Neoplasms,1.0,0.99254483,0.5,0.5,1.0,0.5562657
++ Graph,3,16,64,hsa-mir-133b,"Carcinoma, Squamous Cell",1.0,0.9801324,0.5,0.5,1.0,0.5544461
++ Graph,3,16,92,hsa-mir-133b,Colorectal Neoplasms,1.0,0.98860264,0.5,0.5,1.0,0.28652978
++ Graph,3,17,3,hsa-mir-146a,Acute Coronary Syndrome,1.0,0.86952764,0.5,0.5,1.0,0.32750624
++ Graph,3,17,15,hsa-mir-146a,Alzheimer Disease,1.0,0.9688774,0.5,0.5,1.0,0.5055673
++ Graph,3,17,60,hsa-mir-146a,"Carcinoma, Non-Small-Cell Lung",1.0,0.989131,0.5,0.5,1.0,0.4218737
++ Graph,3,17,64,hsa-mir-146a,"Carcinoma, Squamous Cell",1.0,0.98847383,0.5,0.5,1.0,0.5644461
++ Graph,3,17,181,hsa-mir-146a,Huntington Disease,1.0,0.853879,0.5,0.5,1.0,0.45250154
++ Graph,3,17,238,hsa-mir-146a,Lupus Vulgaris,1.0,0.9850144,0.5,0.5,1.0,0.506637
++ Graph,3,17,252,hsa-mir-146a,Melanoma,1.0,0.989799,0.5,0.5,1.0,0.546872
++ Graph,3,17,257,hsa-mir-146a,Moyamoya Disease,1.0,0.7471916,0.5,0.5,1.0,0.39873153
++ Graph,3,17,260,hsa-mir-146a,Multiple Sclerosis,1.0,0.97719574,0.5,0.5,1.0,0.59360147
++ Graph,3,17,290,hsa-mir-146a,Neurodegenerative Diseases,1.0,0.9144908,0.5,0.5,1.0,0.49351633
++ Graph,3,17,298,hsa-mir-146a,Osteoarthritis,1.0,0.90304345,0.5,0.5,1.0,0.3903389
++ Graph,3,17,303,hsa-mir-146a,Ovarian Neoplasms,1.0,0.9914521,0.5,0.5,1.0,0.48715806
++ Graph,3,17,306,hsa-mir-146a,Pancreatic Neoplasms,1.0,0.9888003,0.5,0.5,1.0,0.4835019
++ Graph,3,17,324,hsa-mir-146a,Prion Diseases,1.0,0.79201674,0.5,0.5,1.0,0.52905625
++ Graph,3,17,376,hsa-mir-146a,Urinary Bladder Neoplasms,1.0,0.9902463,0.5,0.5,1.0,0.4900211
++ Graph,3,18,5,hsa-mir-155,Adenocarcinoma,1.0,0.9809187,0.5,0.5,1.0,0.37069958
++ Graph,3,18,88,hsa-mir-155,Colitis,1.0,0.69292456,0.5,0.5,1.0,0.5421963
++ Graph,3,18,92,hsa-mir-155,Colorectal Neoplasms,1.0,0.99083966,0.5,0.5,1.0,0.2869798
++ Graph,3,18,93,hsa-mir-155,"Colorectal Neoplasms, Hereditary Nonpolyposis",1.0,0.7424113,0.5,0.5,1.0,0.5421963
++ Graph,3,18,150,hsa-mir-155,Graft vs Host Disease,1.0,0.69814944,0.5,0.5,1.0,0.5421963
++ Graph,3,18,162,hsa-mir-155,Heart Failure,1.0,0.9892552,0.5,0.5,1.0,0.5079913
++ Graph,3,18,179,hsa-mir-155,Hodgkin Disease,1.0,0.9613709,0.5,0.5,1.0,0.32279557
++ Graph,3,18,184,hsa-mir-155,Hypertension,1.0,0.9694781,0.5,0.5,1.0,0.4821996
++ Graph,3,18,194,hsa-mir-155,Intervertebral Disk,1.0,0.6892191,0.5,0.5,1.0,0.5421963
++ Graph,3,18,197,hsa-mir-155,Ischemia,1.0,0.9346725,0.5,0.5,1.0,0.46862233
++ Graph,3,18,205,hsa-mir-155,Laryngeal Neoplasms,1.0,0.96253204,0.5,0.5,1.0,0.5089601
++ Graph,3,18,221,hsa-mir-155,"Leukemia-Lymphoma, Adult T-Cell",1.0,0.9451075,0.5,0.5,1.0,0.3610288
++ Graph,3,18,235,hsa-mir-155,Lung Neoplasms,1.0,0.9887482,0.5,0.5,1.0,0.39512366
++ Graph,3,18,267,hsa-mir-155,Mycosis Fungoides,1.0,0.88411295,0.5,0.5,1.0,0.36885577
++ Graph,3,18,268,hsa-mir-155,Myelodysplastic Syndromes,1.0,0.9759183,0.5,0.5,1.0,0.39934212
++ Graph,3,18,306,hsa-mir-155,Pancreatic Neoplasms,1.0,0.98680395,0.5,0.5,1.0,0.5079595
++ Graph,3,18,312,hsa-mir-155,Periodontal Diseases,1.0,0.8793753,0.5,0.5,1.0,0.3598956
++ Graph,3,18,363,hsa-mir-155,Stomach Neoplasms,1.0,0.99222636,0.5,0.5,1.0,0.4190573
++ Graph,3,18,369,hsa-mir-155,Thyroid Neoplasms,1.0,0.9842964,0.5,0.5,1.0,0.51531756
++ Graph,3,18,375,hsa-mir-155,"Tuberculosis, Pulmonary",1.0,0.96488714,0.5,0.5,1.0,0.58185446
++ Graph,3,20,106,hsa-mir-103a,"Diabetes Mellitus, Type 2",1.0,0.6930273,0.5,0.5,1.0,0.83711344
++ Graph,3,20,235,hsa-mir-103a,Lung Neoplasms,1.0,0.97821254,0.5,0.5,1.0,0.76478237
++ Graph,3,20,252,hsa-mir-103a,Melanoma,1.0,0.97767717,0.5,0.5,1.0,0.8233222
++ Graph,3,20,281,hsa-mir-103a,Neoplasms,1.0,0.98109645,0.5,0.5,1.0,0.87596023
++ Graph,3,20,303,hsa-mir-103a,Ovarian Neoplasms,1.0,0.98381734,0.5,0.5,1.0,0.6764243
++ Graph,3,21,64,hsa-mir-106a,"Carcinoma, Squamous Cell",1.0,0.9780086,0.5,0.5,1.0,0.42752147
++ Graph,3,21,91,hsa-mir-106a,Colonic Neoplasms,1.0,0.9750933,0.5,0.5,1.0,0.14170003
++ Graph,3,21,179,hsa-mir-106a,Hodgkin Disease,1.0,0.853258,0.5,0.5,1.0,0.59965646
++ Graph,3,21,191,hsa-mir-106a,Inflammatory Bowel Diseases,1.0,0.3440603,0.5,0.5,1.0,0.45985466
++ Graph,3,21,363,hsa-mir-106a,Stomach Neoplasms,1.0,0.9906335,0.5,0.5,1.0,0.42584425
++ Graph,3,22,5,hsa-mir-10b,Adenocarcinoma,1.0,0.93036735,0.5,0.5,1.0,0.35614955
++ Graph,3,22,91,hsa-mir-10b,Colonic Neoplasms,1.0,0.960772,0.5,0.5,1.0,0.3199798
++ Graph,3,22,256,hsa-mir-10b,Mouth Neoplasms,1.0,0.85343957,0.5,0.5,1.0,0.54583585
++ Graph,3,22,289,hsa-mir-10b,Neuroblastoma,1.0,0.89635605,0.5,0.5,1.0,0.38186085
++ Graph,3,22,340,hsa-mir-10b,Retinoblastoma,1.0,0.88144386,0.5,0.5,1.0,0.44080067
++ Graph,3,22,369,hsa-mir-10b,Thyroid Neoplasms,1.0,0.95566624,0.5,0.5,1.0,0.4669572
++ Graph,3,23,34,hsa-mir-126,Atherosclerosis,1.0,0.94167185,0.5,0.5,1.0,0.38890845
++ Graph,3,23,62,hsa-mir-126,"Carcinoma, Renal Cell",1.0,0.9795529,0.5,0.5,1.0,0.39602113
++ Graph,3,23,81,hsa-mir-126,Cholangiocarcinoma,1.0,0.8319868,0.5,0.5,1.0,0.44043577
++ Graph,3,23,90,hsa-mir-126,Colon Neoplasms,1.0,0.39280587,0.5,0.5,1.0,0.4482798
++ Graph,3,23,91,hsa-mir-126,Colonic Neoplasms,1.0,0.9807072,0.5,0.5,1.0,0.23717982
++ Graph,3,23,96,hsa-mir-126,Crohn Disease,1.0,0.843545,0.5,0.5,1.0,0.43377972
++ Graph,3,23,235,hsa-mir-126,Lung Neoplasms,1.0,0.98651147,0.5,0.5,1.0,0.34532368
++ Graph,3,23,309,hsa-mir-126,Parkinson Disease,1.0,0.94584525,0.5,0.5,1.0,0.62047553
++ Graph,3,23,379,hsa-mir-126,Vascular Diseases,1.0,0.79873675,0.5,0.5,1.0,0.37032986
++ Graph,3,24,235,hsa-mir-135a,Lung Neoplasms,1.0,0.9646389,0.5,0.5,1.0,0.41162366
++ Graph,3,25,5,hsa-mir-151a,Adenocarcinoma,1.0,0.8499313,0.5,0.5,1.0,0.6972208
++ Graph,3,25,18,hsa-mir-151a,"Anemia, Sickle Cell",1.0,0.106308065,0.5,0.5,1.0,0.89782095
++ Graph,3,25,303,hsa-mir-151a,Ovarian Neoplasms,1.0,0.9778104,0.5,0.5,1.0,0.73034954
++ Graph,3,26,5,hsa-mir-152,Adenocarcinoma,1.0,0.76561075,0.5,0.5,1.0,0.68444425
++ Graph,3,26,289,hsa-mir-152,Neuroblastoma,1.0,0.74583083,0.5,0.5,1.0,0.6182101
++ Graph,3,26,327,hsa-mir-152,Prostatic Neoplasms,1.0,0.9573326,0.5,0.5,1.0,0.69274694
++ Graph,3,27,10,hsa-mir-17,Adrenocortical Carcinoma,1.0,0.9814818,0.5,0.5,1.0,0.49539644
++ Graph,3,27,60,hsa-mir-17,"Carcinoma, Non-Small-Cell Lung",1.0,0.9868405,0.5,0.5,1.0,0.39322364
++ Graph,3,27,90,hsa-mir-17,Colon Neoplasms,1.0,0.59511703,0.5,0.5,1.0,0.3857298
++ Graph,3,27,91,hsa-mir-17,Colonic Neoplasms,1.0,0.9836659,0.5,0.5,1.0,0.14777982
++ Graph,3,27,146,hsa-mir-17,Glioma,1.0,0.9845537,0.5,0.5,1.0,0.1849463
++ Graph,3,27,179,hsa-mir-17,Hodgkin Disease,1.0,0.94402087,0.5,0.5,1.0,0.22630882
++ Graph,3,27,209,hsa-mir-17,Leukemia,1.0,0.9581613,0.5,0.5,1.0,0.25901723
++ Graph,3,27,239,hsa-mir-17,Lymphoma,1.0,0.9802372,0.5,0.5,1.0,0.20216131
++ Graph,3,27,251,hsa-mir-17,Medulloblastoma,1.0,0.98610073,0.5,0.5,1.0,0.21738064
++ Graph,3,27,252,hsa-mir-17,Melanoma,1.0,0.98776406,0.5,0.5,1.0,0.34756696
++ Graph,3,27,268,hsa-mir-17,Myelodysplastic Syndromes,1.0,0.9712172,0.5,0.5,1.0,0.25169212
++ Graph,3,27,340,hsa-mir-17,Retinoblastoma,1.0,0.9704626,0.5,0.5,1.0,0.30074853
++ Graph,3,27,363,hsa-mir-17,Stomach Neoplasms,1.0,0.99223185,0.5,0.5,1.0,0.31969428
++ Graph,3,27,376,hsa-mir-17,Urinary Bladder Neoplasms,1.0,0.9884681,0.5,0.5,1.0,0.40022647
++ Graph,3,27,379,hsa-mir-17,Vascular Diseases,1.0,0.8782914,0.5,0.5,1.0,0.23330468
++ Graph,3,28,5,hsa-mir-181b,Adenocarcinoma,1.0,0.9710622,0.5,0.5,1.0,0.48827147
++ Graph,3,28,7,hsa-mir-181b,Adenoviridae Infections,1.0,0.9693429,0.5,0.5,1.0,0.5787884
++ Graph,3,28,58,hsa-mir-181b,"Carcinoma, Hepatocellular",1.0,0.99486476,0.5,0.5,1.0,0.54019606
++ Graph,3,28,68,hsa-mir-181b,"Cardiomyopathy, Hypertrophic",1.0,0.88616264,0.5,0.5,1.0,0.6001677
++ Graph,3,28,146,hsa-mir-181b,Glioma,1.0,0.9810229,0.5,0.5,1.0,0.341936
++ Graph,3,28,251,hsa-mir-181b,Medulloblastoma,1.0,0.9835015,0.5,0.5,1.0,0.3882537
++ Graph,3,28,320,hsa-mir-181b,Precursor Cell Lymphoblastic Leukemia-Lymphoma,1.0,0.9017221,0.5,0.5,1.0,0.44793272
++ Graph,3,29,55,hsa-mir-182,"Carcinoma, Ehrlich Tumor",1.0,0.64498216,0.5,0.5,1.0,0.25119627
++ Graph,3,29,146,hsa-mir-182,Glioma,1.0,0.9761346,0.5,0.5,1.0,0.44165027
++ Graph,3,29,235,hsa-mir-182,Lung Neoplasms,1.0,0.98345274,0.5,0.5,1.0,0.48342365
++ Graph,3,30,5,hsa-mir-183,Adenocarcinoma,1.0,0.95577145,0.5,0.5,1.0,0.38602453
++ Graph,3,30,52,hsa-mir-183,Carcinoma,1.0,0.96788096,0.5,0.5,1.0,0.45541584
++ Graph,3,30,58,hsa-mir-183,"Carcinoma, Hepatocellular",1.0,0.9946325,0.5,0.5,1.0,0.5462201
++ Graph,3,30,146,hsa-mir-183,Glioma,1.0,0.9737553,0.5,0.5,1.0,0.40025032
++ Graph,3,30,338,hsa-mir-183,Retinal Degeneration,1.0,0.4934578,0.5,0.5,1.0,0.53662986
++ Graph,3,31,58,hsa-mir-191,"Carcinoma, Hepatocellular",1.0,0.9920805,0.5,0.5,1.0,0.42054427
++ Graph,3,31,91,hsa-mir-191,Colonic Neoplasms,1.0,0.9186292,0.5,0.5,1.0,0.4654342
++ Graph,3,31,106,hsa-mir-191,"Diabetes Mellitus, Type 2",1.0,0.58334166,0.5,0.5,1.0,0.6311008
++ Graph,3,32,107,hsa-mir-192,Diabetic Nephropathies,1.0,0.49530417,0.5,0.5,1.0,0.5211164
++ Graph,3,32,235,hsa-mir-192,Lung Neoplasms,1.0,0.97515386,0.5,0.5,1.0,0.606999
++ Graph,3,33,37,hsa-mir-193b,Autistic Disorder,1.0,0.89071655,0.5,0.5,1.0,0.6323483
++ Graph,3,33,166,hsa-mir-193b,Hematologic Neoplasms,1.0,0.0990196,0.5,0.5,1.0,0.58951634
++ Graph,3,33,218,hsa-mir-193b,"Leukemia, Myeloid, Acute",1.0,0.9678169,0.5,0.5,1.0,0.61306125
++ Graph,3,33,281,hsa-mir-193b,Neoplasms,1.0,0.97096324,0.5,0.5,1.0,0.6400756
++ Graph,3,33,303,hsa-mir-193b,Ovarian Neoplasms,1.0,0.9756923,0.5,0.5,1.0,0.47289777
++ Graph,3,34,10,hsa-mir-194,Adrenocortical Carcinoma,1.0,0.8766751,0.5,0.5,1.0,0.500836
++ Graph,3,34,306,hsa-mir-194,Pancreatic Neoplasms,1.0,0.9245077,0.5,0.5,1.0,0.47554576
++ Graph,3,34,327,hsa-mir-194,Prostatic Neoplasms,1.0,0.95535815,0.5,0.5,1.0,0.48299694
++ Graph,3,35,162,hsa-mir-195,Heart Failure,1.0,0.9875092,0.5,0.5,1.0,0.5095396
++ Graph,3,35,261,hsa-mir-195,"Muscular Disorders, Atrophic",1.0,0.97433317,0.5,0.5,1.0,0.6894318
++ Graph,3,35,270,hsa-mir-195,Myocardial Infarction,1.0,0.9686063,0.5,0.5,1.0,0.5815692
++ Graph,3,36,49,hsa-mir-200a,Breast Neoplasms,1.0,0.9915867,0.5,0.5,1.0,0.45326573
++ Graph,3,36,52,hsa-mir-200a,Carcinoma,1.0,0.96739644,0.5,0.5,1.0,0.26724958
++ Graph,3,36,58,hsa-mir-200a,"Carcinoma, Hepatocellular",1.0,0.99437934,0.5,0.5,1.0,0.38573825
++ Graph,3,36,226,hsa-mir-200a,Liver Cirrhosis,1.0,0.7400891,0.5,0.5,1.0,0.3852731
++ Graph,3,36,239,hsa-mir-200a,Lymphoma,1.0,0.960983,0.5,0.5,1.0,0.46660894
++ Graph,3,36,369,hsa-mir-200a,Thyroid Neoplasms,1.0,0.96974987,0.5,0.5,1.0,0.37395728
++ Graph,3,36,377,hsa-mir-200a,Uterine Cervical Neoplasms,1.0,0.96598,0.5,0.5,1.0,0.30539536
++ Graph,3,37,10,hsa-mir-200b,Adrenocortical Carcinoma,1.0,0.9758656,0.5,0.5,1.0,0.3608284
++ Graph,3,37,40,hsa-mir-200b,Barrett Esophagus,1.0,0.86301124,0.5,0.5,1.0,0.39007723
++ Graph,3,37,58,hsa-mir-200b,"Carcinoma, Hepatocellular",1.0,0.99501604,0.5,0.5,1.0,0.4494183
++ Graph,3,37,92,hsa-mir-200b,Colorectal Neoplasms,1.0,0.9892068,0.5,0.5,1.0,0.18352985
++ Graph,3,37,235,hsa-mir-200b,Lung Neoplasms,1.0,0.98616284,0.5,0.5,1.0,0.29167366
++ Graph,3,37,252,hsa-mir-200b,Melanoma,1.0,0.98540515,0.5,0.5,1.0,0.35547435
++ Graph,3,37,325,hsa-mir-200b,Prolactinoma,1.0,0.87247705,0.5,0.5,1.0,0.51870584
++ Graph,3,37,327,hsa-mir-200b,Prostatic Neoplasms,1.0,0.98641646,0.5,0.5,1.0,0.39657652
++ Graph,3,38,58,hsa-mir-200c,"Carcinoma, Hepatocellular",1.0,0.9943831,0.5,0.5,1.0,0.4148683
++ Graph,3,38,62,hsa-mir-200c,"Carcinoma, Renal Cell",1.0,0.97338134,0.5,0.5,1.0,0.31705582
++ Graph,3,38,107,hsa-mir-200c,Diabetic Nephropathies,1.0,0.67488927,0.5,0.5,1.0,0.48812884
++ Graph,3,38,118,hsa-mir-200c,Endometrial Neoplasms,1.0,0.9678522,0.5,0.5,1.0,0.40354776
++ Graph,3,38,162,hsa-mir-200c,Heart Failure,1.0,0.98539376,0.5,0.5,1.0,0.62848616
++ Graph,3,38,163,hsa-mir-200c,"Helplessness, Learned",1.0,0.693147,0.5,0.5,1.0,0.4390788
++ Graph,3,38,168,hsa-mir-200c,Hepatitis B,1.0,0.9485854,0.5,0.5,1.0,0.631449
++ Graph,3,38,181,hsa-mir-200c,Huntington Disease,1.0,0.39730418,0.5,0.5,1.0,0.48095584
++ Graph,3,38,306,hsa-mir-200c,Pancreatic Neoplasms,1.0,0.9781877,0.5,0.5,1.0,0.41535193
++ Graph,3,38,376,hsa-mir-200c,Urinary Bladder Neoplasms,1.0,0.9831577,0.5,0.5,1.0,0.32826602
++ Graph,3,39,9,hsa-mir-203,Adrenocortical Adenoma,1.0,0.59514654,0.5,0.5,1.0,0.38714558
++ Graph,3,39,10,hsa-mir-203,Adrenocortical Carcinoma,1.0,0.96717316,0.5,0.5,1.0,0.36807847
++ Graph,3,39,40,hsa-mir-203,Barrett Esophagus,1.0,0.6976461,0.5,0.5,1.0,0.5166008
++ Graph,3,39,58,hsa-mir-203,"Carcinoma, Hepatocellular",1.0,0.9945768,0.5,0.5,1.0,0.47114426
++ Graph,3,39,64,hsa-mir-203,"Carcinoma, Squamous Cell",1.0,0.97706944,0.5,0.5,1.0,0.45777154
++ Graph,3,39,119,hsa-mir-203,Endometriosis,1.0,0.97222126,0.5,0.5,1.0,0.61269325
++ Graph,3,39,123,hsa-mir-203,Ependymoma,1.0,0.5394146,0.5,0.5,1.0,0.4362306
++ Graph,3,39,205,hsa-mir-203,Laryngeal Neoplasms,1.0,0.8705901,0.5,0.5,1.0,0.5147948
++ Graph,3,39,306,hsa-mir-203,Pancreatic Neoplasms,1.0,0.9786155,0.5,0.5,1.0,0.4850095
++ Graph,3,40,184,hsa-mir-204,Hypertension,1.0,0.7781818,0.5,0.5,1.0,0.6392064
++ Graph,3,40,286,hsa-mir-204,Nerve Sheath Neoplasms,1.0,0.110378385,0.5,0.5,1.0,0.6485956
++ Graph,3,40,306,hsa-mir-204,Pancreatic Neoplasms,1.0,0.93979096,0.5,0.5,1.0,0.48009574
++ Graph,3,41,64,hsa-mir-205,"Carcinoma, Squamous Cell",1.0,0.97213304,0.5,0.5,1.0,0.4230715
++ Graph,3,41,126,hsa-mir-205,Esophagus,1.0,0.15039779,0.5,0.5,1.0,0.70540464
++ Graph,3,41,158,hsa-mir-205,Head and Neck Neoplasms,1.0,0.97767943,0.5,0.5,1.0,0.46555054
++ Graph,3,41,205,hsa-mir-205,Laryngeal Neoplasms,1.0,0.8586956,0.5,0.5,1.0,0.53939486
++ Graph,3,41,252,hsa-mir-205,Melanoma,1.0,0.979081,0.5,0.5,1.0,0.51980543
++ Graph,3,41,280,hsa-mir-205,Nasopharyngeal Neoplasms,1.0,0.95130724,0.5,0.5,1.0,0.5168858
++ Graph,3,41,376,hsa-mir-205,Urinary Bladder Neoplasms,1.0,0.98061705,0.5,0.5,1.0,0.44987106
++ Graph,3,42,119,hsa-mir-20a,Endometriosis,1.0,0.9786289,0.5,0.5,1.0,0.37847108
++ Graph,3,42,217,hsa-mir-20a,"Leukemia, Myeloid",1.0,0.8699917,0.5,0.5,1.0,0.23657751
++ Graph,3,42,265,hsa-mir-20a,Musculoskeletal Abnormalities,1.0,0.78565586,0.5,0.5,1.0,0.14410627
++ Graph,3,42,269,hsa-mir-20a,Myeloproliferative Disorders,1.0,0.57935107,0.5,0.5,1.0,0.20615155
++ Graph,3,42,306,hsa-mir-20a,Pancreatic Neoplasms,1.0,0.9832335,0.5,0.5,1.0,0.36704576
++ Graph,3,42,327,hsa-mir-20a,Prostatic Neoplasms,1.0,0.9865486,0.5,0.5,1.0,0.37449694
++ Graph,3,42,376,hsa-mir-20a,Urinary Bladder Neoplasms,1.0,0.9862211,0.5,0.5,1.0,0.39956665
++ Graph,3,43,8,hsa-mir-210,Adrenal Cortex Neoplasms,1.0,0.6503905,0.5,0.5,1.0,0.38714558
++ Graph,3,43,60,hsa-mir-210,"Carcinoma, Non-Small-Cell Lung",1.0,0.9818365,0.5,0.5,1.0,0.35372365
++ Graph,3,43,144,hsa-mir-210,Glioblastoma,1.0,0.9851843,0.5,0.5,1.0,0.46990418
++ Graph,3,43,162,hsa-mir-210,Heart Failure,1.0,0.9860941,0.5,0.5,1.0,0.49379134
++ Graph,3,43,268,hsa-mir-210,Myelodysplastic Syndromes,1.0,0.9430611,0.5,0.5,1.0,0.6433246
++ Graph,3,43,345,hsa-mir-210,Sarcoma,1.0,0.41537377,0.5,0.5,1.0,0.40799558
++ Graph,3,45,34,hsa-mir-221,Atherosclerosis,1.0,0.9699901,0.5,0.5,1.0,0.35440844
++ Graph,3,45,58,hsa-mir-221,"Carcinoma, Hepatocellular",1.0,0.9954015,0.5,0.5,1.0,0.38144422
++ Graph,3,45,60,hsa-mir-221,"Carcinoma, Non-Small-Cell Lung",1.0,0.98879796,0.5,0.5,1.0,0.31082368
++ Graph,3,45,82,hsa-mir-221,Cholesteatoma,1.0,0.6854814,0.5,0.5,1.0,0.33975625
++ Graph,3,45,141,hsa-mir-221,Gastrointestinal Neoplasms,1.0,0.9730127,0.5,0.5,1.0,0.41903687
++ Graph,3,45,146,hsa-mir-221,Glioma,1.0,0.98787177,0.5,0.5,1.0,0.23768592
++ Graph,3,45,168,hsa-mir-221,Hepatitis B,1.0,0.9808108,0.5,0.5,1.0,0.58861756
++ Graph,3,45,213,hsa-mir-221,"Leukemia, lymphoblastic, Acute",1.0,0.4780726,0.5,0.5,1.0,0.5
++ Graph,3,45,284,hsa-mir-221,"Neoplasms, Squamous Cell",1.0,0.9834193,0.5,0.5,1.0,0.3168844
++ Graph,3,45,301,hsa-mir-221,Osteosarcoma,1.0,0.98043066,0.5,0.5,1.0,0.6216924
++ Graph,3,45,348,hsa-mir-221,"Sarcoma, Kaposi",1.0,0.9263594,0.5,0.5,1.0,0.4861058
++ Graph,3,46,5,hsa-mir-223,Adenocarcinoma,1.0,0.9715585,0.5,0.5,1.0,0.42942154
++ Graph,3,46,31,hsa-mir-223,"Arthritis, Rheumatoid",1.0,0.84878385,0.5,0.5,1.0,0.38863885
++ Graph,3,46,119,hsa-mir-223,Endometriosis,1.0,0.9782929,0.5,0.5,1.0,0.56826746
++ Graph,3,46,329,hsa-mir-223,Psoriasis,1.0,0.8943102,0.5,0.5,1.0,0.5734375
++ Graph,3,46,355,hsa-mir-223,Sepsis,1.0,0.8759791,0.5,0.5,1.0,0.5453772
++ Graph,3,47,7,hsa-mir-25,Adenoviridae Infections,1.0,0.9528636,0.5,0.5,1.0,0.49818838
++ Graph,3,47,306,hsa-mir-25,Pancreatic Neoplasms,1.0,0.9712106,0.5,0.5,1.0,0.43875724
++ Graph,3,48,7,hsa-mir-26b,Adenoviridae Infections,1.0,0.94151366,0.5,0.5,1.0,0.8102181
++ Graph,3,48,92,hsa-mir-26b,Colorectal Neoplasms,1.0,0.9829768,0.5,0.5,1.0,0.59579426
++ Graph,3,48,240,hsa-mir-26b,"Lymphoma, B-Cell",1.0,0.6108318,0.5,0.5,1.0,0.46715403
++ Graph,3,49,52,hsa-mir-31,Carcinoma,1.0,0.97905755,0.5,0.5,1.0,0.5103996
++ Graph,3,49,58,hsa-mir-31,"Carcinoma, Hepatocellular",1.0,0.9948055,0.5,0.5,1.0,0.5243442
++ Graph,3,49,92,hsa-mir-31,Colorectal Neoplasms,1.0,0.98934877,0.5,0.5,1.0,0.3455798
++ Graph,3,49,144,hsa-mir-31,Glioblastoma,1.0,0.9877072,0.5,0.5,1.0,0.4439876
++ Graph,3,49,158,hsa-mir-31,Head and Neck Neoplasms,1.0,0.9857986,0.5,0.5,1.0,0.58495057
++ Graph,3,49,216,hsa-mir-31,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",1.0,0.7348075,0.5,0.5,1.0,0.71632886
++ Graph,3,49,236,hsa-mir-31,"Lupus Erythematosus, Systemic",1.0,0.9487596,0.5,0.5,1.0,0.6674096
++ Graph,3,49,251,hsa-mir-31,Medulloblastoma,1.0,0.98498327,0.5,0.5,1.0,0.41460025
++ Graph,3,49,254,hsa-mir-31,Mesothelioma,1.0,0.937038,0.5,0.5,1.0,0.609574
++ Graph,3,49,263,hsa-mir-31,"Muscular Dystrophy, Duchenne",1.0,0.58529365,0.5,0.5,1.0,0.54216635
++ Graph,3,49,327,hsa-mir-31,Prostatic Neoplasms,1.0,0.98655325,0.5,0.5,1.0,0.5811765
++ Graph,3,49,351,hsa-mir-31,Schistosomiasis,1.0,0.15764527,0.5,0.5,1.0,0.5421963
++ Graph,3,50,49,hsa-mir-34b,Breast Neoplasms,1.0,0.9915258,0.5,0.5,1.0,0.5115301
++ Graph,3,50,60,hsa-mir-34b,"Carcinoma, Non-Small-Cell Lung",1.0,0.97879,0.5,0.5,1.0,0.23083496
++ Graph,3,50,64,hsa-mir-34b,"Carcinoma, Squamous Cell",1.0,0.9729855,0.5,0.5,1.0,0.3587215
++ Graph,3,50,281,hsa-mir-34b,Neoplasms,1.0,0.983217,0.5,0.5,1.0,0.54218304
++ Graph,3,50,303,hsa-mir-34b,Ovarian Neoplasms,1.0,0.9852518,0.5,0.5,1.0,0.4499581
++ Graph,3,50,363,hsa-mir-34b,Stomach Neoplasms,1.0,0.98970175,0.5,0.5,1.0,0.3503073
++ Graph,3,51,40,hsa-mir-429,Barrett Esophagus,1.0,0.56975675,0.5,0.5,1.0,0.45507723
++ Graph,3,51,62,hsa-mir-429,"Carcinoma, Renal Cell",1.0,0.95809233,0.5,0.5,1.0,0.43601733
++ Graph,3,51,139,hsa-mir-429,Gastric Neoplasms,1.0,0.3258264,0.5,0.5,1.0,0.31694996
++ Graph,3,51,376,hsa-mir-429,Urinary Bladder Neoplasms,1.0,0.97374517,0.5,0.5,1.0,0.47301668
++ Graph,3,52,170,hsa-mir-449a,Hepatitis C,1.0,0.6526726,0.5,0.5,1.0,0.6808511
++ Graph,3,53,363,hsa-mir-449b,Stomach Neoplasms,1.0,0.97434527,0.5,0.5,1.0,0.37676394
++ Graph,3,54,7,hsa-mir-92a,Adenoviridae Infections,1.0,0.9752354,0.5,0.5,1.0,0.5147949
++ Graph,3,54,39,hsa-mir-92a,Azoospermia,1.0,0.9117641,0.5,0.5,1.0,0.4111272
++ Graph,3,54,49,hsa-mir-92a,Breast Neoplasms,1.0,0.99342865,0.5,0.5,1.0,0.4871801
++ Graph,3,54,64,hsa-mir-92a,"Carcinoma, Squamous Cell",1.0,0.984863,0.5,0.5,1.0,0.33048964
++ Graph,3,54,162,hsa-mir-92a,Heart Failure,1.0,0.9889353,0.5,0.5,1.0,0.43439126
++ Graph,3,54,166,hsa-mir-92a,Hematologic Neoplasms,1.0,0.6024579,0.5,0.5,1.0,0.16328156
++ Graph,3,54,209,hsa-mir-92a,Leukemia,1.0,0.9511798,0.5,0.5,1.0,0.44441938
++ Graph,3,54,217,hsa-mir-92a,"Leukemia, Myeloid",1.0,0.88163185,0.5,0.5,1.0,0.33547986
++ Graph,3,54,218,hsa-mir-92a,"Leukemia, Myeloid, Acute",1.0,0.9877159,0.5,0.5,1.0,0.46182024
++ Graph,3,54,244,hsa-mir-92a,"Lymphoma, Mantle-Cell",1.0,0.71014315,0.5,0.5,1.0,0.19865626
++ Graph,3,54,247,hsa-mir-92a,"Lymphoma, T-Cell",1.0,0.8538121,0.5,0.5,1.0,0.21822429
++ Graph,3,54,264,hsa-mir-92a,"Muscular Dystrophy, Facioscapulohumeral",1.0,0.6565114,0.5,0.5,1.0,0.5881299
++ Graph,3,54,303,hsa-mir-92a,Ovarian Neoplasms,1.0,0.99000716,0.5,0.5,1.0,0.42646444
++ Graph,3,54,352,hsa-mir-92a,Schizophrenia,1.0,0.9585526,0.5,0.5,1.0,0.5501979
++ Graph,3,54,354,hsa-mir-92a,"Scleroderma, Systemic",1.0,0.81668127,0.5,0.5,1.0,0.5875772
++ Graph,3,55,5,hsa-mir-93,Adenocarcinoma,1.0,0.9061418,0.5,0.5,1.0,0.35964423
++ Graph,3,55,50,hsa-mir-93,Burkitt Lymphoma,1.0,0.24818948,0.5,0.5,1.0,0.45932233
++ Graph,3,55,53,hsa-mir-93,"Carcinoma, Basal Cell",1.0,0.9008801,0.5,0.5,1.0,0.466676
++ Graph,3,55,60,hsa-mir-93,"Carcinoma, Non-Small-Cell Lung",1.0,0.9681848,0.5,0.5,1.0,0.37207365
++ Graph,3,55,92,hsa-mir-93,Colorectal Neoplasms,1.0,0.97945476,0.5,0.5,1.0,0.46222544
++ Graph,3,55,206,hsa-mir-93,Leiomyoma,1.0,0.5069019,0.5,0.5,1.0,0.36602986
++ Graph,3,55,289,hsa-mir-93,Neuroblastoma,1.0,0.8670648,0.5,0.5,1.0,0.3454101
++ Graph,3,55,303,hsa-mir-93,Ovarian Neoplasms,1.0,0.9771274,0.5,0.5,1.0,0.4056667
++ Graph,3,55,327,hsa-mir-93,Prostatic Neoplasms,1.0,0.9716101,0.5,0.5,1.0,0.3939265
++ Graph,3,55,363,hsa-mir-93,Stomach Neoplasms,1.0,0.98631465,0.5,0.5,1.0,0.43776393
++ Graph,3,56,144,hsa-mir-95,Glioblastoma,1.0,0.9343838,0.5,0.5,1.0,0.55281234
++ Graph,3,57,34,hsa-mir-99b,Atherosclerosis,1.0,0.6049928,0.5,0.5,1.0,0.4797325
++ Graph,3,57,303,hsa-mir-99b,Ovarian Neoplasms,1.0,0.95860505,0.5,0.5,1.0,0.42666668
++ Graph,3,58,7,hsa-let-7e,Adenoviridae Infections,1.0,0.96486694,0.5,0.5,1.0,0.5396326
++ Graph,3,58,162,hsa-let-7e,Heart Failure,1.0,0.98628366,0.5,0.5,1.0,0.47583282
++ Graph,3,58,261,hsa-let-7e,"Muscular Disorders, Atrophic",1.0,0.96841854,0.5,0.5,1.0,0.5284048
++ Graph,3,58,316,hsa-let-7e,Pituitary Neoplasms,1.0,0.5961704,0.5,0.5,1.0,0.22435153
++ Graph,3,58,349,hsa-let-7e,"Sarcoma, Synovial",1.0,0.25229934,0.5,0.5,1.0,0.48112231
++ Graph,3,58,369,hsa-let-7e,Thyroid Neoplasms,1.0,0.97324514,0.5,0.5,1.0,0.50590724
++ Graph,3,59,49,hsa-mir-101,Breast Neoplasms,1.0,0.99195063,0.5,0.5,1.0,0.524291
++ Graph,3,59,91,hsa-mir-101,Colonic Neoplasms,1.0,0.9720395,0.5,0.5,1.0,0.4780342
++ Graph,3,59,125,hsa-mir-101,Esophageal Neoplasms,1.0,0.9606842,0.5,0.5,1.0,0.4146573
++ Graph,3,59,158,hsa-mir-101,Head and Neck Neoplasms,1.0,0.9801886,0.5,0.5,1.0,0.55475926
++ Graph,3,59,239,hsa-mir-101,Lymphoma,1.0,0.9598752,0.5,0.5,1.0,0.38011128
++ Graph,3,59,327,hsa-mir-101,Prostatic Neoplasms,1.0,0.9828488,0.5,0.5,1.0,0.4496765
++ Graph,3,59,363,hsa-mir-101,Stomach Neoplasms,1.0,0.99013793,0.5,0.5,1.0,0.11675
++ Graph,3,62,111,hsa-mir-1246,Down Syndrome,1.0,0.0036021788,0.5,0.5,1.0,0.9894964
++ Graph,3,64,166,hsa-mir-125b,Hematologic Neoplasms,1.0,0.69329965,0.5,0.5,1.0,0.38535464
++ Graph,3,64,181,hsa-mir-125b,Huntington Disease,1.0,0.7059063,0.5,0.5,1.0,0.44505465
++ Graph,3,64,212,hsa-mir-125b,"Leukemia, Biphenotypic, Acute",1.0,0.5809962,0.5,0.5,1.0,0.53015625
++ Graph,3,64,256,hsa-mir-125b,Mouth Neoplasms,1.0,0.9605266,0.5,0.5,1.0,0.4598006
++ Graph,3,64,271,hsa-mir-125b,Myocardial Ischemia,1.0,0.8332989,0.5,0.5,1.0,0.45575154
++ Graph,3,64,279,hsa-mir-125b,Nasal Polyps,1.0,0.35157424,0.5,0.5,1.0,0.5808315
++ Graph,3,64,311,hsa-mir-125b,"Pemphigus, Benign Familial",1.0,0.42350534,0.5,0.5,1.0,0.5808315
++ Graph,3,64,319,hsa-mir-125b,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,1.0,0.7883038,0.5,0.5,1.0,0.32869244
++ Graph,3,64,329,hsa-mir-125b,Psoriasis,1.0,0.93187195,0.5,0.5,1.0,0.5753255
++ Graph,3,67,32,hsa-mir-146b,Asthma,1.0,0.88208103,0.5,0.5,1.0,0.53492546
++ Graph,3,67,122,hsa-mir-146b,Eosinophilic Esophagitis,1.0,0.92743295,0.5,0.5,1.0,0.60739124
++ Graph,3,67,252,hsa-mir-146b,Melanoma,1.0,0.9857336,0.5,0.5,1.0,0.50347435
++ Graph,3,68,16,hsa-mir-148a,Amyloidosis,1.0,0.23997554,0.5,0.5,1.0,0.50685155
++ Graph,3,68,92,hsa-mir-148a,Colorectal Neoplasms,1.0,0.9863099,0.5,0.5,1.0,0.41394424
++ Graph,3,68,141,hsa-mir-148a,Gastrointestinal Neoplasms,1.0,0.90538114,0.5,0.5,1.0,0.39243686
++ Graph,3,68,277,hsa-mir-148a,Myositis Ossificans,1.0,0.19484818,0.5,0.5,1.0,0.6162063
++ Graph,3,68,303,hsa-mir-148a,Ovarian Neoplasms,1.0,0.98544693,0.5,0.5,1.0,0.45304775
++ Graph,3,68,307,hsa-mir-148a,Panic Disorder,1.0,0.29999137,0.5,0.5,1.0,0.44675153
++ Graph,3,68,363,hsa-mir-148a,Stomach Neoplasms,1.0,0.9896179,0.5,0.5,1.0,0.122150004
++ Graph,3,69,23,hsa-mir-148b,Anxiety Disorders,1.0,0.0539814,0.5,0.5,1.0,0.4525547
++ Graph,3,69,32,hsa-mir-148b,Asthma,1.0,0.28027233,0.5,0.5,1.0,0.60163754
++ Graph,3,69,92,hsa-mir-148b,Colorectal Neoplasms,1.0,0.93364084,0.5,0.5,1.0,0.45844424
++ Graph,3,69,148,hsa-mir-148b,"Glomerulonephritis, IGA",1.0,0.16893007,0.5,0.5,1.0,0.63155466
++ Graph,3,69,231,hsa-mir-148b,Liver Neoplasms,1.0,0.1418832,0.5,0.5,1.0,0.5804383
++ Graph,3,70,7,hsa-mir-18a,Adenoviridae Infections,1.0,0.9756689,0.5,0.5,1.0,0.41018844
++ Graph,3,70,39,hsa-mir-18a,Azoospermia,1.0,0.91655225,0.5,0.5,1.0,0.3119558
++ Graph,3,70,162,hsa-mir-18a,Heart Failure,1.0,0.98877686,0.5,0.5,1.0,0.4200368
++ Graph,3,70,209,hsa-mir-18a,Leukemia,1.0,0.9539052,0.5,0.5,1.0,0.28601724
++ Graph,3,70,211,hsa-mir-18a,"Leukemia, B-Cell",1.0,0.8093878,0.5,0.5,1.0,0.16759557
++ Graph,3,70,218,hsa-mir-18a,"Leukemia, Myeloid, Acute",1.0,0.98759705,0.5,0.5,1.0,0.22767752
++ Graph,3,70,243,hsa-mir-18a,"Lymphoma, Large-Cell, Anaplastic",1.0,0.77396584,0.5,0.5,1.0,0.13520622
++ Graph,3,70,252,hsa-mir-18a,Melanoma,1.0,0.98699373,0.5,0.5,1.0,0.31082433
++ Graph,3,70,254,hsa-mir-18a,Mesothelioma,1.0,0.96227396,0.5,0.5,1.0,0.43713135
++ Graph,3,70,306,hsa-mir-18a,Pancreatic Neoplasms,1.0,0.9856032,0.5,0.5,1.0,0.40644574
++ Graph,3,71,7,hsa-mir-18b,Adenoviridae Infections,1.0,0.924045,0.5,0.5,1.0,0.704892
++ Graph,3,71,158,hsa-mir-18b,Head and Neck Neoplasms,1.0,0.951254,0.5,0.5,1.0,0.5198817
++ Graph,3,71,162,hsa-mir-18b,Heart Failure,1.0,0.9722591,0.5,0.5,1.0,0.6841126
++ Graph,3,71,168,hsa-mir-18b,Hepatitis B,1.0,0.82156307,0.5,0.5,1.0,0.61998916
++ Graph,3,71,235,hsa-mir-18b,Lung Neoplasms,1.0,0.96075624,0.5,0.5,1.0,0.58944094
++ Graph,3,71,373,hsa-mir-18b,Toxoplasmosis,1.0,0.25643602,0.5,0.5,1.0,0.55718005
++ Graph,3,72,96,hsa-mir-196b,Crohn Disease,1.0,0.32259852,0.5,0.5,1.0,0.6047272
++ Graph,3,72,125,hsa-mir-196b,Esophageal Neoplasms,1.0,0.9029927,0.5,0.5,1.0,0.4823073
++ Graph,3,72,218,hsa-mir-196b,"Leukemia, Myeloid, Acute",1.0,0.95584166,0.5,0.5,1.0,0.5709152
++ Graph,3,72,281,hsa-mir-196b,Neoplasms,1.0,0.9630708,0.5,0.5,1.0,0.6509885
++ Graph,3,72,306,hsa-mir-196b,Pancreatic Neoplasms,1.0,0.9396148,0.5,0.5,1.0,0.5779457
++ Graph,3,73,7,hsa-mir-1972,Adenoviridae Infections,1.0,0.693023,0.5,0.5,1.0,0.55384886
++ Graph,3,74,39,hsa-mir-19b,Azoospermia,1.0,0.88153565,0.5,0.5,1.0,0.3736272
++ Graph,3,74,49,hsa-mir-19b,Breast Neoplasms,1.0,0.9928792,0.5,0.5,1.0,0.45364094
++ Graph,3,74,50,hsa-mir-19b,Burkitt Lymphoma,1.0,0.71298057,0.5,0.5,1.0,0.19469559
++ Graph,3,74,58,hsa-mir-19b,"Carcinoma, Hepatocellular",1.0,0.99494237,0.5,0.5,1.0,0.39977598
++ Graph,3,74,64,hsa-mir-19b,"Carcinoma, Squamous Cell",1.0,0.9816871,0.5,0.5,1.0,0.33579487
++ Graph,3,74,91,hsa-mir-19b,Colonic Neoplasms,1.0,0.9794266,0.5,0.5,1.0,0.1659798
++ Graph,3,74,166,hsa-mir-19b,Hematologic Neoplasms,1.0,0.55244195,0.5,0.5,1.0,0.12693155
++ Graph,3,74,209,hsa-mir-19b,Leukemia,1.0,0.9348783,0.5,0.5,1.0,0.31336725
++ Graph,3,74,215,hsa-mir-19b,"Leukemia, Lymphocytic, Chronic, B-Cell",1.0,0.97160137,0.5,0.5,1.0,0.19904244
++ Graph,3,74,218,hsa-mir-19b,"Leukemia, Myeloid, Acute",1.0,0.98565847,0.5,0.5,1.0,0.2558775
++ Graph,3,74,239,hsa-mir-19b,Lymphoma,1.0,0.973573,0.5,0.5,1.0,0.19334555
++ Graph,3,74,252,hsa-mir-19b,Melanoma,1.0,0.98530024,0.5,0.5,1.0,0.38277203
++ Graph,3,74,254,hsa-mir-19b,Mesothelioma,1.0,0.94532937,0.5,0.5,1.0,0.4538141
++ Graph,3,74,261,hsa-mir-19b,"Muscular Disorders, Atrophic",1.0,0.9740738,0.5,0.5,1.0,0.56013954
++ Graph,3,74,281,hsa-mir-19b,Neoplasms,1.0,0.9876653,0.5,0.5,1.0,0.48779052
++ Graph,3,74,289,hsa-mir-19b,Neuroblastoma,1.0,0.9553836,0.5,0.5,1.0,0.27541077
++ Graph,3,74,303,hsa-mir-19b,Ovarian Neoplasms,1.0,0.98881835,0.5,0.5,1.0,0.33940804
++ Graph,3,74,340,hsa-mir-19b,Retinoblastoma,1.0,0.9548176,0.5,0.5,1.0,0.33529127
++ Graph,3,74,372,hsa-mir-19b,Toxoplasma,1.0,0.43689457,0.5,0.5,1.0,0.16230625
++ Graph,3,75,49,hsa-mir-219,Breast Neoplasms,1.0,0.9863208,0.5,0.5,1.0,0.49774098
++ Graph,3,75,218,hsa-mir-219,"Leukemia, Myeloid, Acute",1.0,0.9538731,0.5,0.5,1.0,0.6226297
++ Graph,3,76,146,hsa-mir-27a,Glioma,1.0,0.9667608,0.5,0.5,1.0,0.5609799
++ Graph,3,76,170,hsa-mir-27a,Hepatitis C,1.0,0.9097431,0.5,0.5,1.0,0.7080387
++ Graph,3,76,209,hsa-mir-27a,Leukemia,1.0,0.884922,0.5,0.5,1.0,0.5790152
++ Graph,3,76,306,hsa-mir-27a,Pancreatic Neoplasms,1.0,0.9718839,0.5,0.5,1.0,0.50539577
++ Graph,3,77,7,hsa-mir-27b,Adenoviridae Infections,1.0,0.9552257,0.5,0.5,1.0,0.80934006
++ Graph,3,77,113,hsa-mir-27b,Dyslipidemias,1.0,0.1007454,0.5,0.5,1.0,0.5808315
++ Graph,3,77,215,hsa-mir-27b,"Leukemia, Lymphocytic, Chronic, B-Cell",1.0,0.9468809,0.5,0.5,1.0,0.6107732
++ Graph,3,78,25,hsa-mir-30a,"Aortic Aneurysm, Thoracic",1.0,0.5010553,0.5,0.5,1.0,0.43156636
++ Graph,3,78,64,hsa-mir-30a,"Carcinoma, Squamous Cell",1.0,0.97518456,0.5,0.5,1.0,0.41911203
++ Graph,3,78,91,hsa-mir-30a,Colonic Neoplasms,1.0,0.97200686,0.5,0.5,1.0,0.6273964
++ Graph,3,78,92,hsa-mir-30a,Colorectal Neoplasms,1.0,0.9862394,0.5,0.5,1.0,0.5541254
++ Graph,3,78,231,hsa-mir-30a,Liver Neoplasms,1.0,0.85704017,0.5,0.5,1.0,0.38048828
++ Graph,3,78,251,hsa-mir-30a,Medulloblastoma,1.0,0.977118,0.5,0.5,1.0,0.4177003
++ Graph,3,78,261,hsa-mir-30a,"Muscular Disorders, Atrophic",1.0,0.96497005,0.5,0.5,1.0,0.608082
++ Graph,3,79,25,hsa-mir-30b,"Aortic Aneurysm, Thoracic",1.0,0.35122254,0.5,0.5,1.0,0.26380157
++ Graph,3,79,35,hsa-mir-30b,Atrial Fibrillation,1.0,0.7888527,0.5,0.5,1.0,0.41197723
++ Graph,3,79,97,hsa-mir-30b,Cryptosporidium,1.0,0.27968815,0.5,0.5,1.0,0.51309556
++ Graph,3,79,162,hsa-mir-30b,Heart Failure,1.0,0.9797854,0.5,0.5,1.0,0.40758955
++ Graph,3,79,256,hsa-mir-30b,Mouth Neoplasms,1.0,0.8400672,0.5,0.5,1.0,0.52618206
++ Graph,3,79,352,hsa-mir-30b,Schizophrenia,1.0,0.82968926,0.5,0.5,1.0,0.539299
++ Graph,3,80,118,hsa-mir-30c,Endometrial Neoplasms,1.0,0.9404665,0.5,0.5,1.0,0.5385843
++ Graph,3,80,144,hsa-mir-30c,Glioblastoma,1.0,0.97727615,0.5,0.5,1.0,0.38995486
++ Graph,3,80,303,hsa-mir-30c,Ovarian Neoplasms,1.0,0.98010075,0.5,0.5,1.0,0.48854697
++ Graph,3,81,11,hsa-mir-320c,Aging,1.0,0.009073742,0.5,0.5,1.0,0.69311863
++ Graph,3,81,58,hsa-mir-320c,"Carcinoma, Hepatocellular",1.0,0.9809579,0.5,0.5,1.0,0.5681334
++ Graph,3,83,141,hsa-mir-338,Gastrointestinal Neoplasms,1.0,0.61382544,0.5,0.5,1.0,0.4869668
++ Graph,3,83,306,hsa-mir-338,Pancreatic Neoplasms,1.0,0.9168922,0.5,0.5,1.0,0.5180771
++ Graph,3,83,377,hsa-mir-338,Uterine Cervical Neoplasms,1.0,0.86007005,0.5,0.5,1.0,0.44240808
++ Graph,3,84,7,hsa-mir-33a,Adenoviridae Infections,1.0,0.7964346,0.5,0.5,1.0,0.6787517
++ Graph,3,84,190,hsa-mir-33a,Inflammation,1.0,0.05358645,0.5,0.5,1.0,0.7818494
++ Graph,3,85,252,hsa-mir-342,Melanoma,1.0,0.97269404,0.5,0.5,1.0,0.62380546
++ Graph,3,86,49,hsa-mir-345,Breast Neoplasms,1.0,0.9648121,0.5,0.5,1.0,0.6709879
++ Graph,3,87,12,hsa-mir-34a,AIDS Dementia Complex,1.0,0.4665479,0.5,0.5,1.0,0.30724633
++ Graph,3,87,31,hsa-mir-34a,"Arthritis, Rheumatoid",1.0,0.89184934,0.5,0.5,1.0,0.46302718
++ Graph,3,87,34,hsa-mir-34a,Atherosclerosis,1.0,0.9521528,0.5,0.5,1.0,0.43385845
++ Graph,3,87,48,hsa-mir-34a,Brain Neoplasms,1.0,0.71236753,0.5,0.5,1.0,0.4035015
++ Graph,3,87,58,hsa-mir-34a,"Carcinoma, Hepatocellular",1.0,0.99488115,0.5,0.5,1.0,0.46466994
++ Graph,3,87,91,hsa-mir-34a,Colonic Neoplasms,1.0,0.9821843,0.5,0.5,1.0,0.2564798
++ Graph,3,87,130,hsa-mir-34a,"Fatty Liver, Alcoholic",1.0,0.52100456,0.5,0.5,1.0,0.40145624
++ Graph,3,87,145,hsa-mir-34a,Glioblastoma ,1.0,0.41931492,0.5,0.5,1.0,0.26505
++ Graph,3,87,218,hsa-mir-34a,"Leukemia, Myeloid, Acute",1.0,0.986889,0.5,0.5,1.0,0.34272522
++ Graph,3,87,255,hsa-mir-34a,Metabolic Diseases,1.0,0.35352588,0.5,0.5,1.0,0.5421963
++ Graph,3,87,278,hsa-mir-34a,Myotonic Dystrophy,1.0,0.94014853,0.5,0.5,1.0,0.4548632
++ Graph,3,87,281,hsa-mir-34a,Neoplasms,1.0,0.9884226,0.5,0.5,1.0,0.54878855
++ Graph,3,87,331,hsa-mir-34a,"Pulmonary Disease, Chronic Obstructive",1.0,0.91404086,0.5,0.5,1.0,0.50837547
++ Graph,3,87,352,hsa-mir-34a,Schizophrenia,1.0,0.95929104,0.5,0.5,1.0,0.618949
++ Graph,3,87,376,hsa-mir-34a,Urinary Bladder Neoplasms,1.0,0.987281,0.5,0.5,1.0,0.4153211
++ Graph,3,88,7,hsa-mir-362,Adenoviridae Infections,1.0,0.84904313,0.5,0.5,1.0,0.6988417
++ Graph,3,88,74,hsa-mir-362,Cerebral Hemorrhage,1.0,0.04546129,0.5,0.5,1.0,0.47019684
++ Graph,3,88,92,hsa-mir-362,Colorectal Neoplasms,1.0,0.9146633,0.5,0.5,1.0,0.6488528
++ Graph,3,88,96,hsa-mir-362,Crohn Disease,1.0,0.08770877,0.5,0.5,1.0,0.7051677
++ Graph,3,89,7,hsa-mir-374b,Adenoviridae Infections,1.0,0.7760008,0.5,0.5,1.0,0.6361113
++ Graph,3,90,65,hsa-mir-378a,Cardiomegaly,1.0,0.29005477,0.5,0.5,1.0,0.79005694
++ Graph,3,90,275,hsa-mir-378a,"Myocytes, Cardiac",1.0,0.2939578,0.5,0.5,1.0,0.7752342
++ Graph,3,90,278,hsa-mir-378a,Myotonic Dystrophy,1.0,0.7105395,0.5,0.5,1.0,0.85689366
++ Graph,3,92,269,hsa-mir-433,Myeloproliferative Disorders,1.0,0.019929469,0.5,0.5,1.0,0.61395514
++ Graph,3,92,309,hsa-mir-433,Parkinson Disease,1.0,0.23817667,0.5,0.5,1.0,0.6818186
++ Graph,3,93,62,hsa-mir-452,"Carcinoma, Renal Cell",1.0,0.90012616,0.5,0.5,1.0,0.4453711
++ Graph,3,93,327,hsa-mir-452,Prostatic Neoplasms,1.0,0.9285673,0.5,0.5,1.0,0.5298765
++ Graph,3,94,7,hsa-mir-454,Adenoviridae Infections,1.0,0.81768817,0.5,0.5,1.0,0.64010024
++ Graph,3,95,49,hsa-mir-505,Breast Neoplasms,1.0,0.8747675,0.5,0.5,1.0,0.60189825
++ Graph,3,96,363,hsa-mir-519a,Stomach Neoplasms,1.0,0.94106466,0.5,0.5,1.0,0.66124004
++ Graph,3,101,7,hsa-mir-627,Adenoviridae Infections,1.0,0.69047046,0.5,0.5,1.0,0.55384886
++ Graph,3,102,7,hsa-mir-635,Adenoviridae Infections,1.0,0.68985015,0.5,0.5,1.0,0.55384886
++ Graph,3,103,252,hsa-mir-650,Melanoma,1.0,0.80690604,0.5,0.5,1.0,0.66444016
++ Graph,3,105,49,hsa-mir-7,Breast Neoplasms,1.0,0.99205303,0.5,0.5,1.0,0.5015817
++ Graph,3,105,141,hsa-mir-7,Gastrointestinal Neoplasms,1.0,0.9185808,0.5,0.5,1.0,0.4323368
++ Graph,3,105,289,hsa-mir-7,Neuroblastoma,1.0,0.9385595,0.5,0.5,1.0,0.39601004
++ Graph,3,105,377,hsa-mir-7,Uterine Cervical Neoplasms,1.0,0.9699706,0.5,0.5,1.0,0.5416086
++ Graph,3,108,10,hsa-mir-100,Adrenocortical Carcinoma,1.0,0.961518,0.5,0.5,1.0,0.33007842
++ Graph,3,108,62,hsa-mir-100,"Carcinoma, Renal Cell",1.0,0.96934783,0.5,0.5,1.0,0.3607211
++ Graph,3,108,119,hsa-mir-100,Endometriosis,1.0,0.9688617,0.5,0.5,1.0,0.44899744
++ Graph,3,108,327,hsa-mir-100,Prostatic Neoplasms,1.0,0.9816404,0.5,0.5,1.0,0.41492647
++ Graph,3,109,8,hsa-mir-214,Adrenal Cortex Neoplasms,1.0,0.65568995,0.5,0.5,1.0,0.49511635
++ Graph,3,109,125,hsa-mir-214,Esophageal Neoplasms,1.0,0.96951866,0.5,0.5,1.0,0.3571573
++ Graph,3,109,173,hsa-mir-214,Hepatoblastoma,1.0,0.6231315,0.5,0.5,1.0,0.45666635
++ Graph,3,109,303,hsa-mir-214,Ovarian Neoplasms,1.0,0.9881187,0.5,0.5,1.0,0.4069581
++ Graph,3,110,8,hsa-mir-484,Adrenal Cortex Neoplasms,1.0,0.08797862,0.5,0.5,1.0,0.44265568
++ Graph,3,110,58,hsa-mir-484,"Carcinoma, Hepatocellular",1.0,0.9831508,0.5,0.5,1.0,0.49494642
++ Graph,3,111,57,hsa-mir-503,"Carcinoma, Endometrioid",1.0,0.01056668,0.5,0.5,1.0,0.70442694
++ Graph,3,111,58,hsa-mir-503,"Carcinoma, Hepatocellular",1.0,0.98467237,0.5,0.5,1.0,0.67211545
++ Graph,3,111,363,hsa-mir-503,Stomach Neoplasms,1.0,0.9546687,0.5,0.5,1.0,0.66751134
++ Graph,3,111,376,hsa-mir-503,Urinary Bladder Neoplasms,1.0,0.7982515,0.5,0.5,1.0,0.67098653
++ Graph,3,112,92,hsa-mir-99a,Colorectal Neoplasms,1.0,0.9814047,0.5,0.5,1.0,0.5458989
++ Graph,3,112,144,hsa-mir-99a,Glioblastoma,1.0,0.97732204,0.5,0.5,1.0,0.5670042
++ Graph,3,112,303,hsa-mir-99a,Ovarian Neoplasms,1.0,0.9793243,0.5,0.5,1.0,0.51169777
++ Graph,3,112,320,hsa-mir-99a,Precursor Cell Lymphoblastic Leukemia-Lymphoma,1.0,0.64159685,0.5,0.5,1.0,0.63158256
++ Graph,3,112,327,hsa-mir-99a,Prostatic Neoplasms,1.0,0.97460836,0.5,0.5,1.0,0.25
++ Graph,3,113,58,hsa-mir-130a,"Carcinoma, Hepatocellular",1.0,0.99375546,0.5,0.5,1.0,0.47204643
++ Graph,3,113,60,hsa-mir-130a,"Carcinoma, Non-Small-Cell Lung",1.0,0.9688805,0.5,0.5,1.0,0.5776086
++ Graph,3,113,144,hsa-mir-130a,Glioblastoma,1.0,0.9755761,0.5,0.5,1.0,0.591054
++ Graph,3,113,261,hsa-mir-130a,"Muscular Disorders, Atrophic",1.0,0.93719995,0.5,0.5,1.0,0.6276942
++ Graph,3,113,325,hsa-mir-130a,Prolactinoma,1.0,0.719464,0.5,0.5,1.0,0.6280115
++ Graph,3,115,58,hsa-mir-483,"Carcinoma, Hepatocellular",1.0,0.9923045,0.5,0.5,1.0,0.6855378
++ Graph,3,115,106,hsa-mir-483,"Diabetes Mellitus, Type 2",1.0,0.4816756,0.5,0.5,1.0,0.8059548
++ Graph,3,116,32,hsa-let-7b,Asthma,1.0,0.857426,0.5,0.5,1.0,0.36842722
++ Graph,3,116,49,hsa-let-7b,Breast Neoplasms,1.0,0.9929711,0.5,0.5,1.0,0.37998176
++ Graph,3,116,322,hsa-let-7b,Pre-Eclampsia,1.0,0.9656674,0.5,0.5,1.0,0.6033255
++ Graph,3,117,10,hsa-let-7c,Adrenocortical Carcinoma,1.0,0.97167295,0.5,0.5,1.0,0.35929644
++ Graph,3,117,32,hsa-let-7c,Asthma,1.0,0.82551533,0.5,0.5,1.0,0.35742718
++ Graph,3,117,62,hsa-let-7c,"Carcinoma, Renal Cell",1.0,0.9761237,0.5,0.5,1.0,0.35906994
++ Graph,3,117,92,hsa-let-7c,Colorectal Neoplasms,1.0,0.9883885,0.5,0.5,1.0,0.1630798
++ Graph,3,117,119,hsa-let-7c,Endometriosis,1.0,0.97576016,0.5,0.5,1.0,0.39799744
++ Graph,3,117,162,hsa-let-7c,Heart Failure,1.0,0.9870437,0.5,0.5,1.0,0.54296684
++ Graph,3,117,281,hsa-let-7c,Neoplasms,1.0,0.98638994,0.5,0.5,1.0,0.4495756
++ Graph,3,117,327,hsa-let-7c,Prostatic Neoplasms,1.0,0.9851458,0.5,0.5,1.0,0.37759697
++ Graph,3,117,348,hsa-let-7c,"Sarcoma, Kaposi",1.0,0.7617818,0.5,0.5,1.0,0.28402984
++ Graph,3,118,123,hsa-let-7d,Ependymoma,1.0,0.561299,0.5,0.5,1.0,0.38630605
++ Graph,3,118,162,hsa-let-7d,Heart Failure,1.0,0.986297,0.5,0.5,1.0,0.5150545
++ Graph,3,118,268,hsa-let-7d,Myelodysplastic Syndromes,1.0,0.9380096,0.5,0.5,1.0,0.44337553
++ Graph,3,118,316,hsa-let-7d,Pituitary Neoplasms,1.0,0.61350787,0.5,0.5,1.0,0.19350153
++ Graph,3,119,37,hsa-mir-106b,Autistic Disorder,1.0,0.9623488,0.5,0.5,1.0,0.53739786
++ Graph,3,119,58,hsa-mir-106b,"Carcinoma, Hepatocellular",1.0,0.99468994,0.5,0.5,1.0,0.44129646
++ Graph,3,119,62,hsa-mir-106b,"Carcinoma, Renal Cell",1.0,0.9774655,0.5,0.5,1.0,0.4583466
++ Graph,3,119,79,hsa-mir-106b,"Child Development Disorders, Pervasive",1.0,0.41193143,0.5,0.5,1.0,0.38515627
++ Graph,3,119,91,hsa-mir-106b,Colonic Neoplasms,1.0,0.97856915,0.5,0.5,1.0,0.5892235
++ Graph,3,119,270,hsa-mir-106b,Myocardial Infarction,1.0,0.9681253,0.5,0.5,1.0,0.49299133
++ Graph,3,119,363,hsa-mir-106b,Stomach Neoplasms,1.0,0.99069524,0.5,0.5,1.0,0.56579256
++ Graph,3,119,372,hsa-mir-106b,Toxoplasma,1.0,0.4175116,0.5,0.5,1.0,0.32289553
++ Graph,3,120,37,hsa-mir-132,Autistic Disorder,1.0,0.92407596,0.5,0.5,1.0,0.56609786
++ Graph,3,120,49,hsa-mir-132,Breast Neoplasms,1.0,0.9903881,0.5,0.5,1.0,0.55064094
++ Graph,3,120,190,hsa-mir-132,Inflammation,1.0,0.86933625,0.5,0.5,1.0,0.5963008
++ Graph,3,120,261,hsa-mir-132,"Muscular Disorders, Atrophic",1.0,0.95229167,0.5,0.5,1.0,0.61297303
++ Graph,3,120,327,hsa-mir-132,Prostatic Neoplasms,1.0,0.9781627,0.5,0.5,1.0,0.5872169
++ Graph,3,121,10,hsa-mir-137,Adrenocortical Carcinoma,1.0,0.94163734,0.5,0.5,1.0,0.5553259
++ Graph,3,121,15,hsa-mir-137,Alzheimer Disease,1.0,0.7002827,0.5,0.5,1.0,0.67655647
++ Graph,3,122,49,hsa-mir-139,Breast Neoplasms,1.0,0.9782694,0.5,0.5,1.0,0.6499105
++ Graph,3,122,162,hsa-mir-139,Heart Failure,1.0,0.95474064,0.5,0.5,1.0,0.72641265
++ Graph,3,122,363,hsa-mir-139,Stomach Neoplasms,1.0,0.9774416,0.5,0.5,1.0,0.53609425
++ Graph,3,122,376,hsa-mir-139,Urinary Bladder Neoplasms,1.0,0.9348895,0.5,0.5,1.0,0.5287211
++ Graph,3,123,22,hsa-mir-15b,Anus Neoplasms,1.0,0.29640713,0.5,0.5,1.0,0.6162063
++ Graph,3,123,146,hsa-mir-15b,Glioma,1.0,0.9768455,0.5,0.5,1.0,0.39528596
++ Graph,3,123,252,hsa-mir-15b,Melanoma,1.0,0.98289984,0.5,0.5,1.0,0.57294464
++ Graph,3,123,316,hsa-mir-15b,Pituitary Neoplasms,1.0,0.7329803,0.5,0.5,1.0,0.5282223
++ Graph,3,124,43,hsa-mir-222,Biliary Tract Neoplasms,1.0,0.8306062,0.5,0.5,1.0,0.5129282
++ Graph,3,124,141,hsa-mir-222,Gastrointestinal Neoplasms,1.0,0.9452816,0.5,0.5,1.0,0.42438686
++ Graph,3,124,190,hsa-mir-222,Inflammation,1.0,0.9541125,0.5,0.5,1.0,0.42387545
++ Graph,3,124,210,hsa-mir-222,"Leukemia, Acute",1.0,0.29437557,0.5,0.5,1.0,0.5808315
++ Graph,3,124,218,hsa-mir-222,"Leukemia, Myeloid, Acute",1.0,0.986615,0.5,0.5,1.0,0.4786893
++ Graph,3,124,259,hsa-mir-222,Multiple Myeloma,1.0,0.9587351,0.5,0.5,1.0,0.41750002
++ Graph,3,124,261,hsa-mir-222,"Muscular Disorders, Atrophic",1.0,0.97625107,0.5,0.5,1.0,0.54186285
++ Graph,3,124,308,hsa-mir-222,Papilary thyroid carcinoma,1.0,0.3100985,0.5,0.5,1.0,0.124996305
++ Graph,3,124,318,hsa-mir-222,Polycythemia Vera,1.0,0.6716753,0.5,0.5,1.0,0.31306636
++ Graph,3,124,348,hsa-mir-222,"Sarcoma, Kaposi",1.0,0.8327138,0.5,0.5,1.0,0.49780583
++ Graph,3,124,369,hsa-mir-222,Thyroid Neoplasms,1.0,0.98072076,0.5,0.5,1.0,0.39310724
++ Graph,3,125,49,hsa-mir-23b,Breast Neoplasms,1.0,0.988628,0.5,0.5,1.0,0.610227
++ Graph,3,125,144,hsa-mir-23b,Glioblastoma,1.0,0.97611064,0.5,0.5,1.0,0.5938555
++ Graph,3,125,162,hsa-mir-23b,Heart Failure,1.0,0.97904813,0.5,0.5,1.0,0.5808978
++ Graph,3,125,305,hsa-mir-23b,Pain,1.0,0.22016458,0.5,0.5,1.0,0.49040467
++ Graph,3,125,327,hsa-mir-23b,Prostatic Neoplasms,1.0,0.9737655,0.5,0.5,1.0,0.524456
++ Graph,3,126,162,hsa-mir-28,Heart Failure,1.0,0.96314615,0.5,0.5,1.0,0.6441219
++ Graph,3,126,281,hsa-mir-28,Neoplasms,1.0,0.9442416,0.5,0.5,1.0,0.67721456
++ Graph,3,127,235,hsa-mir-301a,Lung Neoplasms,1.0,0.9123312,0.5,0.5,1.0,0.40754098
++ Graph,3,127,309,hsa-mir-301a,Parkinson Disease,1.0,0.44088164,0.5,0.5,1.0,0.7407259
++ Graph,3,127,313,hsa-mir-301a,Periodontitis,1.0,0.31087163,0.5,0.5,1.0,0.6388772
++ Graph,3,129,262,hsa-mir-335,Muscular Dystrophies,1.0,0.6824271,0.5,0.5,1.0,0.3248825
++ Graph,3,129,289,hsa-mir-335,Neuroblastoma,1.0,0.8947074,0.5,0.5,1.0,0.5086601
++ Graph,3,129,327,hsa-mir-335,Prostatic Neoplasms,1.0,0.976995,0.5,0.5,1.0,0.49034697
++ Graph,3,130,58,hsa-mir-375,"Carcinoma, Hepatocellular",1.0,0.99440324,0.5,0.5,1.0,0.3177383
++ Graph,3,130,235,hsa-mir-375,Lung Neoplasms,1.0,0.9828098,0.5,0.5,1.0,0.31817365
++ Graph,3,131,251,hsa-mir-376a,Medulloblastoma,1.0,0.6545307,0.5,0.5,1.0,0.39244616
++ Graph,3,131,340,hsa-mir-376a,Retinoblastoma,1.0,0.22226961,0.5,0.5,1.0,0.5005549
++ Graph,3,133,251,hsa-mir-376c,Medulloblastoma,1.0,0.6939375,0.5,0.5,1.0,0.68810403
++ Graph,3,133,261,hsa-mir-376c,"Muscular Disorders, Atrophic",1.0,0.7095617,0.5,0.5,1.0,0.5505327
++ Graph,3,133,262,hsa-mir-376c,Muscular Dystrophies,1.0,0.30957696,0.5,0.5,1.0,0.62321544
++ Graph,3,134,60,hsa-mir-424,"Carcinoma, Non-Small-Cell Lung",1.0,0.9461759,0.5,0.5,1.0,0.6703756
++ Graph,3,134,162,hsa-mir-424,Heart Failure,1.0,0.9655108,0.5,0.5,1.0,0.6570828
++ Graph,3,135,39,hsa-mir-491,Azoospermia,1.0,0.46352068,0.5,0.5,1.0,0.6540115
++ Graph,3,135,374,hsa-mir-491,Trophoblasts,1.0,0.20775318,0.5,0.5,1.0,0.59300584
++ Graph,3,137,20,hsa-mir-199a,Anoxia,1.0,0.27116677,0.5,0.5,1.0,0.5421963
++ Graph,3,137,58,hsa-mir-199a,"Carcinoma, Hepatocellular",1.0,0.9950053,0.5,0.5,1.0,0.4417199
++ Graph,3,137,99,hsa-mir-199a,"Cystitis, Interstitial",1.0,0.78741,0.5,0.5,1.0,0.63311636
++ Graph,3,137,162,hsa-mir-199a,Heart Failure,1.0,0.98791075,0.5,0.5,1.0,0.41798747
++ Graph,3,137,226,hsa-mir-199a,Liver Cirrhosis,1.0,0.8323754,0.5,0.5,1.0,0.43170643
++ Graph,3,137,240,hsa-mir-199a,"Lymphoma, B-Cell",1.0,0.9272272,0.5,0.5,1.0,0.31176907
++ Graph,3,137,301,hsa-mir-199a,Osteosarcoma,1.0,0.9645734,0.5,0.5,1.0,0.54462296
++ Graph,3,137,368,hsa-mir-199a,Testicular Neoplasms,1.0,0.66698265,0.5,0.5,1.0,0.4696015
++ Graph,3,138,14,hsa-mir-410,Alopecia,1.0,0.0049225898,0.5,0.5,1.0,0.8152361
++ Graph,3,138,289,hsa-mir-410,Neuroblastoma,1.0,0.3023878,0.5,0.5,1.0,0.37718296
++ Graph,3,139,49,hsa-mir-107,Breast Neoplasms,1.0,0.99088025,0.5,0.5,1.0,0.4801817
++ Graph,3,139,203,hsa-mir-107,"Kidney Failure, Chronic",1.0,0.43261468,0.5,0.5,1.0,0.5919255
++ Graph,3,139,215,hsa-mir-107,"Leukemia, Lymphocytic, Chronic, B-Cell",1.0,0.95113796,0.5,0.5,1.0,0.64672333
++ Graph,3,139,252,hsa-mir-107,Melanoma,1.0,0.9789899,0.5,0.5,1.0,0.48492432
++ Graph,3,139,316,hsa-mir-107,Pituitary Neoplasms,1.0,0.53398424,0.5,0.5,1.0,0.583792
++ Graph,3,140,58,hsa-mir-124,"Carcinoma, Hepatocellular",1.0,0.99467754,0.5,0.5,1.0,0.5819604
++ Graph,3,140,62,hsa-mir-124,"Carcinoma, Renal Cell",1.0,0.97436595,0.5,0.5,1.0,0.63855743
++ Graph,3,140,75,hsa-mir-124,Cerebral Infarction,1.0,0.4087759,0.5,0.5,1.0,0.55455154
++ Graph,3,140,81,hsa-mir-124,Cholangiocarcinoma,1.0,0.67406416,0.5,0.5,1.0,0.6535223
++ Graph,3,140,118,hsa-mir-124,Endometrial Neoplasms,1.0,0.96993446,0.5,0.5,1.0,0.63258433
++ Graph,3,140,144,hsa-mir-124,Glioblastoma,1.0,0.98600477,0.5,0.5,1.0,0.4398973
++ Graph,3,140,146,hsa-mir-124,Glioma,1.0,0.9776544,0.5,0.5,1.0,0.42848593
++ Graph,3,140,251,hsa-mir-124,Medulloblastoma,1.0,0.9814089,0.5,0.5,1.0,0.43380368
++ Graph,3,141,91,hsa-mir-128,Colonic Neoplasms,1.0,0.95256776,0.5,0.5,1.0,0.7163838
++ Graph,3,142,205,hsa-mir-144,Laryngeal Neoplasms,1.0,0.65843695,0.5,0.5,1.0,0.5759101
++ Graph,3,142,344,hsa-mir-144,Salivary Gland Neoplasms,1.0,0.7449385,0.5,0.5,1.0,0.49958932
++ Graph,3,143,252,hsa-mir-153,Melanoma,1.0,0.9341935,0.5,0.5,1.0,0.39142203
++ Graph,3,144,128,hsa-mir-181c,Fanconi Anemia,1.0,0.060363747,0.5,0.5,1.0,0.6162063
++ Graph,3,145,62,hsa-mir-34c,"Carcinoma, Renal Cell",1.0,0.9758119,0.5,0.5,1.0,0.38552105
++ Graph,3,145,155,hsa-mir-34c,HBV Infection,1.0,0.36000267,0.5,0.5,1.0,0.25539553
++ Graph,3,145,301,hsa-mir-34c,Osteosarcoma,1.0,0.95434994,0.5,0.5,1.0,0.45781606
++ Graph,3,145,303,hsa-mir-34c,Ovarian Neoplasms,1.0,0.9878814,0.5,0.5,1.0,0.43260807
++ Graph,3,145,341,hsa-mir-34c,Rhabdomyosarcoma,1.0,0.41311648,0.5,0.5,1.0,0.45795465
++ Graph,3,146,15,hsa-mir-590,Alzheimer Disease,1.0,0.09204089,0.5,0.5,1.0,0.79375994
++ Graph,3,147,15,hsa-mir-9,Alzheimer Disease,1.0,0.8620791,0.5,0.5,1.0,0.56069815
++ Graph,3,147,49,hsa-mir-9,Breast Neoplasms,1.0,0.99222684,0.5,0.5,1.0,0.4727317
++ Graph,3,147,64,hsa-mir-9,"Carcinoma, Squamous Cell",1.0,0.9783624,0.5,0.5,1.0,0.5061583
++ Graph,3,147,68,hsa-mir-9,"Cardiomyopathy, Hypertrophic",1.0,0.8532664,0.5,0.5,1.0,0.5690255
++ Graph,3,147,175,hsa-mir-9,HIV,1.0,0.5801052,0.5,0.5,1.0,0.46792233
++ Graph,3,147,303,hsa-mir-9,Ovarian Neoplasms,1.0,0.98737806,0.5,0.5,1.0,0.41259778
++ Graph,3,147,376,hsa-mir-9,Urinary Bladder Neoplasms,1.0,0.98422515,0.5,0.5,1.0,0.4504211
++ Graph,3,148,27,hsa-mir-26a,Aortic Valve Stenosis,1.0,0.346203,0.5,0.5,1.0,0.34883153
++ Graph,3,148,81,hsa-mir-26a,Cholangiocarcinoma,1.0,0.6794318,0.5,0.5,1.0,0.6128223
++ Graph,3,148,235,hsa-mir-26a,Lung Neoplasms,1.0,0.97837377,0.5,0.5,1.0,0.61644095
++ Graph,3,148,244,hsa-mir-26a,"Lymphoma, Mantle-Cell",1.0,0.3038199,0.5,0.5,1.0,0.41853827
++ Graph,3,148,252,hsa-mir-26a,Melanoma,1.0,0.97776574,0.5,0.5,1.0,0.47950548
++ Graph,3,148,322,hsa-mir-26a,Pre-Eclampsia,1.0,0.93798214,0.5,0.5,1.0,0.6764755
++ Graph,3,149,62,hsa-mir-206,"Carcinoma, Renal Cell",1.0,0.9781511,0.5,0.5,1.0,0.5814065
++ Graph,3,149,278,hsa-mir-206,Myotonic Dystrophy,1.0,0.9105208,0.5,0.5,1.0,0.4703108
++ Graph,3,150,23,hsa-mir-485,Anxiety Disorders,1.0,0.028274247,0.5,0.5,1.0,0.6602074
++ Graph,3,150,60,hsa-mir-485,"Carcinoma, Non-Small-Cell Lung",1.0,0.8084748,0.5,0.5,1.0,0.5977744
++ Graph,3,151,23,hsa-mir-509,Anxiety Disorders,1.0,0.017832112,0.5,0.5,1.0,0.71220213
++ Graph,3,152,23,hsa-mir-765,Anxiety Disorders,1.0,0.007454781,0.5,0.5,1.0,0.85724103
++ Graph,3,152,335,hsa-mir-765,Rectal Neoplasms,1.0,0.40965936,0.5,0.5,1.0,0.5099703
++ Graph,3,153,25,hsa-mir-29c,"Aortic Aneurysm, Thoracic",1.0,0.54840183,0.5,0.5,1.0,0.4575547
++ Graph,3,153,58,hsa-mir-29c,"Carcinoma, Hepatocellular",1.0,0.9950558,0.5,0.5,1.0,0.5425199
++ Graph,3,153,107,hsa-mir-29c,Diabetic Nephropathies,1.0,0.7502187,0.5,0.5,1.0,0.44471633
++ Graph,3,153,158,hsa-mir-29c,Head and Neck Neoplasms,1.0,0.9871438,0.5,0.5,1.0,0.4798506
++ Graph,3,153,170,hsa-mir-29c,Hepatitis C,1.0,0.9618014,0.5,0.5,1.0,0.580532
++ Graph,3,153,215,hsa-mir-29c,"Leukemia, Lymphocytic, Chronic, B-Cell",1.0,0.97698045,0.5,0.5,1.0,0.40898275
++ Graph,3,153,341,hsa-mir-29c,Rhabdomyosarcoma,1.0,0.47052985,0.5,0.5,1.0,0.3927015
++ Graph,3,154,281,hsa-mir-30d,Neoplasms,1.0,0.96384287,0.5,0.5,1.0,0.59515136
++ Graph,3,154,327,hsa-mir-30d,Prostatic Neoplasms,1.0,0.9641663,0.5,0.5,1.0,0.47084695
++ Graph,3,155,25,hsa-mir-30e,"Aortic Aneurysm, Thoracic",1.0,0.15744612,0.5,0.5,1.0,0.48092234
++ Graph,3,155,235,hsa-mir-30e,Lung Neoplasms,1.0,0.9562084,0.5,0.5,1.0,0.38707364
++ Graph,3,155,240,hsa-mir-30e,"Lymphoma, B-Cell",1.0,0.4351224,0.5,0.5,1.0,0.5805508
++ Graph,3,156,91,hsa-mir-140,Colonic Neoplasms,1.0,0.937663,0.5,0.5,1.0,0.5688342
++ Graph,3,156,92,hsa-mir-140,Colorectal Neoplasms,1.0,0.97581506,0.5,0.5,1.0,0.52864426
++ Graph,3,156,154,hsa-mir-140,"Hand, Foot and Mouth Disease",1.0,0.4167572,0.5,0.5,1.0,0.53026634
++ Graph,3,157,31,hsa-mir-19a,"Arthritis, Rheumatoid",1.0,0.80874485,0.5,0.5,1.0,0.3119558
++ Graph,3,157,35,hsa-mir-19a,Atrial Fibrillation,1.0,0.9023896,0.5,0.5,1.0,0.43550646
++ Graph,3,157,92,hsa-mir-19a,Colorectal Neoplasms,1.0,0.98922133,0.5,0.5,1.0,0.13887978
++ Graph,3,157,144,hsa-mir-19a,Glioblastoma,1.0,0.98736155,0.5,0.5,1.0,0.25239617
++ Graph,3,157,153,hsa-mir-19a,"Hamartoma Syndrome, Multiple",1.0,0.20977145,0.5,0.5,1.0,0.4160515
++ Graph,3,157,162,hsa-mir-19a,Heart Failure,1.0,0.9880102,0.5,0.5,1.0,0.5184865
++ Graph,3,157,209,hsa-mir-19a,Leukemia,1.0,0.9274375,0.5,0.5,1.0,0.29106724
++ Graph,3,157,215,hsa-mir-19a,"Leukemia, Lymphocytic, Chronic, B-Cell",1.0,0.970999,0.5,0.5,1.0,0.17194247
++ Graph,3,157,301,hsa-mir-19a,Osteosarcoma,1.0,0.9619595,0.5,0.5,1.0,0.31219494
++ Graph,3,157,303,hsa-mir-19a,Ovarian Neoplasms,1.0,0.98898625,0.5,0.5,1.0,0.31230807
++ Graph,3,157,317,hsa-mir-19a,Polycystic Kidney Diseases,1.0,0.5833917,0.5,0.5,1.0,0.1
++ Graph,3,157,372,hsa-mir-19a,Toxoplasma,1.0,0.3060957,0.5,0.5,1.0,0.1
++ Graph,3,157,376,hsa-mir-19a,Urinary Bladder Neoplasms,1.0,0.9862962,0.5,0.5,1.0,0.2977211
++ Graph,3,157,379,hsa-mir-19a,Vascular Diseases,1.0,0.7201635,0.5,0.5,1.0,0.24926639
++ Graph,3,159,31,hsa-mir-363,"Arthritis, Rheumatoid",1.0,0.28617236,0.5,0.5,1.0,0.71726155
++ Graph,3,159,239,hsa-mir-363,Lymphoma,1.0,0.5137902,0.5,0.5,1.0,0.52166235
++ Graph,3,159,264,hsa-mir-363,"Muscular Dystrophy, Facioscapulohumeral",1.0,0.19662635,0.5,0.5,1.0,0.665572
++ Graph,3,161,32,hsa-let-7f,Asthma,1.0,0.77899384,0.5,0.5,1.0,0.3416772
++ Graph,3,161,91,hsa-let-7f,Colonic Neoplasms,1.0,0.9732772,0.5,0.5,1.0,0.3221342
++ Graph,3,161,118,hsa-let-7f,Endometrial Neoplasms,1.0,0.96558416,0.5,0.5,1.0,0.29309773
++ Graph,3,161,235,hsa-let-7f,Lung Neoplasms,1.0,0.98284435,0.5,0.5,1.0,0.398399
++ Graph,3,161,340,hsa-let-7f,Retinoblastoma,1.0,0.9240029,0.5,0.5,1.0,0.35852945
++ Graph,3,161,348,hsa-let-7f,"Sarcoma, Kaposi",1.0,0.71425277,0.5,0.5,1.0,0.26827985
++ Graph,3,162,119,hsa-let-7g,Endometriosis,1.0,0.97407836,0.5,0.5,1.0,0.42469746
++ Graph,3,162,268,hsa-let-7g,Myelodysplastic Syndromes,1.0,0.9297839,0.5,0.5,1.0,0.47920078
++ Graph,3,162,280,hsa-let-7g,Nasopharyngeal Neoplasms,1.0,0.96267503,0.5,0.5,1.0,0.43095928
++ Graph,3,162,281,hsa-let-7g,Neoplasms,1.0,0.9857093,0.5,0.5,1.0,0.47627562
++ Graph,3,162,340,hsa-let-7g,Retinoblastoma,1.0,0.926371,0.5,0.5,1.0,0.4144795
++ Graph,3,162,348,hsa-let-7g,"Sarcoma, Kaposi",1.0,0.70319873,0.5,0.5,1.0,0.3109299
++ Graph,3,163,158,hsa-let-7i,Head and Neck Neoplasms,1.0,0.98194706,0.5,0.5,1.0,0.34155816
++ Graph,3,163,261,hsa-let-7i,"Muscular Disorders, Atrophic",1.0,0.96741986,0.5,0.5,1.0,0.5089746
++ Graph,3,163,340,hsa-let-7i,Retinoblastoma,1.0,0.9233685,0.5,0.5,1.0,0.3893795
++ Graph,3,164,52,hsa-mir-138,Carcinoma,1.0,0.92186093,0.5,0.5,1.0,0.67571163
++ Graph,3,164,280,hsa-mir-138,Nasopharyngeal Neoplasms,1.0,0.8545338,0.5,0.5,1.0,0.7718358
++ Graph,3,164,289,hsa-mir-138,Neuroblastoma,1.0,0.8034773,0.5,0.5,1.0,0.63098663
++ Graph,3,164,303,hsa-mir-138,Ovarian Neoplasms,1.0,0.9787364,0.5,0.5,1.0,0.73034954
++ Graph,3,164,307,hsa-mir-138,Panic Disorder,1.0,0.16306517,0.5,0.5,1.0,0.73592687
++ Graph,3,164,376,hsa-mir-138,Urinary Bladder Neoplasms,1.0,0.97267026,0.5,0.5,1.0,0.67729765
++ Graph,3,165,33,hsa-mir-149,Astrocytoma,1.0,0.3200259,0.5,0.5,1.0,0.69409466
++ Graph,3,165,60,hsa-mir-149,"Carcinoma, Non-Small-Cell Lung",1.0,0.9406399,0.5,0.5,1.0,0.7100568
++ Graph,3,165,144,hsa-mir-149,Glioblastoma,1.0,0.95400834,0.5,0.5,1.0,0.56405544
++ Graph,3,165,146,hsa-mir-149,Glioma,1.0,0.8716027,0.5,0.5,1.0,0.5175743
++ Graph,3,166,58,hsa-mir-197,"Carcinoma, Hepatocellular",1.0,0.9918589,0.5,0.5,1.0,0.5197961
++ Graph,3,166,329,hsa-mir-197,Psoriasis,1.0,0.6036539,0.5,0.5,1.0,0.63830644
++ Graph,3,167,33,hsa-mir-23a,Astrocytoma,1.0,0.7630518,0.5,0.5,1.0,0.6549682
++ Graph,3,167,49,hsa-mir-23a,Breast Neoplasms,1.0,0.98941004,0.5,0.5,1.0,0.657541
++ Graph,3,167,92,hsa-mir-23a,Colorectal Neoplasms,1.0,0.98275685,0.5,0.5,1.0,0.54179424
++ Graph,3,167,197,hsa-mir-23a,Ischemia,1.0,0.59089833,0.5,0.5,1.0,0.60062885
++ Graph,3,168,141,hsa-mir-497,Gastrointestinal Neoplasms,1.0,0.7709731,0.5,0.5,1.0,0.34153682
++ Graph,3,169,138,hsa-mir-548b,Frontotemporal Lobar Degeneration,1.0,0.06824699,0.5,0.5,1.0,0.5425055
++ Graph,3,170,144,hsa-mir-10a,Glioblastoma,1.0,0.9683556,0.5,0.5,1.0,0.49529618
++ Graph,3,170,289,hsa-mir-10a,Neuroblastoma,1.0,0.7939997,0.5,0.5,1.0,0.5009608
++ Graph,3,170,306,hsa-mir-10a,Pancreatic Neoplasms,1.0,0.94115734,0.5,0.5,1.0,0.63594127
++ Graph,3,171,91,hsa-mir-127,Colonic Neoplasms,1.0,0.9585938,0.5,0.5,1.0,0.2801298
++ Graph,3,171,251,hsa-mir-127,Medulloblastoma,1.0,0.96573377,0.5,0.5,1.0,0.6036922
++ Graph,3,172,34,hsa-mir-296,Atherosclerosis,1.0,0.5642617,0.5,0.5,1.0,0.6279197
++ Graph,3,172,58,hsa-mir-296,"Carcinoma, Hepatocellular",1.0,0.9899448,0.5,0.5,1.0,0.45834607
++ Graph,3,172,238,hsa-mir-296,Lupus Vulgaris,1.0,0.8910114,0.5,0.5,1.0,0.5714093
++ Graph,3,172,306,hsa-mir-296,Pancreatic Neoplasms,1.0,0.88453424,0.5,0.5,1.0,0.5055095
++ Graph,3,172,363,hsa-mir-296,Stomach Neoplasms,1.0,0.9769306,0.5,0.5,1.0,0.34870732
++ Graph,3,172,376,hsa-mir-296,Urinary Bladder Neoplasms,1.0,0.93760806,0.5,0.5,1.0,0.45727646
++ Graph,3,173,252,hsa-mir-422a,Melanoma,1.0,0.8023163,0.5,0.5,1.0,0.69723594
++ Graph,3,174,52,hsa-mir-142,Carcinoma,1.0,0.9726644,0.5,0.5,1.0,0.534212
++ Graph,3,174,58,hsa-mir-142,"Carcinoma, Hepatocellular",1.0,0.99479103,0.5,0.5,1.0,0.5795199
++ Graph,3,174,141,hsa-mir-142,Gastrointestinal Neoplasms,1.0,0.91762507,0.5,0.5,1.0,0.48958683
++ Graph,3,174,203,hsa-mir-142,"Kidney Failure, Chronic",1.0,0.47150025,0.5,0.5,1.0,0.5632515
++ Graph,3,174,211,hsa-mir-142,"Leukemia, B-Cell",1.0,0.53102756,0.5,0.5,1.0,0.46192873
++ Graph,3,174,218,hsa-mir-142,"Leukemia, Myeloid, Acute",1.0,0.984239,0.5,0.5,1.0,0.6470671
++ Graph,3,174,234,hsa-mir-142,"Lung Diseases, Interstitial",1.0,0.6801005,0.5,0.5,1.0,0.5418723
++ Graph,3,174,236,hsa-mir-142,"Lupus Erythematosus, Systemic",1.0,0.93226063,0.5,0.5,1.0,0.6752914
++ Graph,3,174,252,hsa-mir-142,Melanoma,1.0,0.9832985,0.5,0.5,1.0,0.60615546
++ Graph,3,174,306,hsa-mir-142,Pancreatic Neoplasms,1.0,0.9802194,0.5,0.5,1.0,0.5905957
++ Graph,3,174,354,hsa-mir-142,"Scleroderma, Systemic",1.0,0.6317134,0.5,0.5,1.0,0.52087986
++ Graph,3,174,362,hsa-mir-142,Stomach Diseases,1.0,0.20716204,0.5,0.5,1.0,0.40018153
++ Graph,3,175,58,hsa-mir-193a,"Carcinoma, Hepatocellular",1.0,0.9938595,0.5,0.5,1.0,0.81445575
++ Graph,3,175,64,hsa-mir-193a,"Carcinoma, Squamous Cell",1.0,0.9558918,0.5,0.5,1.0,0.7808079
++ Graph,3,175,92,hsa-mir-193a,Colorectal Neoplasms,1.0,0.9816958,0.5,0.5,1.0,0.8279063
++ Graph,3,175,125,hsa-mir-193a,Esophageal Neoplasms,1.0,0.9221788,0.5,0.5,1.0,0.8002071
++ Graph,3,175,278,hsa-mir-193a,Myotonic Dystrophy,1.0,0.6215081,0.5,0.5,1.0,0.8311652
++ Graph,3,176,99,hsa-mir-328,"Cystitis, Interstitial",1.0,0.43101123,0.5,0.5,1.0,0.6028825
++ Graph,3,176,144,hsa-mir-328,Glioblastoma,1.0,0.95871526,0.5,0.5,1.0,0.7120551
++ Graph,3,176,252,hsa-mir-328,Melanoma,1.0,0.94889116,0.5,0.5,1.0,0.7426076
++ Graph,3,176,270,hsa-mir-328,Myocardial Infarction,1.0,0.7693555,0.5,0.5,1.0,0.74252146
++ Graph,3,177,40,hsa-mir-486,Barrett Esophagus,1.0,0.6545225,0.5,0.5,1.0,0.6944288
++ Graph,3,177,303,hsa-mir-486,Ovarian Neoplasms,1.0,0.9832049,0.5,0.5,1.0,0.34659696
++ Graph,3,177,306,hsa-mir-486,Pancreatic Neoplasms,1.0,0.9742119,0.5,0.5,1.0,0.46188742
++ Graph,3,177,356,hsa-mir-486,Sezary Syndrome,1.0,0.10283376,0.5,0.5,1.0,0.686594
++ Graph,3,177,368,hsa-mir-486,Testicular Neoplasms,1.0,0.44156414,0.5,0.5,1.0,0.24275565
++ Graph,3,178,35,hsa-mir-519b,Atrial Fibrillation,1.0,0.032633483,0.5,0.5,1.0,0.81446064
++ Graph,3,179,125,hsa-mir-129,Esophageal Neoplasms,1.0,0.89300513,0.5,0.5,1.0,0.2950073
++ Graph,3,180,144,hsa-mir-181d,Glioblastoma,1.0,0.96196455,0.5,0.5,1.0,0.43183756
++ Graph,3,181,122,hsa-mir-212,Eosinophilic Esophagitis,1.0,0.5592522,0.5,0.5,1.0,0.66974497
++ Graph,3,181,216,hsa-mir-212,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",1.0,0.5397993,0.5,0.5,1.0,0.5404288
++ Graph,3,181,235,hsa-mir-212,Lung Neoplasms,1.0,0.94034797,0.5,0.5,1.0,0.44787365
++ Graph,3,181,330,hsa-mir-212,Psychotic Disorders,1.0,0.07290591,0.5,0.5,1.0,0.4844315
++ Graph,3,181,352,hsa-mir-212,Schizophrenia,1.0,0.61853254,0.5,0.5,1.0,0.6000979
++ Graph,3,181,363,hsa-mir-212,Stomach Neoplasms,1.0,0.97943604,0.5,0.5,1.0,0.5589957
++ Graph,3,182,278,hsa-mir-381,Myotonic Dystrophy,1.0,0.47503754,0.5,0.5,1.0,0.5428632
++ Graph,3,184,180,hsa-mir-432,HPV Infection,1.0,0.31330132,0.5,0.5,1.0,0.5887029
++ Graph,3,184,301,hsa-mir-432,Osteosarcoma,1.0,0.28628352,0.5,0.5,1.0,0.6710634
++ Graph,3,185,250,hsa-mir-539,"Mastocytosis, Systemic",1.0,0.020839585,0.5,0.5,1.0,0.6769834
++ Graph,3,186,58,hsa-mir-550a,"Carcinoma, Hepatocellular",1.0,0.9814278,0.5,0.5,1.0,0.61760867
++ Graph,3,186,325,hsa-mir-550a,Prolactinoma,1.0,0.31842932,0.5,0.5,1.0,0.59158707
++ Graph,3,186,375,hsa-mir-550a,"Tuberculosis, Pulmonary",1.0,0.5468904,0.5,0.5,1.0,0.6707058
++ Graph,3,188,37,hsa-mir-652,Autistic Disorder,1.0,0.5052253,0.5,0.5,1.0,0.48394418
++ Graph,3,188,92,hsa-mir-652,Colorectal Neoplasms,1.0,0.7932111,0.5,0.5,1.0,0.5642068
++ Graph,3,188,301,hsa-mir-652,Osteosarcoma,1.0,0.08779222,0.5,0.5,1.0,0.65194917
++ Graph,3,189,49,hsa-mir-663a,Breast Neoplasms,1.0,0.95061255,0.5,0.5,1.0,0.6643263
++ Graph,3,189,209,hsa-mir-663a,Leukemia,1.0,0.36652642,0.5,0.5,1.0,0.46874523
++ Graph,3,189,216,hsa-mir-663a,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",1.0,0.32765135,0.5,0.5,1.0,0.49751937
++ Graph,3,189,221,hsa-mir-663a,"Leukemia-Lymphoma, Adult T-Cell",1.0,0.0491902,0.5,0.5,1.0,0.55824244
++ Graph,3,189,237,hsa-mir-663a,Lupus Nephritis,1.0,0.06963699,0.5,0.5,1.0,0.54541564
++ Graph,3,189,280,hsa-mir-663a,Nasopharyngeal Neoplasms,1.0,0.24852575,0.5,0.5,1.0,0.74230176
++ Graph,3,189,281,hsa-mir-663a,Neoplasms,1.0,0.6154567,0.5,0.5,1.0,0.6750702
++ Graph,3,190,52,hsa-mir-302a,Carcinoma,1.0,0.9085001,0.5,0.5,1.0,0.44305903
++ Graph,3,190,146,hsa-mir-302a,Glioma,1.0,0.9286069,0.5,0.5,1.0,0.26458764
++ Graph,3,190,377,hsa-mir-302a,Uterine Cervical Neoplasms,1.0,0.90419024,0.5,0.5,1.0,0.38695812
++ Graph,3,191,363,hsa-mir-371a,Stomach Neoplasms,1.0,0.9785987,0.5,0.5,1.0,0.73770094
++ Graph,3,192,73,hsa-mir-372,Cerebellar Neoplasms,1.0,0.097770154,0.5,0.5,1.0,0.15558153
++ Graph,3,192,231,hsa-mir-372,Liver Neoplasms,1.0,0.43500072,0.5,0.5,1.0,0.46843827
++ Graph,3,192,368,hsa-mir-372,Testicular Neoplasms,1.0,0.24318184,0.5,0.5,1.0,0.25300157
++ Graph,3,193,81,hsa-mir-373,Cholangiocarcinoma,1.0,0.55564773,0.5,0.5,1.0,0.514997
++ Graph,3,193,162,hsa-mir-373,Heart Failure,1.0,0.97856575,0.5,0.5,1.0,0.57458615
++ Graph,3,193,282,hsa-mir-373,"Neoplasms, Germ Cell and Embryonal",1.0,0.16746818,0.5,0.5,1.0,0.15558153
++ Graph,3,195,149,hsa-mir-520d,Gout,1.0,0.52090746,0.5,0.5,1.0,0.56438255
++ Graph,3,196,58,hsa-mir-105,"Carcinoma, Hepatocellular",1.0,0.9738679,0.5,0.5,1.0,0.44243544
++ Graph,3,198,49,hsa-mir-302c,Breast Neoplasms,1.0,0.9832888,0.5,0.5,1.0,0.4037317
++ Graph,3,198,322,hsa-mir-302c,Pre-Eclampsia,1.0,0.8449144,0.5,0.5,1.0,0.5256614
++ Graph,3,198,359,hsa-mir-302c,Skin Neoplasms,1.0,0.14627738,0.5,0.5,1.0,0.3901055
++ Graph,3,199,320,hsa-mir-708,Precursor Cell Lymphoblastic Leukemia-Lymphoma,1.0,0.48399448,0.5,0.5,1.0,0.65229034
++ Graph,3,199,376,hsa-mir-708,Urinary Bladder Neoplasms,1.0,0.969429,0.5,0.5,1.0,0.37261617
++ Graph,3,200,48,hsa-mir-326,Brain Neoplasms,1.0,0.0647201,0.5,0.5,1.0,0.60619485
++ Graph,3,200,58,hsa-mir-326,"Carcinoma, Hepatocellular",1.0,0.9890286,0.5,0.5,1.0,0.6709879
++ Graph,3,200,146,hsa-mir-326,Glioma,1.0,0.62408406,0.5,0.5,1.0,0.470545
++ Graph,3,201,289,hsa-mir-92b,Neuroblastoma,1.0,0.7653295,0.5,0.5,1.0,0.38321078
++ Graph,3,201,303,hsa-mir-92b,Ovarian Neoplasms,1.0,0.9631441,0.5,0.5,1.0,0.5973593
++ Graph,3,203,94,hsa-mir-122,Coronary Artery Disease,1.0,0.75635666,0.5,0.5,1.0,0.7095615
++ Graph,3,203,167,hsa-mir-122,Hepatitis,1.0,0.20206015,0.5,0.5,1.0,0.5421963
++ Graph,3,203,169,hsa-mir-122,"Hepatitis B, Chronic",1.0,0.23208687,0.5,0.5,1.0,0.5421963
++ Graph,3,203,171,hsa-mir-122,"Hepatitis C, Chronic",1.0,0.21407802,0.5,0.5,1.0,0.5421963
++ Graph,3,203,281,hsa-mir-122,Neoplasms,1.0,0.98454547,0.5,0.5,1.0,0.7289014
++ Graph,3,203,327,hsa-mir-122,Prostatic Neoplasms,1.0,0.98221993,0.5,0.5,1.0,0.63139945
++ Graph,3,203,355,hsa-mir-122,Sepsis,1.0,0.65897155,0.5,0.5,1.0,0.6766772
++ Graph,3,206,60,hsa-mir-1258,"Carcinoma, Non-Small-Cell Lung",1.0,0.5012202,0.5,0.5,1.0,0.53345513
++ Graph,3,207,58,hsa-mir-1290,"Carcinoma, Hepatocellular",1.0,0.9769449,0.5,0.5,1.0,0.5097947
++ Graph,3,207,62,hsa-mir-1290,"Carcinoma, Renal Cell",1.0,0.62579334,0.5,0.5,1.0,0.58060515
++ Graph,3,207,180,hsa-mir-1290,HPV Infection,1.0,0.19233292,0.5,0.5,1.0,0.64118624
++ Graph,3,209,303,hsa-mir-135b,Ovarian Neoplasms,1.0,0.9719268,0.5,0.5,1.0,0.42804694
++ Graph,3,209,340,hsa-mir-135b,Retinoblastoma,1.0,0.7567717,0.5,0.5,1.0,0.48944128
++ Graph,3,209,376,hsa-mir-135b,Urinary Bladder Neoplasms,1.0,0.9654406,0.5,0.5,1.0,0.4769765
++ Graph,3,210,49,hsa-mir-1469,Breast Neoplasms,1.0,0.8288721,0.5,0.5,1.0,0.55384886
++ Graph,3,212,309,hsa-mir-147a,Parkinson Disease,1.0,0.17602666,0.5,0.5,1.0,0.73157156
++ Graph,3,213,363,hsa-mir-151b,Stomach Neoplasms,1.0,0.9660672,0.5,0.5,1.0,0.63085955
++ Graph,3,214,49,hsa-mir-181,Breast Neoplasms,1.0,0.83352435,0.5,0.5,1.0,0.55384886
++ Graph,3,215,64,hsa-mir-181a,"Carcinoma, Squamous Cell",1.0,0.9780783,0.5,0.5,1.0,0.4350896
++ Graph,3,215,144,hsa-mir-181a,Glioblastoma,1.0,0.9854694,0.5,0.5,1.0,0.3827876
++ Graph,3,215,168,hsa-mir-181a,Hepatitis B,1.0,0.9468856,0.5,0.5,1.0,0.6251391
++ Graph,3,215,189,hsa-mir-181a,"Infertility, Male",1.0,0.6716639,0.5,0.5,1.0,0.5456058
++ Graph,3,215,190,hsa-mir-181a,Inflammation,1.0,0.92448676,0.5,0.5,1.0,0.47673565
++ Graph,3,215,215,hsa-mir-181a,"Leukemia, Lymphocytic, Chronic, B-Cell",1.0,0.9629749,0.5,0.5,1.0,0.4275338
++ Graph,3,215,218,hsa-mir-181a,"Leukemia, Myeloid, Acute",1.0,0.98349184,0.5,0.5,1.0,0.46740234
++ Graph,3,215,220,hsa-mir-181a,"Leukemia, Promyelocytic, Acute",1.0,0.6197763,0.5,0.5,1.0,0.44007987
++ Graph,3,215,240,hsa-mir-181a,"Lymphoma, B-Cell",1.0,0.88618016,0.5,0.5,1.0,0.393704
++ Graph,3,215,320,hsa-mir-181a,Precursor Cell Lymphoblastic Leukemia-Lymphoma,1.0,0.8772081,0.5,0.5,1.0,0.4871621
++ Graph,3,215,322,hsa-mir-181a,Pre-Eclampsia,1.0,0.955312,0.5,0.5,1.0,0.69886726
++ Graph,3,216,303,hsa-mir-187,Ovarian Neoplasms,1.0,0.8568575,0.5,0.5,1.0,0.6411623
++ Graph,3,218,92,hsa-mir-199b,Colorectal Neoplasms,1.0,0.9817531,0.5,0.5,1.0,0.49659425
++ Graph,3,218,118,hsa-mir-199b,Endometrial Neoplasms,1.0,0.936208,0.5,0.5,1.0,0.5822819
++ Graph,3,218,173,hsa-mir-199b,Hepatoblastoma,1.0,0.4213187,0.5,0.5,1.0,0.35930467
++ Graph,3,218,251,hsa-mir-199b,Medulloblastoma,1.0,0.9597927,0.5,0.5,1.0,0.55256444
++ Graph,3,218,261,hsa-mir-199b,"Muscular Disorders, Atrophic",1.0,0.9374461,0.5,0.5,1.0,0.609082
++ Graph,3,218,325,hsa-mir-199b,Prolactinoma,1.0,0.7041051,0.5,0.5,1.0,0.6078272
++ Graph,3,220,58,hsa-mir-202,"Carcinoma, Hepatocellular",1.0,0.97645175,0.5,0.5,1.0,0.52525884
++ Graph,3,221,58,hsa-mir-20b,"Carcinoma, Hepatocellular",1.0,0.9938938,0.5,0.5,1.0,0.46549606
++ Graph,3,221,244,hsa-mir-20b,"Lymphoma, Mantle-Cell",1.0,0.14253034,0.5,0.5,1.0,0.3760928
++ Graph,3,221,252,hsa-mir-20b,Melanoma,1.0,0.9727156,0.5,0.5,1.0,0.40417433
++ Graph,3,221,344,hsa-mir-20b,Salivary Gland Neoplasms,1.0,0.8383898,0.5,0.5,1.0,0.648865
++ Graph,3,222,58,hsa-mir-218,"Carcinoma, Hepatocellular",1.0,0.99356467,0.5,0.5,1.0,0.46301752
++ Graph,3,222,62,hsa-mir-218,"Carcinoma, Renal Cell",1.0,0.9577016,0.5,0.5,1.0,0.32447112
++ Graph,3,222,64,hsa-mir-218,"Carcinoma, Squamous Cell",1.0,0.9591863,0.5,0.5,1.0,0.3723896
++ Graph,3,222,77,hsa-mir-218,Cervical Intraepithelial Neoplasia,1.0,0.08522286,0.5,0.5,1.0,0.5421963
++ Graph,3,222,306,hsa-mir-218,Pancreatic Neoplasms,1.0,0.9605438,0.5,0.5,1.0,0.43865722
++ Graph,3,222,363,hsa-mir-218,Stomach Neoplasms,1.0,0.98699147,0.5,0.5,1.0,0.37514424
++ Graph,3,223,49,hsa-mir-22,Breast Neoplasms,1.0,0.988369,0.5,0.5,1.0,0.60043013
++ Graph,3,223,58,hsa-mir-22,"Carcinoma, Hepatocellular",1.0,0.9934588,0.5,0.5,1.0,0.56939995
++ Graph,3,223,91,hsa-mir-22,Colonic Neoplasms,1.0,0.94656235,0.5,0.5,1.0,0.5645842
++ Graph,3,223,92,hsa-mir-22,Colorectal Neoplasms,1.0,0.97953516,0.5,0.5,1.0,0.46164423
++ Graph,3,223,144,hsa-mir-22,Glioblastoma,1.0,0.9741132,0.5,0.5,1.0,0.53400546
++ Graph,3,223,155,hsa-mir-22,HBV Infection,1.0,0.17453654,0.5,0.5,1.0,0.54345465
++ Graph,3,223,240,hsa-mir-22,"Lymphoma, B-Cell",1.0,0.59498435,0.5,0.5,1.0,0.5198233
++ Graph,3,223,261,hsa-mir-22,"Muscular Disorders, Atrophic",1.0,0.9328542,0.5,0.5,1.0,0.68613195
++ Graph,3,224,58,hsa-mir-224,"Carcinoma, Hepatocellular",1.0,0.9943368,0.5,0.5,1.0,0.53411996
++ Graph,3,224,342,hsa-mir-224,"Rhinitis, Allergic, Perennial",1.0,0.4823691,0.5,0.5,1.0,0.55646634
++ Graph,3,226,205,hsa-mir-24,Laryngeal Neoplasms,1.0,0.8666818,0.5,0.5,1.0,0.52709484
++ Graph,3,226,215,hsa-mir-24,"Leukemia, Lymphocytic, Chronic, B-Cell",1.0,0.9564895,0.5,0.5,1.0,0.42223382
++ Graph,3,226,270,hsa-mir-24,Myocardial Infarction,1.0,0.95141685,0.5,0.5,1.0,0.5226413
++ Graph,3,226,352,hsa-mir-24,Schizophrenia,1.0,0.89434314,0.5,0.5,1.0,0.64297605
++ Graph,3,226,371,hsa-mir-24,Tourette Syndrome,1.0,0.21538469,0.5,0.5,1.0,0.6227561
++ Graph,3,227,49,hsa-mir-298,Breast Neoplasms,1.0,0.9181983,0.5,0.5,1.0,0.64477265
++ Graph,3,228,49,hsa-mir-299,Breast Neoplasms,1.0,0.94098717,0.5,0.5,1.0,0.5160753
++ Graph,3,228,162,hsa-mir-299,Heart Failure,1.0,0.88398784,0.5,0.5,1.0,0.66439307
++ Graph,3,229,158,hsa-mir-302b,Head and Neck Neoplasms,1.0,0.96470594,0.5,0.5,1.0,0.40285552
++ Graph,3,233,62,hsa-mir-320a,"Carcinoma, Renal Cell",1.0,0.94950813,0.5,0.5,1.0,0.7006861
++ Graph,3,237,62,hsa-mir-339,"Carcinoma, Renal Cell",1.0,0.9182182,0.5,0.5,1.0,0.49598336
++ Graph,3,238,363,hsa-mir-340,Stomach Neoplasms,1.0,0.9571325,0.5,0.5,1.0,0.39179426
++ Graph,3,239,49,hsa-mir-365a,Breast Neoplasms,1.0,0.9414736,0.5,0.5,1.0,0.55231386
++ Graph,3,239,91,hsa-mir-365a,Colonic Neoplasms,1.0,0.5322401,0.5,0.5,1.0,0.55266935
++ Graph,3,239,119,hsa-mir-365a,Endometriosis,1.0,0.6878238,0.5,0.5,1.0,0.6919592
++ Graph,3,239,122,hsa-mir-365a,Eosinophilic Esophagitis,1.0,0.1857449,0.5,0.5,1.0,0.69820446
++ Graph,3,239,162,hsa-mir-365a,Heart Failure,1.0,0.86310935,0.5,0.5,1.0,0.64475906
++ Graph,3,239,252,hsa-mir-365a,Melanoma,1.0,0.7688247,0.5,0.5,1.0,0.59332633
++ Graph,3,239,317,hsa-mir-365a,Polycystic Kidney Diseases,1.0,0.0124806035,0.5,0.5,1.0,0.85179317
++ Graph,3,240,91,hsa-mir-365b,Colonic Neoplasms,1.0,0.6857535,0.5,0.5,1.0,0.65552384
++ Graph,3,240,119,hsa-mir-365b,Endometriosis,1.0,0.7782466,0.5,0.5,1.0,0.71913916
++ Graph,3,241,162,hsa-mir-367,Heart Failure,1.0,0.95090723,0.5,0.5,1.0,0.5378499
++ Graph,3,241,281,hsa-mir-367,Neoplasms,1.0,0.9189389,0.5,0.5,1.0,0.5061513
++ Graph,3,241,377,hsa-mir-367,Uterine Cervical Neoplasms,1.0,0.7935571,0.5,0.5,1.0,0.33130807
++ Graph,3,242,309,hsa-mir-374a,Parkinson Disease,1.0,0.14588639,0.5,0.5,1.0,0.68255794
++ Graph,3,244,301,hsa-mir-411,Osteosarcoma,1.0,0.06911778,0.5,0.5,1.0,0.6886096
++ Graph,3,245,64,hsa-mir-423,"Carcinoma, Squamous Cell",1.0,0.8025499,0.5,0.5,1.0,0.43286204
++ Graph,3,245,162,hsa-mir-423,Heart Failure,1.0,0.93434757,0.5,0.5,1.0,0.43544132
++ Graph,3,245,237,hsa-mir-423,Lupus Nephritis,1.0,0.101258695,0.5,0.5,1.0,0.5334177
++ Graph,3,246,62,hsa-mir-425,"Carcinoma, Renal Cell",1.0,0.7857346,0.5,0.5,1.0,0.54523695
++ Graph,3,249,49,hsa-mir-450a,Breast Neoplasms,1.0,0.8328216,0.5,0.5,1.0,0.55384886
++ Graph,3,249,58,hsa-mir-450a,"Carcinoma, Hepatocellular",1.0,0.9655979,0.5,0.5,1.0,0.55384886
++ Graph,3,251,58,hsa-mir-451a,"Carcinoma, Hepatocellular",1.0,0.9947907,0.5,0.5,1.0,0.71440506
++ Graph,3,251,60,hsa-mir-451a,"Carcinoma, Non-Small-Cell Lung",1.0,0.9765821,0.5,0.5,1.0,0.83612525
++ Graph,3,251,141,hsa-mir-451a,Gastrointestinal Neoplasms,1.0,0.8088778,0.5,0.5,1.0,0.67005473
++ Graph,3,251,318,hsa-mir-451a,Polycythemia Vera,1.0,0.34687114,0.5,0.5,1.0,0.7018368
++ Graph,3,251,339,hsa-mir-451a,Retinal Neovascularization,1.0,0.42618683,0.5,0.5,1.0,0.67907333
++ Graph,3,251,363,hsa-mir-451a,Stomach Neoplasms,1.0,0.9897545,0.5,0.5,1.0,0.6627536
++ Graph,3,252,303,hsa-mir-488,Ovarian Neoplasms,1.0,0.71618134,0.5,0.5,1.0,0.45884526
++ Graph,3,252,327,hsa-mir-488,Prostatic Neoplasms,1.0,0.7973113,0.5,0.5,1.0,0.47710162
++ Graph,3,253,49,hsa-mir-493,Breast Neoplasms,1.0,0.94691575,0.5,0.5,1.0,0.6030626
++ Graph,3,254,209,hsa-mir-495,Leukemia,1.0,0.37381563,0.5,0.5,1.0,0.6238227
++ Graph,3,254,251,hsa-mir-495,Medulloblastoma,1.0,0.52355206,0.5,0.5,1.0,0.6390879
++ Graph,3,254,363,hsa-mir-495,Stomach Neoplasms,1.0,0.94448435,0.5,0.5,1.0,0.5746926
++ Graph,3,255,227,hsa-mir-506,"Liver Cirrhosis, Biliary",1.0,0.007094799,0.5,0.5,1.0,0.9779703
++ Graph,3,256,196,hsa-mir-510,Irritable Bowel Syndrome,1.0,0.0015433773,0.5,0.5,1.0,0.9999998
++ Graph,3,256,252,hsa-mir-510,Melanoma,1.0,0.6471881,0.5,0.5,1.0,0.46515173
++ Graph,3,258,162,hsa-mir-515,Heart Failure,1.0,0.852846,0.5,0.5,1.0,0.49994314
++ Graph,3,259,138,hsa-mir-516a,Frontotemporal Lobar Degeneration,1.0,0.11955079,0.5,0.5,1.0,0.68286616
++ Graph,3,259,238,hsa-mir-516a,Lupus Vulgaris,1.0,0.7749363,0.5,0.5,1.0,0.4471593
++ Graph,3,263,49,hsa-mir-519e,Breast Neoplasms,1.0,0.91815126,0.5,0.5,1.0,0.5584655
++ Graph,3,264,49,hsa-mir-520a,Breast Neoplasms,1.0,0.9499852,0.5,0.5,1.0,0.4136926
++ Graph,3,264,149,hsa-mir-520a,Gout,1.0,0.4537309,0.5,0.5,1.0,0.4957217
++ Graph,3,266,49,hsa-mir-520c,Breast Neoplasms,1.0,0.9540751,0.5,0.5,1.0,0.5879016
++ Graph,3,266,363,hsa-mir-520c,Stomach Neoplasms,1.0,0.95907897,0.5,0.5,1.0,0.6192108
++ Graph,3,269,92,hsa-mir-584,Colorectal Neoplasms,1.0,0.8627024,0.5,0.5,1.0,0.30290985
++ Graph,3,270,238,hsa-mir-608,Lupus Vulgaris,1.0,0.7913289,0.5,0.5,1.0,0.4471593
++ Graph,3,271,60,hsa-mir-625,"Carcinoma, Non-Small-Cell Lung",1.0,0.9328157,0.5,0.5,1.0,0.7522577
++ Graph,3,272,58,hsa-mir-629,"Carcinoma, Hepatocellular",1.0,0.9900585,0.5,0.5,1.0,0.32806993
++ Graph,3,272,91,hsa-mir-629,Colonic Neoplasms,1.0,0.8500046,0.5,0.5,1.0,0.38149524
++ Graph,3,272,231,hsa-mir-629,Liver Neoplasms,1.0,0.13425846,0.5,0.5,1.0,0.37801152
++ Graph,3,272,363,hsa-mir-629,Stomach Neoplasms,1.0,0.9765156,0.5,0.5,1.0,0.41033632
++ Graph,3,275,49,hsa-mir-661,Breast Neoplasms,1.0,0.8730289,0.5,0.5,1.0,0.5155909
++ Graph,3,275,64,hsa-mir-661,"Carcinoma, Squamous Cell",1.0,0.38338965,0.5,0.5,1.0,0.6229829
++ Graph,3,277,284,hsa-mir-874,"Neoplasms, Squamous Cell",1.0,0.2557908,0.5,0.5,1.0,0.4310696
++ Graph,3,278,49,hsa-mir-922,Breast Neoplasms,1.0,0.88149434,0.5,0.5,1.0,0.6018982
++ Graph,3,279,60,hsa-mir-96,"Carcinoma, Non-Small-Cell Lung",1.0,0.96692455,0.5,0.5,1.0,0.7661068
++ Graph,3,279,92,hsa-mir-96,Colorectal Neoplasms,1.0,0.9800946,0.5,0.5,1.0,0.70418215
++ Graph,3,279,118,hsa-mir-96,Endometrial Neoplasms,1.0,0.9090768,0.5,0.5,1.0,0.6123978
++ Graph,3,279,235,hsa-mir-96,Lung Neoplasms,1.0,0.9682152,0.5,0.5,1.0,0.74209094
++ Graph,3,279,252,hsa-mir-96,Melanoma,1.0,0.9677426,0.5,0.5,1.0,0.62637436
++ Graph,3,279,305,hsa-mir-96,Pain,1.0,0.16320162,0.5,0.5,1.0,0.5128015
++ Graph,3,279,338,hsa-mir-96,Retinal Degeneration,1.0,0.29075995,0.5,0.5,1.0,0.5735664
++ Graph,3,280,64,hsa-mir-184,"Carcinoma, Squamous Cell",1.0,0.87245274,0.5,0.5,1.0,0.556612
++ Graph,3,280,127,hsa-mir-184,Eye Abnormalities,1.0,0.020723373,0.5,0.5,1.0,0.6485956
++ Graph,3,280,200,hsa-mir-184,Keratoconus,1.0,0.022636782,0.5,0.5,1.0,0.6485956
++ Graph,3,280,239,hsa-mir-184,Lymphoma,1.0,0.6524683,0.5,0.5,1.0,0.57166237
++ Graph,3,281,52,hsa-mir-302e,Carcinoma,1.0,0.20476992,0.5,0.5,1.0,0.5750468
++ Graph,3,282,158,hsa-mir-302f,Head and Neck Neoplasms,1.0,0.6845458,0.5,0.5,1.0,0.48461914
++ Graph,3,285,53,hsa-mir-378b,"Carcinoma, Basal Cell",1.0,0.58788645,0.5,0.5,1.0,0.42562425
++ Graph,3,286,62,hsa-mir-378c,"Carcinoma, Renal Cell",1.0,0.5726468,0.5,0.5,1.0,0.4736737
++ Graph,3,286,327,hsa-mir-378c,Prostatic Neoplasms,1.0,0.6349739,0.5,0.5,1.0,0.5825287
++ Graph,3,286,376,hsa-mir-378c,Urinary Bladder Neoplasms,1.0,0.61853075,0.5,0.5,1.0,0.5821085
++ Graph,3,287,327,hsa-mir-378d,Prostatic Neoplasms,1.0,0.7516209,0.5,0.5,1.0,0.38677537
++ Graph,3,288,53,hsa-mir-378e,"Carcinoma, Basal Cell",1.0,0.58436173,0.5,0.5,1.0,0.42562425
++ Graph,3,290,327,hsa-mir-378g,Prostatic Neoplasms,1.0,0.7539518,0.5,0.5,1.0,0.38677537
++ Graph,3,291,327,hsa-mir-378h,Prostatic Neoplasms,1.0,0.7564135,0.5,0.5,1.0,0.38677537
++ Graph,3,294,281,hsa-mir-542,Neoplasms,1.0,0.9253733,0.5,0.5,1.0,0.7965652
++ Graph,3,294,303,hsa-mir-542,Ovarian Neoplasms,1.0,0.9445567,0.5,0.5,1.0,0.77649397
++ Graph,3,297,237,hsa-mir-1224,Lupus Nephritis,1.0,0.06785035,0.5,0.5,1.0,0.6504398
++ Graph,3,297,335,hsa-mir-1224,Rectal Neoplasms,1.0,0.5027107,0.5,0.5,1.0,0.625239
++ Graph,3,299,58,hsa-mir-1234,"Carcinoma, Hepatocellular",1.0,0.9665063,0.5,0.5,1.0,0.55384886
++ Graph,3,300,252,hsa-mir-1249,Melanoma,1.0,0.5579305,0.5,0.5,1.0,0.55045176
++ Graph,3,302,58,hsa-mir-1301,"Carcinoma, Hepatocellular",1.0,0.96602726,0.5,0.5,1.0,0.55384886
++ Graph,3,303,58,hsa-mir-1303,"Carcinoma, Hepatocellular",1.0,0.9716168,0.5,0.5,1.0,0.50312376
++ Graph,3,304,62,hsa-mir-130b,"Carcinoma, Renal Cell",1.0,0.9290947,0.5,0.5,1.0,0.5780699
++ Graph,3,305,136,hsa-mir-134,Fragile X Syndrome,1.0,0.028713685,0.5,0.5,1.0,0.5421963
++ Graph,3,306,92,hsa-mir-190a,Colorectal Neoplasms,1.0,0.83501804,0.5,0.5,1.0,0.55266225
++ Graph,3,306,253,hsa-mir-190a,Meningioma,1.0,0.031995587,0.5,0.5,1.0,0.8057109
++ Graph,3,307,185,hsa-mir-208a,Hypertrophy,1.0,0.5173625,0.5,0.5,1.0,0.7420949
++ Graph,3,307,270,hsa-mir-208a,Myocardial Infarction,1.0,0.8092293,0.5,0.5,1.0,0.73946786
++ Graph,3,308,92,hsa-mir-2110,Colorectal Neoplasms,1.0,0.7238579,0.5,0.5,1.0,0.50312376
++ Graph,3,309,235,hsa-mir-216a,Lung Neoplasms,1.0,0.7485465,0.5,0.5,1.0,0.4502769
++ Graph,3,309,306,hsa-mir-216a,Pancreatic Neoplasms,1.0,0.5155082,0.5,0.5,1.0,0.5236913
++ Graph,3,310,252,hsa-mir-217,Melanoma,1.0,0.81488943,0.5,0.5,1.0,0.5946561
++ Graph,3,312,58,hsa-mir-323b,"Carcinoma, Hepatocellular",1.0,0.97396934,0.5,0.5,1.0,0.5469409
++ Graph,3,312,144,hsa-mir-323b,Glioblastoma,1.0,0.67258245,0.5,0.5,1.0,0.5825868
++ Graph,3,313,91,hsa-mir-330,Colonic Neoplasms,1.0,0.5643154,0.5,0.5,1.0,0.3370468
++ Graph,3,313,252,hsa-mir-330,Melanoma,1.0,0.7866611,0.5,0.5,1.0,0.44855344
++ Graph,3,313,327,hsa-mir-330,Prostatic Neoplasms,1.0,0.7998165,0.5,0.5,1.0,0.44959366
++ Graph,3,314,58,hsa-mir-361,"Carcinoma, Hepatocellular",1.0,0.9772993,0.5,0.5,1.0,0.59332633
++ Graph,3,314,251,hsa-mir-361,Medulloblastoma,1.0,0.36480978,0.5,0.5,1.0,0.552739
++ Graph,3,314,284,hsa-mir-361,"Neoplasms, Squamous Cell",1.0,0.22374643,0.5,0.5,1.0,0.6297732
++ Graph,3,315,94,hsa-mir-370,Coronary Artery Disease,1.0,0.42802405,0.5,0.5,1.0,0.71273255
++ Graph,3,315,183,hsa-mir-370,Hyperlipidemias,1.0,0.023484705,0.5,0.5,1.0,0.6322149
++ Graph,3,315,369,hsa-mir-370,Thyroid Neoplasms,1.0,0.7973499,0.5,0.5,1.0,0.57808685
++ Graph,3,319,206,hsa-mir-490,Leiomyoma,1.0,0.11048505,0.5,0.5,1.0,0.45520175
++ Graph,3,320,58,hsa-mir-492,"Carcinoma, Hepatocellular",1.0,0.98267454,0.5,0.5,1.0,0.58425546
++ Graph,3,322,58,hsa-mir-500a,"Carcinoma, Hepatocellular",1.0,0.98110044,0.5,0.5,1.0,0.64477164
++ Graph,3,323,58,hsa-mir-500b,"Carcinoma, Hepatocellular",1.0,0.96570545,0.5,0.5,1.0,0.55384886
++ Graph,3,326,58,hsa-mir-512,"Carcinoma, Hepatocellular",1.0,0.9797091,0.5,0.5,1.0,0.4357922
++ Graph,3,327,252,hsa-mir-517a,Melanoma,1.0,0.6462101,0.5,0.5,1.0,0.59332633
++ Graph,3,327,323,hsa-mir-517a,"Pregnancy, Ectopic",1.0,0.13840538,0.5,0.5,1.0,0.6057053
++ Graph,3,327,363,hsa-mir-517a,Stomach Neoplasms,1.0,0.9192611,0.5,0.5,1.0,0.5215368
++ Graph,3,330,149,hsa-mir-520e,Gout,1.0,0.42379558,0.5,0.5,1.0,0.4957217
++ Graph,3,334,58,hsa-mir-532,"Carcinoma, Hepatocellular",1.0,0.98107773,0.5,0.5,1.0,0.63158345
++ Graph,3,334,96,hsa-mir-532,Crohn Disease,1.0,0.057638586,0.5,0.5,1.0,0.8204462
++ Graph,3,335,238,hsa-mir-602,Lupus Vulgaris,1.0,0.7560719,0.5,0.5,1.0,0.49864012
++ Graph,3,336,58,hsa-mir-612,"Carcinoma, Hepatocellular",1.0,0.97220343,0.5,0.5,1.0,0.49999976
++ Graph,3,337,216,hsa-mir-615,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",1.0,0.38987646,0.5,0.5,1.0,0.643683
++ Graph,3,338,268,hsa-mir-636,Myelodysplastic Syndromes,1.0,0.20615377,0.5,0.5,1.0,0.6229037
++ Graph,3,339,238,hsa-mir-637,Lupus Vulgaris,1.0,0.7858223,0.5,0.5,1.0,0.49273866
++ Graph,3,342,185,hsa-mir-98,Hypertrophy,1.0,0.47319064,0.5,0.5,1.0,0.4818288
++ Graph,3,342,235,hsa-mir-98,Lung Neoplasms,1.0,0.93989605,0.5,0.5,1.0,0.40287364
++ Graph,3,342,280,hsa-mir-98,Nasopharyngeal Neoplasms,1.0,0.7512478,0.5,0.5,1.0,0.56835854
++ Graph,3,342,281,hsa-mir-98,Neoplasms,1.0,0.938905,0.5,0.5,1.0,0.57625324
++ Graph,3,344,235,hsa-mir-186,Lung Neoplasms,1.0,0.9120857,0.5,0.5,1.0,0.39467365
++ Graph,3,345,344,hsa-mir-337,Salivary Gland Neoplasms,1.0,0.5125792,0.5,0.5,1.0,0.60084116
++ Graph,3,348,322,hsa-mir-574,Pre-Eclampsia,1.0,0.8030012,0.5,0.5,1.0,0.7681365
++ Graph,3,348,327,hsa-mir-574,Prostatic Neoplasms,1.0,0.9484023,0.5,0.5,1.0,0.34001094
++ Graph,3,351,62,hsa-mir-1285,"Carcinoma, Renal Cell",1.0,0.5059303,0.5,0.5,1.0,0.55384886
++ Graph,3,354,92,hsa-mir-760,Colorectal Neoplasms,1.0,0.7372612,0.5,0.5,1.0,0.5722611
++ Graph,3,356,92,hsa-mir-185,Colorectal Neoplasms,1.0,0.90944463,0.5,0.5,1.0,0.45570195
++ Graph,3,356,146,hsa-mir-185,Glioma,1.0,0.55498874,0.5,0.5,1.0,0.63190734
++ Graph,3,356,327,hsa-mir-185,Prostatic Neoplasms,1.0,0.8548641,0.5,0.5,1.0,0.34659696
++ Graph,3,356,363,hsa-mir-185,Stomach Neoplasms,1.0,0.9611641,0.5,0.5,1.0,0.44397914
++ Graph,3,357,162,hsa-mir-211,Heart Failure,1.0,0.93005824,0.5,0.5,1.0,0.66645455
++ Graph,3,357,252,hsa-mir-211,Melanoma,1.0,0.8804871,0.5,0.5,1.0,0.45847434
++ Graph,3,357,306,hsa-mir-211,Pancreatic Neoplasms,1.0,0.6668868,0.5,0.5,1.0,0.5362822
++ Graph,3,358,144,hsa-mir-504,Glioblastoma,1.0,0.72836995,0.5,0.5,1.0,0.51775235
++ Graph,3,358,251,hsa-mir-504,Medulloblastoma,1.0,0.35474142,0.5,0.5,1.0,0.63014174
++ Graph,3,361,81,hsa-mir-494,Cholangiocarcinoma,1.0,0.40365687,0.5,0.5,1.0,0.5818058
++ Graph,3,363,91,hsa-mir-32,Colonic Neoplasms,1.0,0.8092681,0.5,0.5,1.0,0.4003842
++ Graph,3,363,235,hsa-mir-32,Lung Neoplasms,1.0,0.89672005,0.5,0.5,1.0,0.53747916
++ Graph,3,363,306,hsa-mir-32,Pancreatic Neoplasms,1.0,0.8127502,0.5,0.5,1.0,0.43264574
++ Graph,3,363,343,hsa-mir-32,RNA Virus Infections,1.0,0.026228135,0.5,0.5,1.0,0.6162063
++ Graph,3,367,91,hsa-mir-630,Colonic Neoplasms,1.0,0.3492218,0.5,0.5,1.0,0.22781128
++ Graph,3,367,306,hsa-mir-630,Pancreatic Neoplasms,1.0,0.20205529,0.5,0.5,1.0,0.47802782
++ Graph,3,372,92,hsa-mir-216b,Colorectal Neoplasms,1.0,0.86512494,0.5,0.5,1.0,0.45570195
++ Graph,3,372,306,hsa-mir-216b,Pancreatic Neoplasms,1.0,0.47104195,0.5,0.5,1.0,0.6027373
++ Graph,3,375,252,hsa-mir-646,Melanoma,1.0,0.58887506,0.5,0.5,1.0,0.58279264
++ Graph,3,379,162,hsa-mir-325,Heart Failure,1.0,0.793327,0.5,0.5,1.0,0.49984998
++ Graph,3,379,322,hsa-mir-325,Pre-Eclampsia,1.0,0.4776777,0.5,0.5,1.0,0.57289845
++ Graph,3,381,149,hsa-mir-520f,Gout,1.0,0.40095633,0.5,0.5,1.0,0.4957217
++ Graph,3,386,238,hsa-mir-596,Lupus Vulgaris,1.0,0.736445,0.5,0.5,1.0,0.49489665
++ Graph,3,386,256,hsa-mir-596,Mouth Neoplasms,1.0,0.09272973,0.5,0.5,1.0,0.69483006
++ Graph,3,387,125,hsa-mir-1286,Esophageal Neoplasms,1.0,0.3203536,0.5,0.5,1.0,0.6007583
++ Graph,3,388,125,hsa-mir-1322,Esophageal Neoplasms,1.0,0.2759367,0.5,0.5,1.0,0.55384886
++ Graph,3,389,125,hsa-mir-548d,Esophageal Neoplasms,1.0,0.3570612,0.5,0.5,1.0,0.44275784
++ Graph,3,389,251,hsa-mir-548d,Medulloblastoma,1.0,0.3172139,0.5,0.5,1.0,0.66389775
++ Graph,3,402,363,hsa-mir-544b,Stomach Neoplasms,1.0,0.90969336,0.5,0.5,1.0,0.5321597
++ Graph,3,404,261,hsa-mir-154,"Muscular Disorders, Atrophic",1.0,0.6833792,0.5,0.5,1.0,0.552298
++ Graph,3,404,344,hsa-mir-154,Salivary Gland Neoplasms,1.0,0.55702806,0.5,0.5,1.0,0.44123936
++ Graph,3,406,154,hsa-mir-628,"Hand, Foot and Mouth Disease",1.0,0.12763609,0.5,0.5,1.0,0.57464767
++ Graph,3,406,218,hsa-mir-628,"Leukemia, Myeloid, Acute",1.0,0.52050745,0.5,0.5,1.0,0.5542816
++ Graph,3,408,162,hsa-mir-300,Heart Failure,1.0,0.8393964,0.5,0.5,1.0,0.49998343
++ Graph,3,411,162,hsa-mir-525,Heart Failure,1.0,0.7971503,0.5,0.5,1.0,0.49987423
++ Graph,3,412,261,hsa-mir-501,"Muscular Disorders, Atrophic",1.0,0.55026937,0.5,0.5,1.0,0.49532735
++ Graph,3,416,170,hsa-mir-448,Hepatitis C,1.0,0.21380974,0.5,0.5,1.0,0.55384886
++ Graph,3,419,190,hsa-mir-1236,Inflammation,1.0,0.010490428,0.5,0.5,1.0,0.88633513
++ Graph,3,420,190,hsa-mir-33b,Inflammation,1.0,0.044165142,0.5,0.5,1.0,0.7818494
++ Graph,3,424,209,hsa-mir-331,Leukemia,1.0,0.33160055,0.5,0.5,1.0,0.5952186
++ Graph,3,435,235,hsa-mir-1297,Lung Neoplasms,1.0,0.38558826,0.5,0.5,1.0,0.55384886
++ Graph,3,438,236,hsa-mir-3148,"Lupus Erythematosus, Systemic",1.0,0.0550894,0.5,0.5,1.0,0.55384886
++ Graph,3,441,238,hsa-mir-600,Lupus Vulgaris,1.0,0.7096932,0.5,0.5,1.0,0.5
++ Graph,3,442,238,hsa-mir-601,Lupus Vulgaris,1.0,0.7311782,0.5,0.5,1.0,0.49999976
++ Graph,3,444,238,hsa-mir-642a,Lupus Vulgaris,1.0,0.7081559,0.5,0.5,1.0,0.6830065
++ Graph,3,449,251,hsa-mir-935,Medulloblastoma,1.0,0.24807781,0.5,0.5,1.0,0.6447729
++ Graph,3,457,260,hsa-mir-614,Multiple Sclerosis,1.0,0.279702,0.5,0.5,1.0,0.55384886
++ Graph,3,459,335,hsa-mir-671,Rectal Neoplasms,1.0,0.4542769,0.5,0.5,1.0,0.5845179
++ Graph,3,460,335,hsa-mir-188,Rectal Neoplasms,1.0,0.47027007,0.5,0.5,1.0,0.57289845
++ Graph,3,463,303,hsa-mir-1299,Ovarian Neoplasms,1.0,0.28092802,0.5,0.5,1.0,0.6018983
++ Graph,3,471,327,hsa-mir-647,Prostatic Neoplasms,1.0,0.5493032,0.5,0.5,1.0,0.55384886
++ Graph,3,476,363,hsa-mir-1228,Stomach Neoplasms,1.0,0.879592,0.5,0.5,1.0,0.55384886
++ Graph,3,484,363,hsa-mir-595,Stomach Neoplasms,1.0,0.8822873,0.5,0.5,1.0,0.55384886
++ Graph,3,489,375,hsa-mir-3179,"Tuberculosis, Pulmonary",1.0,0.45952848,0.5,0.5,1.0,0.55384886
++ Graph,3,493,376,hsa-mir-944,Urinary Bladder Neoplasms,1.0,0.5547735,0.5,0.5,1.0,0.55384886
++ Graph,3,428,183,hsa-mir-369,Hyperlipidemias,0.0,0.0014830155,0.5,0.5,1.0,0.7845894
++ Graph,3,262,210,hsa-mir-519d,"Leukemia, Acute",0.0,0.010366992,0.5,0.5,1.0,0.6162063
++ Graph,3,316,309,hsa-mir-371,Parkinson Disease,0.0,0.11318083,0.5,0.5,1.0,0.6830295
++ Graph,3,494,165,hsa-mir-518a,Hemangiosarcoma,0.0,0.0033771708,0.5,0.5,1.0,0.9603434
++ Graph,3,366,354,hsa-mir-622,"Scleroderma, Systemic",0.0,0.055370454,0.5,0.5,1.0,0.7227286
++ Graph,3,155,379,hsa-mir-30e,Vascular Diseases,0.0,0.2589489,0.5,0.5,1.0,0.52047884
++ Graph,3,310,285,hsa-mir-217,Nephrosclerosis,0.0,0.049166035,0.5,0.5,1.0,0.66957885
++ Graph,3,220,45,hsa-mir-202,Brain Injuries,0.0,0.0026364843,0.5,0.5,1.0,0.9659385
++ Graph,3,470,147,hsa-mir-642b,Glomerulonephritis,0.0,0.022075623,0.5,0.5,1.0,0.51867354
++ Graph,3,89,118,hsa-mir-374b,Endometrial Neoplasms,0.0,0.33821556,0.5,0.5,1.0,0.5601934
++ Graph,3,44,297,hsa-mir-215,Oligodendroglioma,0.0,0.057157934,0.5,0.5,1.0,0.5894156
++ Graph,3,241,347,hsa-mir-367,"Sarcoma, Ewing's",0.0,0.12113707,0.5,0.5,1.0,0.48291636
++ Graph,3,161,136,hsa-let-7f,Fragile X Syndrome,0.0,0.1664139,0.5,0.5,1.0,0.6782515
++ Graph,3,84,22,hsa-mir-33a,Anus Neoplasms,0.0,0.0065917233,0.5,0.5,1.0,0.6683642
++ Graph,3,78,371,hsa-mir-30a,Tourette Syndrome,0.0,0.27696463,0.5,0.5,1.0,0.6524121
++ Graph,3,390,221,hsa-mir-593,"Leukemia-Lymphoma, Adult T-Cell",0.0,0.024090592,0.5,0.5,1.0,0.5919565
++ Graph,3,492,315,hsa-mir-1229,Pituitary Adenomas,0.0,0.0034537255,0.5,0.5,1.0,0.9158844
++ Graph,3,23,185,hsa-mir-126,Hypertrophy,0.0,0.9526669,0.5,0.5,1.0,0.5275635
++ Graph,3,392,217,hsa-mir-758,"Leukemia, Myeloid",0.0,0.040181924,0.5,0.5,1.0,0.76727635
++ Graph,3,380,155,hsa-mir-633,HBV Infection,0.0,0.007980358,0.5,0.5,1.0,0.87687516
++ Graph,3,271,67,hsa-mir-625,"Cardiomyopathy, Dilated",0.0,0.1172908,0.5,0.5,1.0,0.8823732
++ Graph,3,363,85,hsa-mir-32,Choriocarcinoma,0.0,0.051171,0.5,0.5,1.0,0.4812047
++ Graph,3,435,239,hsa-mir-1297,Lymphoma,0.0,0.059238076,0.5,0.5,1.0,0.6447729
++ Graph,3,23,179,hsa-mir-126,Hodgkin Disease,0.0,0.91443354,0.5,0.5,1.0,0.33959556
++ Graph,3,243,361,hsa-mir-409,Spinal Cord Injuries,0.0,0.021114402,0.5,0.5,1.0,0.80043256
++ Graph,3,292,22,hsa-mir-378i,Anus Neoplasms,0.0,0.005001167,0.5,0.5,1.0,0.953749
++ Graph,3,187,245,hsa-mir-598,"Lymphoma, Non-Hodgkin",0.0,0.0034851662,0.5,0.5,1.0,0.5429558
++ Graph,3,54,83,hsa-mir-92a,Chondrodysplasia Punctata,0.0,0.42158496,0.5,0.5,1.0,0.7007277
++ Graph,3,160,82,hsa-mir-498,Cholesteatoma,0.0,0.03330673,0.5,0.5,1.0,0.6570798
++ Graph,3,150,109,hsa-mir-485,Digestive System Neoplasms,0.0,0.027398514,0.5,0.5,1.0,0.79110813
++ Graph,3,476,337,hsa-mir-1228,Reperfusion Injury,0.0,0.03432063,0.5,0.5,1.0,0.7476274
++ Graph,3,264,181,hsa-mir-520a,Huntington Disease,0.0,0.023045346,0.5,0.5,1.0,0.82824665
++ Graph,3,407,215,hsa-mir-136,"Leukemia, Lymphocytic, Chronic, B-Cell",0.0,0.2177038,0.5,0.5,1.0,0.7303939
++ Graph,3,339,131,hsa-mir-637,"Fatty Liver, Non-Alcoholic",0.0,0.05923695,0.5,0.5,1.0,0.3884347
++ Graph,3,56,281,hsa-mir-95,Neoplasms,0.0,0.90793556,0.5,0.5,1.0,0.5672256
++ Graph,3,142,45,hsa-mir-144,Brain Injuries,0.0,0.038439985,0.5,0.5,1.0,0.7091272
++ Graph,3,150,195,hsa-mir-485,Intracranial Aneurysm,0.0,0.02972169,0.5,0.5,1.0,0.7346721
++ Graph,3,442,270,hsa-mir-601,Myocardial Infarction,0.0,0.14292489,0.5,0.5,1.0,0.66664875
++ Graph,3,284,347,hsa-mir-3196,"Sarcoma, Ewing's",0.0,0.008280846,0.5,0.5,1.0,0.59797585
++ Graph,3,289,260,hsa-mir-378f,Multiple Sclerosis,0.0,0.39342913,0.5,0.5,1.0,0.67269814
++ Graph,3,337,138,hsa-mir-615,Frontotemporal Lobar Degeneration,0.0,0.11184034,0.5,0.5,1.0,0.67638147
++ Graph,3,200,0,hsa-mir-326,"Abortion, Habitual",0.0,0.022678573,0.5,0.5,1.0,0.5677892
++ Graph,3,401,308,hsa-mir-544a,Papilary thyroid carcinoma,0.0,0.004687323,0.5,0.5,1.0,0.99375546
++ Graph,3,405,25,hsa-mir-545,"Aortic Aneurysm, Thoracic",0.0,0.0043884073,0.5,0.5,1.0,0.70245546
++ Graph,3,131,233,hsa-mir-376a,Lung Diseases,0.0,0.010092388,0.5,0.5,1.0,0.7465124
++ Graph,3,213,24,hsa-mir-151b,"Aortic Aneurysm, Abdominal",0.0,0.006947588,0.5,0.5,1.0,0.9644904
++ Graph,3,75,271,hsa-mir-219,Myocardial Ischemia,0.0,0.33961144,0.5,0.5,1.0,0.58981633
++ Graph,3,218,289,hsa-mir-199b,Neuroblastoma,0.0,0.8684685,0.5,0.5,1.0,0.65800947
++ Graph,3,32,3,hsa-mir-192,Acute Coronary Syndrome,0.0,0.26048517,0.5,0.5,1.0,0.50895154
++ Graph,3,358,211,hsa-mir-504,"Leukemia, B-Cell",0.0,0.0037066417,0.5,0.5,1.0,0.93536484
++ Graph,3,118,360,hsa-let-7d,Small Cell Lung Carcinoma,0.0,0.3101828,0.5,0.5,1.0,0.31968498
++ Graph,3,178,209,hsa-mir-519b,Leukemia,0.0,0.24377762,0.5,0.5,1.0,0.5312604
++ Graph,3,235,276,hsa-mir-320d,Myopia,0.0,0.013873378,0.5,0.5,1.0,0.61660147
++ Graph,3,184,132,hsa-mir-432,Fibroblasts,0.0,0.00903086,0.5,0.5,1.0,0.74500585
++ Graph,3,192,266,hsa-mir-372,Myasthenia Gravis,0.0,0.08182706,0.5,0.5,1.0,0.5087748
++ Graph,3,435,100,hsa-mir-1297,Dementia,0.0,0.035028767,0.5,0.5,1.0,0.55384886
++ Graph,3,162,191,hsa-let-7g,Inflammatory Bowel Diseases,0.0,0.23062272,0.5,0.5,1.0,0.44310462
++ Graph,3,264,223,hsa-mir-520a,"Lichen Planus, Oral",0.0,0.014858219,0.5,0.5,1.0,0.91596234
++ Graph,3,170,111,hsa-mir-10a,Down Syndrome,0.0,0.0705618,0.5,0.5,1.0,0.44990623
++ Graph,3,169,21,hsa-mir-548b,Antiphospholipid Syndrome,0.0,0.0019916394,0.5,0.5,1.0,0.87192583
++ Graph,3,466,40,hsa-mir-1256,Barrett Esophagus,0.0,0.00837096,0.5,0.5,1.0,0.95902646
++ Graph,3,62,72,hsa-mir-1246,Central Nervous System Diseases,0.0,0.013110705,0.5,0.5,1.0,0.8622843
++ Graph,3,402,104,hsa-mir-544b,Diabetes Mellitus,0.0,0.046086006,0.5,0.5,1.0,0.7153954
++ Graph,3,239,5,hsa-mir-365a,Adenocarcinoma,0.0,0.117561914,0.5,0.5,1.0,0.6386552
++ Graph,3,14,127,hsa-mir-1,Eye Abnormalities,0.0,0.3495896,0.5,0.5,1.0,0.5421963
++ Graph,3,253,251,hsa-mir-493,Medulloblastoma,0.0,0.50227785,0.5,0.5,1.0,0.6529592
++ Graph,3,71,152,hsa-mir-18b,Graves Disease,0.0,0.248619,0.5,0.5,1.0,0.7964508
++ Graph,3,466,299,hsa-mir-1256,Osteolysis,0.0,0.001954209,0.5,0.5,1.0,0.9998305
++ Graph,3,160,345,hsa-mir-498,Sarcoma,0.0,0.0496192,0.5,0.5,1.0,0.6674223
++ Graph,3,179,185,hsa-mir-129,Hypertrophy,0.0,0.63212365,0.5,0.5,1.0,0.6358008
++ Graph,3,335,56,hsa-mir-602,"Carcinoma, Embryonal",0.0,0.011737767,0.5,0.5,1.0,0.86813337
++ Graph,3,206,14,hsa-mir-1258,Alopecia,0.0,0.0032349362,0.5,0.5,1.0,0.8981474
++ Graph,3,415,323,hsa-mir-1181,"Pregnancy, Ectopic",0.0,0.14397232,0.5,0.5,1.0,0.5595505
++ Graph,3,100,331,hsa-mir-619,"Pulmonary Disease, Chronic Obstructive",0.0,0.03220489,0.5,0.5,1.0,0.85256875
++ Graph,3,397,94,hsa-mir-1305,Coronary Artery Disease,0.0,0.12651229,0.5,0.5,1.0,0.60150254
++ Graph,3,176,352,hsa-mir-328,Schizophrenia,0.0,0.5520129,0.5,0.5,1.0,0.85232556
++ Graph,3,356,248,hsa-mir-185,Lymphoproliferative Disorders,0.0,0.004500855,0.5,0.5,1.0,0.92804
++ Graph,3,5,277,hsa-mir-29b,Myositis Ossificans,0.0,0.39346206,0.5,0.5,1.0,0.5421963
++ Graph,3,155,77,hsa-mir-30e,Cervical Intraepithelial Neoplasia,0.0,0.08029464,0.5,0.5,1.0,0.6485956
++ Graph,3,92,12,hsa-mir-433,AIDS Dementia Complex,0.0,0.014779747,0.5,0.5,1.0,0.5682315
++ Graph,3,418,0,hsa-mir-641,"Abortion, Habitual",0.0,0.0018458131,0.5,0.5,1.0,0.6598938
++ Graph,3,61,307,hsa-mir-1184,Panic Disorder,0.0,0.018962901,0.5,0.5,1.0,0.6735701
++ Graph,3,210,371,hsa-mir-1469,Tourette Syndrome,0.0,0.007331182,0.5,0.5,1.0,0.55384886
++ Graph,3,103,73,hsa-mir-650,Cerebellar Neoplasms,0.0,0.013948324,0.5,0.5,1.0,0.8797692
++ Graph,3,345,97,hsa-mir-337,Cryptosporidium,0.0,0.03384116,0.5,0.5,1.0,0.6347799
++ Graph,3,1,33,hsa-mir-196a,Astrocytoma,0.0,0.79086554,0.5,0.5,1.0,0.41543597
++ Graph,3,89,263,hsa-mir-374b,"Muscular Dystrophy, Duchenne",0.0,0.025528794,0.5,0.5,1.0,0.8047052
++ Graph,3,238,338,hsa-mir-340,Retinal Degeneration,0.0,0.06823087,0.5,0.5,1.0,0.5730132
++ Graph,3,470,125,hsa-mir-642b,Esophageal Neoplasms,0.0,0.41583583,0.5,0.5,1.0,0.5865532
++ Graph,3,184,124,hsa-mir-432,Erythropoiesis,0.0,0.022608332,0.5,0.5,1.0,0.7472762
++ Graph,3,403,291,hsa-mir-1207,Neurofibromatosis 2,0.0,0.004465106,0.5,0.5,1.0,0.55777496
++ Graph,3,168,347,hsa-mir-497,"Sarcoma, Ewing's",0.0,0.17745185,0.5,0.5,1.0,0.67957544
++ Graph,3,447,176,hsa-mir-662,HIV Infection,0.0,0.00915843,0.5,0.5,1.0,0.9457903
++ Graph,3,453,6,hsa-mir-767,Adenoma,0.0,0.0038811143,0.5,0.5,1.0,0.70540464
++ Graph,3,96,250,hsa-mir-519a,"Mastocytosis, Systemic",0.0,0.009245527,0.5,0.5,1.0,0.6311137
++ Graph,3,175,348,hsa-mir-193a,"Sarcoma, Kaposi",0.0,0.46771124,0.5,0.5,1.0,0.82376504
++ Graph,3,160,360,hsa-mir-498,Small Cell Lung Carcinoma,0.0,0.04232601,0.5,0.5,1.0,0.70427233
++ Graph,3,309,373,hsa-mir-216a,Toxoplasmosis,0.0,0.05406895,0.5,0.5,1.0,0.73643756
++ Graph,3,437,28,hsa-mir-511,"Arrhythmias, Cardiac",0.0,0.0014073403,0.5,0.5,1.0,0.9907005
++ Graph,3,367,22,hsa-mir-630,Anus Neoplasms,0.0,0.0012466302,0.5,0.5,1.0,0.6542578
++ Graph,3,126,139,hsa-mir-28,Gastric Neoplasms,0.0,0.13230889,0.5,0.5,1.0,0.4042573
++ Graph,3,474,290,hsa-mir-1909,Neurodegenerative Diseases,0.0,0.08237328,0.5,0.5,1.0,0.6513582
++ Graph,3,322,376,hsa-mir-500a,Urinary Bladder Neoplasms,0.0,0.7364296,0.5,0.5,1.0,0.48711097
++ Graph,3,358,6,hsa-mir-504,Adenoma,0.0,0.004371614,0.5,0.5,1.0,0.8233041
++ Graph,3,481,180,hsa-mir-570,HPV Infection,0.0,0.18860155,0.5,0.5,1.0,0.6018971
++ Graph,3,364,287,hsa-mir-518c,Nervous System Diseases,0.0,0.008740686,0.5,0.5,1.0,0.85343754
++ Graph,3,11,178,hsa-mir-15a,HIV-1,0.0,0.4995564,0.5,0.5,1.0,0.4673456
++ Graph,3,217,236,hsa-mir-1915,"Lupus Erythematosus, Systemic",0.0,0.08728237,0.5,0.5,1.0,0.5997007
++ Graph,3,453,77,hsa-mir-767,Cervical Intraepithelial Neoplasia,0.0,0.0031436682,0.5,0.5,1.0,0.70540464
++ Graph,3,431,92,hsa-mir-711,Colorectal Neoplasms,0.0,0.7498483,0.5,0.5,1.0,0.58898294
++ Graph,3,183,316,hsa-mir-431,Pituitary Neoplasms,0.0,0.02805659,0.5,0.5,1.0,0.7265288
++ Graph,3,331,60,hsa-mir-522,"Carcinoma, Non-Small-Cell Lung",0.0,0.5102181,0.5,0.5,1.0,0.56632525
++ Graph,3,226,357,hsa-mir-24,SIV Infection,0.0,0.18597117,0.5,0.5,1.0,0.49829555
++ Graph,3,194,74,hsa-mir-383,Cerebral Hemorrhage,0.0,0.084906556,0.5,0.5,1.0,0.5945732
++ Graph,3,365,37,hsa-mir-552,Autistic Disorder,0.0,0.42374888,0.5,0.5,1.0,0.6438172
++ Graph,3,121,322,hsa-mir-137,Pre-Eclampsia,0.0,0.90902054,0.5,0.5,1.0,0.7891755
++ Graph,3,330,288,hsa-mir-520e,Neurilemmoma,0.0,0.0040243715,0.5,0.5,1.0,0.9207612
++ Graph,3,78,94,hsa-mir-30a,Coronary Artery Disease,0.0,0.88455516,0.5,0.5,1.0,0.4951222
++ Graph,3,309,332,hsa-mir-216a,Pulmonary Embolism,0.0,0.014765631,0.5,0.5,1.0,0.6102712
++ Graph,3,271,266,hsa-mir-625,Myasthenia Gravis,0.0,0.03864841,0.5,0.5,1.0,0.8327678
++ Graph,3,421,100,hsa-mir-384,Dementia,0.0,0.043420587,0.5,0.5,1.0,0.39780277
++ Graph,3,70,173,hsa-mir-18a,Hepatoblastoma,0.0,0.7481009,0.5,0.5,1.0,0.45797986
++ Graph,3,379,16,hsa-mir-325,Amyloidosis,0.0,0.005342263,0.5,0.5,1.0,0.3662063
++ Graph,3,236,78,hsa-mir-320e,Cervical Neoplasms,0.0,0.006951803,0.5,0.5,1.0,0.8790602
++ Graph,3,303,89,hsa-mir-1303,"Colitis, Ulcerative",0.0,0.015654461,0.5,0.5,1.0,0.44802368
++ Graph,3,186,244,hsa-mir-550a,"Lymphoma, Mantle-Cell",0.0,0.003705024,0.5,0.5,1.0,0.663185
++ Graph,3,276,11,hsa-mir-718,Aging,0.0,0.004255894,0.5,0.5,1.0,0.8985764
++ Graph,3,199,7,hsa-mir-708,Adenoviridae Infections,0.0,0.9315134,0.5,0.5,1.0,0.87600327
++ Graph,3,99,78,hsa-mir-589,Cervical Neoplasms,0.0,0.0054106833,0.5,0.5,1.0,0.9439885
++ Graph,3,78,345,hsa-mir-30a,Sarcoma,0.0,0.41788006,0.5,0.5,1.0,0.5524164
++ Graph,3,317,91,hsa-mir-379,Colonic Neoplasms,0.0,0.5466972,0.5,0.5,1.0,0.59092647
++ Graph,3,9,193,hsa-mir-145,Intellectual Disability,0.0,0.3896641,0.5,0.5,1.0,0.40538156
++ Graph,3,486,62,hsa-mir-610,"Carcinoma, Renal Cell",0.0,0.5722954,0.5,0.5,1.0,0.565017
++ Graph,3,114,15,hsa-mir-382,Alzheimer Disease,0.0,0.13840395,0.5,0.5,1.0,0.65296316
++ Graph,3,473,15,hsa-mir-1183,Alzheimer Disease,0.0,0.0738557,0.5,0.5,1.0,0.7528091
++ Graph,3,479,39,hsa-mir-524,Azoospermia,0.0,0.13581596,0.5,0.5,1.0,0.7990577
++ Graph,3,49,165,hsa-mir-31,Hemangiosarcoma,0.0,0.42155987,0.5,0.5,1.0,0.5409664
++ Graph,3,252,31,hsa-mir-488,"Arthritis, Rheumatoid",0.0,0.15575291,0.5,0.5,1.0,0.6158829
++ Graph,3,206,165,hsa-mir-1258,Hemangiosarcoma,0.0,0.0032451658,0.5,0.5,1.0,0.94201815
++ Graph,3,70,40,hsa-mir-18a,Barrett Esophagus,0.0,0.89189893,0.5,0.5,1.0,0.5349677
++ Graph,3,99,213,hsa-mir-589,"Leukemia, lymphoblastic, Acute",0.0,0.00079462095,0.5,0.5,1.0,0.9887158
++ Graph,3,438,280,hsa-mir-3148,Nasopharyngeal Neoplasms,0.0,0.097772926,0.5,0.5,1.0,0.6447729
++ Graph,3,205,99,hsa-mir-1245b,"Cystitis, Interstitial",0.0,0.24118686,0.5,0.5,1.0,0.60189813
++ Graph,3,443,160,hsa-mir-611,"Heart Defects, Congenital",0.0,0.010584127,0.5,0.5,1.0,0.89335144
++ Graph,3,324,46,hsa-mir-502,Brain Injury,0.0,0.0064619496,0.5,0.5,1.0,0.76560426
++ Graph,3,200,362,hsa-mir-326,Stomach Diseases,0.0,0.018423634,0.5,0.5,1.0,0.5806391
++ Graph,3,38,171,hsa-mir-200c,"Hepatitis C, Chronic",0.0,0.18544759,0.5,0.5,1.0,0.70540464
++ Graph,3,136,301,hsa-mir-675,Osteosarcoma,0.0,0.11869518,0.5,0.5,1.0,0.7084162
++ Graph,3,471,30,hsa-mir-647,"Arthritis, Psoriatic",0.0,0.001775477,0.5,0.5,1.0,0.9991535
++ Graph,3,126,46,hsa-mir-28,Brain Injury,0.0,0.04650796,0.5,0.5,1.0,0.6131047
++ Graph,3,10,5,hsa-mir-150,Adenocarcinoma,0.0,0.97390944,0.5,0.5,1.0,0.5251442
++ Graph,3,108,172,hsa-mir-100,"Hepatitis, Chronic",0.0,0.7640246,0.5,0.5,1.0,0.56056774
++ Graph,3,392,123,hsa-mir-758,Ependymoma,0.0,0.08269175,0.5,0.5,1.0,0.57998455
++ Graph,3,175,169,hsa-mir-193a,"Hepatitis B, Chronic",0.0,0.1042024,0.5,0.5,1.0,0.81042886
++ Graph,3,280,293,hsa-mir-184,Neutropenia,0.0,0.03374962,0.5,0.5,1.0,0.62465096
++ Graph,3,139,349,hsa-mir-107,"Sarcoma, Synovial",0.0,0.24652217,0.5,0.5,1.0,0.61852884
++ Graph,3,246,83,hsa-mir-425,Chondrodysplasia Punctata,0.0,0.040627167,0.5,0.5,1.0,0.8385258
++ Graph,3,85,44,hsa-mir-342,Bladder Neoplasms,0.0,0.20204115,0.5,0.5,1.0,0.583753
++ Graph,3,461,213,hsa-mir-663b,"Leukemia, lymphoblastic, Acute",0.0,0.00080026774,0.5,0.5,1.0,0.9769842
++ Graph,3,79,105,hsa-mir-30b,"Diabetes Mellitus, Type 1",0.0,0.24871159,0.5,0.5,1.0,0.55883443
++ Graph,3,99,356,hsa-mir-589,Sezary Syndrome,0.0,0.0010401525,0.5,0.5,1.0,0.96996665
++ Graph,3,262,92,hsa-mir-519d,Colorectal Neoplasms,0.0,0.8790137,0.5,0.5,1.0,0.6183924
++ Graph,3,3,241,hsa-mir-198,"Lymphoma, Extranodal NK-T-Cell",0.0,0.029909084,0.5,0.5,1.0,0.57945156
++ Graph,3,176,314,hsa-mir-328,Pheochromocytoma,0.0,0.13192154,0.5,0.5,1.0,0.5912238
++ Graph,3,420,348,hsa-mir-33b,"Sarcoma, Kaposi",0.0,0.24499525,0.5,0.5,1.0,0.622775
++ Graph,3,138,323,hsa-mir-410,"Pregnancy, Ectopic",0.0,0.15603518,0.5,0.5,1.0,0.48584843
++ Graph,3,7,45,hsa-mir-141,Brain Injuries,0.0,0.19511409,0.5,0.5,1.0,0.47167987
++ Graph,3,365,134,hsa-mir-552,Fibrosis,0.0,0.002254762,0.5,0.5,1.0,0.94370365
++ Graph,3,148,28,hsa-mir-26a,"Arrhythmias, Cardiac",0.0,0.22144082,0.5,0.5,1.0,0.42073154
++ Graph,3,203,50,hsa-mir-122,Burkitt Lymphoma,0.0,0.35109815,0.5,0.5,1.0,0.6513223
++ Graph,3,420,15,hsa-mir-33b,Alzheimer Disease,0.0,0.12772511,0.5,0.5,1.0,0.58365077
++ Graph,3,114,25,hsa-mir-382,"Aortic Aneurysm, Thoracic",0.0,0.013336682,0.5,0.5,1.0,0.6301558
++ Graph,3,127,150,hsa-mir-301a,Graft vs Host Disease,0.0,0.03206653,0.5,0.5,1.0,0.5808315
++ Graph,3,337,179,hsa-mir-615,Hodgkin Disease,0.0,0.044884168,0.5,0.5,1.0,0.860183
++ Graph,3,486,228,hsa-mir-610,Liver Diseases,0.0,0.0033561315,0.5,0.5,1.0,0.8984591
++ Graph,3,447,279,hsa-mir-662,Nasal Polyps,0.0,0.0011500036,0.5,0.5,1.0,0.99133843
++ Graph,3,294,157,hsa-mir-542,HCV,0.0,0.034270946,0.5,0.5,1.0,0.7366492
++ Graph,3,451,67,hsa-mir-621,"Cardiomyopathy, Dilated",0.0,0.013332271,0.5,0.5,1.0,0.9192128
++ Graph,3,474,264,hsa-mir-1909,"Muscular Dystrophy, Facioscapulohumeral",0.0,0.05761606,0.5,0.5,1.0,0.7133255
++ Graph,3,269,364,hsa-mir-584,Stomach Neoplasms ,0.0,0.007293823,0.5,0.5,1.0,0.6492934
++ Graph,3,111,281,hsa-mir-503,Neoplasms,0.0,0.58910257,0.5,0.5,1.0,0.69422746
++ Graph,3,399,340,hsa-mir-323a,Retinoblastoma,0.0,0.18060721,0.5,0.5,1.0,0.60989213
++ Graph,3,296,169,hsa-mir-1202,"Hepatitis B, Chronic",0.0,0.0038459038,0.5,0.5,1.0,0.94183725
++ Graph,3,348,359,hsa-mir-574,Skin Neoplasms,0.0,0.16492279,0.5,0.5,1.0,0.65421164
++ Graph,3,406,113,hsa-mir-628,Dyslipidemias,0.0,0.0014208638,0.5,0.5,1.0,0.9576522
++ Graph,3,143,308,hsa-mir-153,Papilary thyroid carcinoma,0.0,0.036442116,0.5,0.5,1.0,0.42668152
++ Graph,3,436,297,hsa-mir-487b,Oligodendroglioma,0.0,0.012476449,0.5,0.5,1.0,0.6950408
++ Graph,3,153,232,hsa-mir-29c,Long QT Syndrome,0.0,0.2826771,0.5,0.5,1.0,0.46823156
++ Graph,3,427,133,hsa-mir-640,Fibrosarcoma,0.0,0.026283296,0.5,0.5,1.0,0.73325133
++ Graph,3,480,187,hsa-mir-551a,Hypopharyngeal Neoplasms,0.0,0.0009289525,0.5,0.5,1.0,0.9549827
++ Graph,3,11,338,hsa-mir-15a,Retinal Degeneration,0.0,0.78773403,0.5,0.5,1.0,0.55116636
++ Graph,3,174,307,hsa-mir-142,Panic Disorder,0.0,0.29935363,0.5,0.5,1.0,0.47555625
++ Graph,3,374,266,hsa-mir-567,Myasthenia Gravis,0.0,0.0023366138,0.5,0.5,1.0,0.8863224
++ Graph,3,355,27,hsa-mir-1827,Aortic Valve Stenosis,0.0,0.005316647,0.5,0.5,1.0,0.76213086
++ Graph,3,37,299,hsa-mir-200b,Osteolysis,0.0,0.32648292,0.5,0.5,1.0,0.36438155
++ Graph,3,304,228,hsa-mir-130b,Liver Diseases,0.0,0.0590051,0.5,0.5,1.0,0.7167375
++ Graph,3,271,144,hsa-mir-625,Glioblastoma,0.0,0.94886637,0.5,0.5,1.0,0.65900636
++ Graph,3,14,1,hsa-mir-1,Acquired Immunodeficiency Syndrome,0.0,0.5758439,0.5,0.5,1.0,0.44709557
++ Graph,3,87,338,hsa-mir-34a,Retinal Degeneration,0.0,0.81624436,0.5,0.5,1.0,0.44736636
++ Graph,3,484,280,hsa-mir-595,Nasopharyngeal Neoplasms,0.0,0.10376261,0.5,0.5,1.0,0.6447729
++ Graph,3,383,242,hsa-mir-720,"Lymphoma, Large B-Cell, Diffuse",0.0,0.004609822,0.5,0.5,1.0,0.85606885
++ Graph,3,136,296,hsa-mir-675,Odontogenic Tumors,0.0,0.0080268625,0.5,0.5,1.0,0.7447618
++ Graph,3,272,220,hsa-mir-629,"Leukemia, Promyelocytic, Acute",0.0,0.05811845,0.5,0.5,1.0,0.7461325
++ Graph,3,255,8,hsa-mir-506,Adrenal Cortex Neoplasms,0.0,0.06324278,0.5,0.5,1.0,0.69224393
++ Graph,3,465,233,hsa-mir-548a,Lung Diseases,0.0,0.0021148017,0.5,0.5,1.0,0.78737223
++ Graph,3,366,141,hsa-mir-622,Gastrointestinal Neoplasms,0.0,0.16643538,0.5,0.5,1.0,0.44933683
++ Graph,3,260,358,hsa-mir-516b,Sjogren's Syndrome,0.0,0.011685799,0.5,0.5,1.0,0.67742884
++ Graph,3,411,113,hsa-mir-525,Dyslipidemias,0.0,0.0015402298,0.5,0.5,1.0,0.6162063
++ Graph,3,57,129,hsa-mir-99b,Fatty Liver,0.0,0.37095138,0.5,0.5,1.0,0.62777233
++ Graph,3,371,272,hsa-mir-1280,Myocardial Reperfusion Injury,0.0,0.0034435077,0.5,0.5,1.0,0.99857295
++ Graph,3,414,242,hsa-mir-663,"Lymphoma, Large B-Cell, Diffuse",0.0,0.0030876203,0.5,0.5,1.0,0.7921376
++ Graph,3,198,368,hsa-mir-302c,Testicular Neoplasms,0.0,0.1744931,0.5,0.5,1.0,0.5307454
++ Graph,3,298,27,hsa-mir-1231,Aortic Valve Stenosis,0.0,0.0043498985,0.5,0.5,1.0,0.91924584
++ Graph,3,449,187,hsa-mir-935,Hypopharyngeal Neoplasms,0.0,0.00052218477,0.5,0.5,1.0,0.9999937
++ Graph,3,435,161,hsa-mir-1297,Heart Diseases,0.0,0.007608663,0.5,0.5,1.0,0.948807
++ Graph,3,167,90,hsa-mir-23a,Colon Neoplasms,0.0,0.24514446,0.5,0.5,1.0,0.5328562
++ Graph,3,490,129,hsa-mir-550b,Fatty Liver,0.0,0.11530464,0.5,0.5,1.0,0.632516
++ Graph,3,60,328,hsa-mir-1180,PRRSV Infection,0.0,0.008101268,0.5,0.5,1.0,0.889915
++ Graph,3,141,76,hsa-mir-128,Cerebral Ischemia,0.0,0.22461465,0.5,0.5,1.0,0.6161423
++ Graph,3,9,234,hsa-mir-145,"Lung Diseases, Interstitial",0.0,0.84936017,0.5,0.5,1.0,0.45012236
++ Graph,3,198,294,hsa-mir-302c,"Nevus, Pigmented",0.0,0.08335954,0.5,0.5,1.0,0.6180772
++ Graph,3,253,240,hsa-mir-493,"Lymphoma, B-Cell",0.0,0.027176822,0.5,0.5,1.0,0.9017919
++ Graph,3,199,120,hsa-mir-708,Endomyocardial Fibrosis,0.0,0.2250108,0.5,0.5,1.0,0.6270585
++ Graph,3,211,202,hsa-mir-1471,"Kidney Failure, Acute",0.0,0.010512025,0.5,0.5,1.0,0.8846902
++ Graph,3,483,45,hsa-mir-591,Brain Injuries,0.0,0.002021521,0.5,0.5,1.0,0.9794252
++ Graph,3,191,382,hsa-mir-371a,Wounds and Injuries,0.0,0.0663517,0.5,0.5,1.0,0.69311863
++ Graph,3,379,373,hsa-mir-325,Toxoplasmosis,0.0,0.020652821,0.5,0.5,1.0,0.67227614
++ Graph,3,390,295,hsa-mir-593,Obesity,0.0,0.011136072,0.5,0.5,1.0,0.8561976
++ Graph,3,323,144,hsa-mir-500b,Glioblastoma,0.0,0.5766302,0.5,0.5,1.0,0.55384886
++ Graph,3,355,176,hsa-mir-1827,HIV Infection,0.0,0.0074079074,0.5,0.5,1.0,0.7723824
++ Graph,3,200,313,hsa-mir-326,Periodontitis,0.0,0.21790743,0.5,0.5,1.0,0.5852362
++ Graph,3,215,91,hsa-mir-181a,Colonic Neoplasms,0.0,0.9753221,0.5,0.5,1.0,0.3736298
++ Graph,3,47,177,hsa-mir-25,HIV Infections,0.0,0.4274032,0.5,0.5,1.0,0.55887985
++ Graph,3,294,232,hsa-mir-542,Long QT Syndrome,0.0,0.03047883,0.5,0.5,1.0,0.72092986
++ Graph,3,92,301,hsa-mir-433,Osteosarcoma,0.0,0.18551299,0.5,0.5,1.0,0.79345024
++ Graph,3,137,8,hsa-mir-199a,Adrenal Cortex Neoplasms,0.0,0.7323481,0.5,0.5,1.0,0.39590466
++ Graph,3,479,327,hsa-mir-524,Prostatic Neoplasms,0.0,0.632412,0.5,0.5,1.0,0.5544591
++ Graph,3,275,201,hsa-mir-661,Kidney Diseases,0.0,0.015716562,0.5,0.5,1.0,0.7990587
++ Graph,3,400,188,hsa-mir-329,"Hypoxia-Ischemia, Brain",0.0,0.004685201,0.5,0.5,1.0,0.926629
++ Graph,3,340,51,hsa-mir-657,Burns,0.0,0.007912231,0.5,0.5,1.0,0.67436844
++ Graph,3,160,265,hsa-mir-498,Musculoskeletal Abnormalities,0.0,0.040775623,0.5,0.5,1.0,0.73382545
++ Graph,3,134,46,hsa-mir-424,Brain Injury,0.0,0.07340845,0.5,0.5,1.0,0.48853153
++ Graph,3,249,370,hsa-mir-450a,Tongue Neoplasms,0.0,0.021995,0.5,0.5,1.0,0.7990601
++ Graph,3,294,234,hsa-mir-542,"Lung Diseases, Interstitial",0.0,0.33547324,0.5,0.5,1.0,0.67174846
++ Graph,3,462,293,hsa-mir-190b,Neutropenia,0.0,0.0022406154,0.5,0.5,1.0,0.84398735
++ Graph,3,240,240,hsa-mir-365b,"Lymphoma, B-Cell",0.0,0.055842698,0.5,0.5,1.0,0.8750663
++ Graph,3,117,11,hsa-let-7c,Aging,0.0,0.27714196,0.5,0.5,1.0,0.38425153
++ Graph,3,366,375,hsa-mir-622,"Tuberculosis, Pulmonary",0.0,0.6571981,0.5,0.5,1.0,0.28768694
++ Graph,3,283,114,hsa-mir-2861,Dyspepsia,0.0,0.009440347,0.5,0.5,1.0,0.5595505
++ Graph,3,321,231,hsa-mir-499b,Liver Neoplasms,0.0,0.02274957,0.5,0.5,1.0,0.6702165
++ Graph,3,105,277,hsa-mir-7,Myositis Ossificans,0.0,0.25538263,0.5,0.5,1.0,0.5421963
++ Graph,3,332,294,hsa-mir-526b,"Nevus, Pigmented",0.0,0.009025887,0.5,0.5,1.0,0.8808377
++ Graph,3,72,24,hsa-mir-196b,"Aortic Aneurysm, Abdominal",0.0,0.054984286,0.5,0.5,1.0,0.40824628
++ Graph,3,157,171,hsa-mir-19a,"Hepatitis C, Chronic",0.0,0.21512252,0.5,0.5,1.0,0.6485956
++ Graph,3,281,94,hsa-mir-302e,Coronary Artery Disease,0.0,0.14717574,0.5,0.5,1.0,0.6283792
++ Graph,3,228,297,hsa-mir-299,Oligodendroglioma,0.0,0.012726224,0.5,0.5,1.0,0.84653956
++ Graph,3,417,290,hsa-mir-1287,Neurodegenerative Diseases,0.0,0.07307471,0.5,0.5,1.0,0.5101228
++ Graph,3,417,86,hsa-mir-1287,Cicatrix,0.0,0.001254729,0.5,0.5,1.0,0.6716685
++ Graph,3,445,112,hsa-mir-654,Drug-Induced Liver Injury,0.0,0.007663942,0.5,0.5,1.0,0.9519786
++ Graph,3,157,26,hsa-mir-19a,Aortic Valve Insufficiency,0.0,0.4927822,0.5,0.5,1.0,0.5218664
++ Graph,3,400,189,hsa-mir-329,"Infertility, Male",0.0,0.16776738,0.5,0.5,1.0,0.6406823
++ Graph,3,373,192,hsa-mir-297,"Influenza, Human",0.0,0.020287078,0.5,0.5,1.0,0.7641755
++ Graph,3,109,289,hsa-mir-214,Neuroblastoma,0.0,0.9495667,0.5,0.5,1.0,0.4440601
++ Graph,3,83,317,hsa-mir-338,Polycystic Kidney Diseases,0.0,0.096186645,0.5,0.5,1.0,0.6305272
++ Graph,3,453,200,hsa-mir-767,Keratoconus,0.0,0.0018438902,0.5,0.5,1.0,0.70540464
++ Graph,3,227,367,hsa-mir-298,Synapses,0.0,0.0039919196,0.5,0.5,1.0,0.6161423
++ Graph,3,203,13,hsa-mir-122,Albuminuria,0.0,0.23058175,0.5,0.5,1.0,0.5102315
++ Graph,3,133,289,hsa-mir-376c,Neuroblastoma,0.0,0.5406982,0.5,0.5,1.0,0.696126
++ Graph,3,44,151,hsa-mir-215,Granulosa Cell Tumor,0.0,0.038100153,0.5,0.5,1.0,0.4814663
++ Graph,3,200,1,hsa-mir-326,Acquired Immunodeficiency Syndrome,0.0,0.038219225,0.5,0.5,1.0,0.4886065
++ Graph,3,327,253,hsa-mir-517a,Meningioma,0.0,0.022635622,0.5,0.5,1.0,0.81798226
++ Graph,3,14,245,hsa-mir-1,"Lymphoma, Non-Hodgkin",0.0,0.5381107,0.5,0.5,1.0,0.40489554
++ Graph,3,279,273,hsa-mir-96,Myocarditis,0.0,0.16817294,0.5,0.5,1.0,0.5650133
++ Graph,3,135,24,hsa-mir-491,"Aortic Aneurysm, Abdominal",0.0,0.02554405,0.5,0.5,1.0,0.58585155
++ Graph,3,456,8,hsa-mir-599,Adrenal Cortex Neoplasms,0.0,0.031281427,0.5,0.5,1.0,0.666653
++ Graph,3,95,53,hsa-mir-505,"Carcinoma, Basal Cell",0.0,0.53170884,0.5,0.5,1.0,0.60012674
++ Graph,3,94,109,hsa-mir-454,Digestive System Neoplasms,0.0,0.026942968,0.5,0.5,1.0,0.7115021
++ Graph,3,181,48,hsa-mir-212,Brain Neoplasms,0.0,0.1634555,0.5,0.5,1.0,0.40905154
++ Graph,3,162,362,hsa-let-7g,Stomach Diseases,0.0,0.16886501,0.5,0.5,1.0,0.3705063
++ Graph,3,353,54,hsa-mir-571,"Carcinoma, Ductal, Breast",0.0,0.0025688733,0.5,0.5,1.0,0.64858997
++ Graph,3,369,144,hsa-mir-1273c,Glioblastoma,0.0,0.65701425,0.5,0.5,1.0,0.5892358
++ Graph,3,346,366,hsa-mir-3940,"Supranuclear Palsy, Progressive",0.0,0.007701726,0.5,0.5,1.0,0.92751104
++ Graph,3,493,102,hsa-mir-944,"Dermatitis, Atopic",0.0,0.0016536366,0.5,0.5,1.0,0.9986647
++ Graph,3,474,338,hsa-mir-1909,Retinal Degeneration,0.0,0.017606312,0.5,0.5,1.0,0.8436909
++ Graph,3,71,288,hsa-mir-18b,Neurilemmoma,0.0,0.076485805,0.5,0.5,1.0,0.58916736
++ Graph,3,408,191,hsa-mir-300,Inflammatory Bowel Diseases,0.0,0.009360978,0.5,0.5,1.0,0.8198997
++ Graph,3,138,2,hsa-mir-410,ACTH-Secreting Pituitary Adenoma,0.0,0.010069081,0.5,0.5,1.0,0.8687744
++ Graph,3,134,107,hsa-mir-424,Diabetic Nephropathies,0.0,0.31655833,0.5,0.5,1.0,0.56532985
++ Graph,3,456,271,hsa-mir-599,Myocardial Ischemia,0.0,0.021099895,0.5,0.5,1.0,0.57289845
++ Graph,3,164,155,hsa-mir-138,HBV Infection,0.0,0.13644502,0.5,0.5,1.0,0.77373385
++ Graph,3,281,303,hsa-mir-302e,Ovarian Neoplasms,0.0,0.57025504,0.5,0.5,1.0,0.5950684
++ Graph,3,263,157,hsa-mir-519e,HCV,0.0,0.0040305094,0.5,0.5,1.0,0.741419
++ Graph,3,277,42,hsa-mir-874,Biliary Atresia,0.0,0.008816578,0.5,0.5,1.0,0.74644685
++ Graph,3,292,193,hsa-mir-378i,Intellectual Disability,0.0,0.00502771,0.5,0.5,1.0,0.91197264
++ Graph,3,168,238,hsa-mir-497,Lupus Vulgaris,0.0,0.9395716,0.5,0.5,1.0,0.6775093
++ Graph,3,380,127,hsa-mir-633,Eye Abnormalities,0.0,0.0013982542,0.5,0.5,1.0,0.9865398
++ Graph,3,388,289,hsa-mir-1322,Neuroblastoma,0.0,0.21523738,0.5,0.5,1.0,0.55384886
++ Graph,3,279,141,hsa-mir-96,Gastrointestinal Neoplasms,0.0,0.71851516,0.5,0.5,1.0,0.63350195
++ Graph,3,471,54,hsa-mir-647,"Carcinoma, Ductal, Breast",0.0,0.00056590536,0.5,0.5,1.0,0.9999937
++ Graph,3,155,93,hsa-mir-30e,"Colorectal Neoplasms, Hereditary Nonpolyposis",0.0,0.09521986,0.5,0.5,1.0,0.6485956
++ Graph,3,369,107,hsa-mir-1273c,Diabetic Nephropathies,0.0,0.01855585,0.5,0.5,1.0,0.64476025
++ Graph,3,231,198,hsa-mir-3130,Ischemic Preconditioning,0.0,0.0044473615,0.5,0.5,1.0,0.98538333
++ Graph,3,494,293,hsa-mir-518a,Neutropenia,0.0,0.0026774001,0.5,0.5,1.0,0.87401086
++ Graph,3,368,357,hsa-mir-1179,SIV Infection,0.0,0.0026876887,0.5,0.5,1.0,0.963617
++ Graph,3,249,114,hsa-mir-450a,Dyspepsia,0.0,0.007067733,0.5,0.5,1.0,0.55384886
++ Graph,3,307,207,hsa-mir-208a,Leiomyosarcoma,0.0,0.10548492,0.5,0.5,1.0,0.6699835
++ Graph,3,67,129,hsa-mir-146b,Fatty Liver,0.0,0.7613087,0.5,0.5,1.0,0.51427233
++ Graph,3,52,350,hsa-mir-449a,SARS Virus,0.0,0.12558484,0.5,0.5,1.0,0.8006005
++ Graph,3,109,25,hsa-mir-214,"Aortic Aneurysm, Thoracic",0.0,0.5109702,0.5,0.5,1.0,0.41916633
++ Graph,3,490,38,hsa-mir-550b,Autoimmune Diseases,0.0,0.0033657663,0.5,0.5,1.0,0.92344856
++ Graph,3,178,177,hsa-mir-519b,HIV Infections,0.0,0.029708857,0.5,0.5,1.0,0.5887029
++ Graph,3,58,187,hsa-let-7e,Hypopharyngeal Neoplasms,0.0,0.15516984,0.5,0.5,1.0,0.39529282
++ Graph,3,91,200,hsa-mir-421,Keratoconus,0.0,0.011982847,0.5,0.5,1.0,0.7929558
++ Graph,3,412,133,hsa-mir-501,Fibrosarcoma,0.0,0.022974657,0.5,0.5,1.0,0.71343994
++ Graph,3,188,148,hsa-mir-652,"Glomerulonephritis, IGA",0.0,0.05842093,0.5,0.5,1.0,0.8093959
++ Graph,3,180,234,hsa-mir-181d,"Lung Diseases, Interstitial",0.0,0.4088827,0.5,0.5,1.0,0.6931255
++ Graph,3,352,74,hsa-mir-514a,Cerebral Hemorrhage,0.0,0.0163052,0.5,0.5,1.0,0.68279684
++ Graph,3,75,234,hsa-mir-219,"Lung Diseases, Interstitial",0.0,0.463357,0.5,0.5,1.0,0.5623558
++ Graph,3,391,135,hsa-mir-617,Focal Epithelial Hyperplasia,0.0,0.0018580554,0.5,0.5,1.0,0.99822134
++ Graph,3,191,167,hsa-mir-371a,Hepatitis,0.0,0.030431677,0.5,0.5,1.0,0.6485956
++ Graph,3,75,6,hsa-mir-219,Adenoma,0.0,0.091369525,0.5,0.5,1.0,0.5808315
++ Graph,3,450,301,hsa-mir-518e,Osteosarcoma,0.0,0.059109844,0.5,0.5,1.0,0.6559947
++ Graph,3,184,39,hsa-mir-432,Azoospermia,0.0,0.34839815,0.5,0.5,1.0,0.72150075
++ Graph,3,194,296,hsa-mir-383,Odontogenic Tumors,0.0,0.04377764,0.5,0.5,1.0,0.63867986
++ Graph,3,83,39,hsa-mir-338,Azoospermia,0.0,0.5179826,0.5,0.5,1.0,0.5157826
++ Graph,3,177,262,hsa-mir-486,Muscular Dystrophies,0.0,0.74968153,0.5,0.5,1.0,0.80031544
++ Graph,3,262,245,hsa-mir-519d,"Lymphoma, Non-Hodgkin",0.0,0.0069835945,0.5,0.5,1.0,0.50446475
++ Graph,3,424,225,hsa-mir-331,Liposarcoma,0.0,0.006385567,0.5,0.5,1.0,0.9003093
++ Graph,3,456,381,hsa-mir-599,Waldenstrom Macroglobulinemia,0.0,0.028569514,0.5,0.5,1.0,0.7485461
++ Graph,3,28,219,hsa-mir-181b,"Leukemia, Myeloid, Chronic-Phase",0.0,0.43287283,0.5,0.5,1.0,0.48291636
++ Graph,3,20,96,hsa-mir-103a,Crohn Disease,0.0,0.44121584,0.5,0.5,1.0,0.80329454
++ Graph,3,213,372,hsa-mir-151b,Toxoplasma,0.0,0.011228032,0.5,0.5,1.0,0.944809
++ Graph,3,483,189,hsa-mir-591,"Infertility, Male",0.0,0.13476366,0.5,0.5,1.0,0.6018965
++ Graph,3,77,224,hsa-mir-27b,Lipid Metabolism Disorders,0.0,0.18292485,0.5,0.5,1.0,0.60235626
++ Graph,3,45,199,hsa-mir-221,Keloid,0.0,0.6027582,0.5,0.5,1.0,0.44948155
++ Graph,3,111,174,hsa-mir-503,HEV,0.0,0.007656457,0.5,0.5,1.0,0.72100043
++ Graph,3,139,10,hsa-mir-107,Adrenocortical Carcinoma,0.0,0.96049696,0.5,0.5,1.0,0.4984964
++ Graph,3,110,118,hsa-mir-484,Endometrial Neoplasms,0.0,0.5276666,0.5,0.5,1.0,0.68153226
++ Graph,3,184,357,hsa-mir-432,SIV Infection,0.0,0.013082304,0.5,0.5,1.0,0.76989925
++ Graph,3,60,347,hsa-mir-1180,"Sarcoma, Ewing's",0.0,0.008348326,0.5,0.5,1.0,0.635313
++ Graph,3,122,369,hsa-mir-139,Thyroid Neoplasms,0.0,0.82172173,0.5,0.5,1.0,0.62679523
++ Graph,3,267,210,hsa-mir-520h,"Leukemia, Acute",0.0,0.014681165,0.5,0.5,1.0,0.7530298
++ Graph,3,265,367,hsa-mir-520b,Synapses,0.0,0.016386947,0.5,0.5,1.0,0.67562234
++ Graph,3,1,196,hsa-mir-196a,Irritable Bowel Syndrome,0.0,0.19442812,0.5,0.5,1.0,0.5421963
++ Graph,3,200,98,hsa-mir-326,Cystic Fibrosis,0.0,0.024209287,0.5,0.5,1.0,0.5806391
++ Graph,3,389,129,hsa-mir-548d,Fatty Liver,0.0,0.11392883,0.5,0.5,1.0,0.62907815
++ Graph,3,264,267,hsa-mir-520a,Mycosis Fungoides,0.0,0.010931557,0.5,0.5,1.0,0.9081013
++ Graph,3,222,157,hsa-mir-218,HCV,0.0,0.075167,0.5,0.5,1.0,0.5509315
++ Graph,3,325,378,hsa-mir-508,Vascular Calcification,0.0,0.020878501,0.5,0.5,1.0,0.9277298
++ Graph,3,388,20,hsa-mir-1322,Anoxia,0.0,0.0011681604,0.5,0.5,1.0,1.0
++ Graph,3,248,269,hsa-mir-4306,Myeloproliferative Disorders,0.0,0.006683123,0.5,0.5,1.0,0.87261593
++ Graph,3,290,250,hsa-mir-378g,"Mastocytosis, Systemic",0.0,0.010973339,0.5,0.5,1.0,0.7713606
++ Graph,3,202,217,hsa-mir-103b,"Leukemia, Myeloid",0.0,0.16658415,0.5,0.5,1.0,0.85170376
++ Graph,3,492,109,hsa-mir-1229,Digestive System Neoplasms,0.0,0.007080098,0.5,0.5,1.0,0.8775104
++ Graph,3,111,369,hsa-mir-503,Thyroid Neoplasms,0.0,0.40503645,0.5,0.5,1.0,0.55478156
++ Graph,3,145,379,hsa-mir-34c,Vascular Diseases,0.0,0.690472,0.5,0.5,1.0,0.4756723
++ Graph,3,112,229,hsa-mir-99a,"Liver Diseases, Alcoholic",0.0,0.119106255,0.5,0.5,1.0,0.63257194
++ Graph,3,201,380,hsa-mir-92b,Vitiligo,0.0,0.10000584,0.5,0.5,1.0,0.57360154
++ Graph,3,458,196,hsa-mir-648,Irritable Bowel Syndrome,0.0,0.0011535607,0.5,0.5,1.0,0.9215008
++ Graph,3,61,319,hsa-mir-1184,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,0.0,0.015331839,0.5,0.5,1.0,0.85059285
++ Graph,3,360,23,hsa-mir-151,Anxiety Disorders,0.0,0.022402763,0.5,0.5,1.0,0.6251788
++ Graph,3,390,105,hsa-mir-593,"Diabetes Mellitus, Type 1",0.0,0.010332793,0.5,0.5,1.0,0.7975749
++ Graph,3,23,206,hsa-mir-126,Leiomyoma,0.0,0.7596489,0.5,0.5,1.0,0.5069288
++ Graph,3,471,363,hsa-mir-647,Stomach Neoplasms,0.0,0.88156015,0.5,0.5,1.0,0.55384886
++ Graph,3,29,286,hsa-mir-182,Nerve Sheath Neoplasms,0.0,0.26735097,0.5,0.5,1.0,0.5808315
++ Graph,3,40,219,hsa-mir-204,"Leukemia, Myeloid, Chronic-Phase",0.0,0.1578035,0.5,0.5,1.0,0.52467984
++ Graph,3,242,250,hsa-mir-374a,"Mastocytosis, Systemic",0.0,0.01263322,0.5,0.5,1.0,0.7453637
++ Graph,3,421,221,hsa-mir-384,"Leukemia-Lymphoma, Adult T-Cell",0.0,0.022194961,0.5,0.5,1.0,0.5425055
++ Graph,3,258,183,hsa-mir-515,Hyperlipidemias,0.0,0.0040210914,0.5,0.5,1.0,0.9212957
++ Graph,3,315,169,hsa-mir-370,"Hepatitis B, Chronic",0.0,0.035209175,0.5,0.5,1.0,0.6162063
++ Graph,3,355,1,hsa-mir-1827,Acquired Immunodeficiency Syndrome,0.0,0.004941367,0.5,0.5,1.0,0.5677632
++ Graph,3,39,340,hsa-mir-203,Retinoblastoma,0.0,0.92448443,0.5,0.5,1.0,0.46169132
++ Graph,3,416,151,hsa-mir-448,Granulosa Cell Tumor,0.0,0.0010444118,0.5,0.5,1.0,0.9922
++ Graph,3,474,37,hsa-mir-1909,Autistic Disorder,0.0,0.44066203,0.5,0.5,1.0,0.634441
++ Graph,3,430,113,hsa-mir-3151,Dyslipidemias,0.0,0.0009955823,0.5,0.5,1.0,0.99489665
++ Graph,3,430,227,hsa-mir-3151,"Liver Cirrhosis, Biliary",0.0,0.0020802757,0.5,0.5,1.0,0.99489665
++ Graph,3,302,178,hsa-mir-1301,HIV-1,0.0,0.0044637667,0.5,0.5,1.0,0.9192463
++ Graph,3,313,266,hsa-mir-330,Myasthenia Gravis,0.0,0.005907794,0.5,0.5,1.0,0.8724372
++ Graph,3,45,379,hsa-mir-221,Vascular Diseases,0.0,0.906779,0.5,0.5,1.0,0.45247984
++ Graph,3,236,167,hsa-mir-320e,Hepatitis,0.0,0.002483399,0.5,0.5,1.0,0.88526684
++ Graph,3,299,31,hsa-mir-1234,"Arthritis, Rheumatoid",0.0,0.061323505,0.5,0.5,1.0,0.68303
++ Graph,3,352,299,hsa-mir-514a,Osteolysis,0.0,0.0037423861,0.5,0.5,1.0,0.9997589
++ Graph,3,126,208,hsa-mir-28,Leprosy,0.0,0.028432755,0.5,0.5,1.0,0.6782515
++ Graph,3,77,257,hsa-mir-27b,Moyamoya Disease,0.0,0.15793596,0.5,0.5,1.0,0.48435628
++ Graph,3,53,80,hsa-mir-449b,Chlamydia Infections,0.0,0.05032503,0.5,0.5,1.0,0.64171636
++ Graph,3,270,40,hsa-mir-608,Barrett Esophagus,0.0,0.026714941,0.5,0.5,1.0,0.80550075
++ Graph,3,392,266,hsa-mir-758,Myasthenia Gravis,0.0,0.0022076743,0.5,0.5,1.0,0.9080144
++ Graph,3,267,179,hsa-mir-520h,Hodgkin Disease,0.0,0.08534179,0.5,0.5,1.0,0.7707296
++ Graph,3,322,126,hsa-mir-500a,Esophagus,0.0,0.0044949516,0.5,0.5,1.0,0.70540464
++ Graph,3,373,173,hsa-mir-297,Hepatoblastoma,0.0,0.103078224,0.5,0.5,1.0,0.53751755
++ Graph,3,99,59,hsa-mir-589,"Carcinoma, Neuroendocrine",0.0,0.0031985024,0.5,0.5,1.0,0.99036837
++ Graph,3,194,357,hsa-mir-383,SIV Infection,0.0,0.029937752,0.5,0.5,1.0,0.6401664
++ Graph,3,221,172,hsa-mir-20b,"Hepatitis, Chronic",0.0,0.6715702,0.5,0.5,1.0,0.6843631
++ Graph,3,2,350,hsa-mir-499a,SARS Virus,0.0,0.22320685,0.5,0.5,1.0,0.62087977
++ Graph,3,426,16,hsa-mir-660,Amyloidosis,0.0,0.0066227727,0.5,0.5,1.0,0.80492556
++ Graph,3,452,182,hsa-mir-664,Hyperglycemia,0.0,0.007165899,0.5,0.5,1.0,0.789232
++ Graph,3,183,74,hsa-mir-431,Cerebral Hemorrhage,0.0,0.03205342,0.5,0.5,1.0,0.45303208
++ Graph,3,367,146,hsa-mir-630,Glioma,0.0,0.20772013,0.5,0.5,1.0,0.585517
++ Graph,3,240,332,hsa-mir-365b,Pulmonary Embolism,0.0,0.021907521,0.5,0.5,1.0,0.6725146
++ Graph,3,399,163,hsa-mir-323a,"Helplessness, Learned",0.0,0.09933106,0.5,0.5,1.0,0.7208991
++ Graph,3,438,141,hsa-mir-3148,Gastrointestinal Neoplasms,0.0,0.040509745,0.5,0.5,1.0,0.84001094
++ Graph,3,357,132,hsa-mir-211,Fibroblasts,0.0,0.0058412263,0.5,0.5,1.0,0.62600154
++ Graph,3,430,165,hsa-mir-3151,Hemangiosarcoma,0.0,0.0025150736,0.5,0.5,1.0,0.89687973
++ Graph,3,222,200,hsa-mir-218,Keratoconus,0.0,0.063228115,0.5,0.5,1.0,0.5421963
++ Graph,3,441,324,hsa-mir-600,Prion Diseases,0.0,0.014423762,0.5,0.5,1.0,0.75
++ Graph,3,417,201,hsa-mir-1287,Kidney Diseases,0.0,0.012247117,0.5,0.5,1.0,0.5920159
++ Graph,3,424,88,hsa-mir-331,Colitis,0.0,0.0036362442,0.5,0.5,1.0,0.9084946
++ Graph,3,82,235,hsa-mir-324,Lung Neoplasms,0.0,0.8681675,0.5,0.5,1.0,0.40754098
++ Graph,3,107,156,hsa-mir-942,HCMV Infection,0.0,0.0033545485,0.5,0.5,1.0,0.76083
++ Graph,3,115,239,hsa-mir-483,Lymphoma,0.0,0.7615465,0.5,0.5,1.0,0.7895372
++ Graph,3,460,268,hsa-mir-188,Myelodysplastic Syndromes,0.0,0.23755783,0.5,0.5,1.0,0.6532676
++ Graph,3,426,109,hsa-mir-660,Digestive System Neoplasms,0.0,0.009953931,0.5,0.5,1.0,0.83536017
++ Graph,3,159,61,hsa-mir-363,"Carcinoma, Oral",0.0,0.02551,0.5,0.5,1.0,0.55672985
++ Graph,3,289,157,hsa-mir-378f,HCV,0.0,0.0044333925,0.5,0.5,1.0,0.9345957
++ Graph,3,420,67,hsa-mir-33b,"Cardiomyopathy, Dilated",0.0,0.029744437,0.5,0.5,1.0,0.7767508
++ Graph,3,36,216,hsa-mir-200a,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",0.0,0.7434132,0.5,0.5,1.0,0.6143755
++ Graph,3,488,241,hsa-mir-189,"Lymphoma, Extranodal NK-T-Cell",0.0,0.0012919343,0.5,0.5,1.0,0.5872481
++ Graph,3,26,313,hsa-mir-152,Periodontitis,0.0,0.4113458,0.5,0.5,1.0,0.72741055
++ Graph,3,206,82,hsa-mir-1258,Cholesteatoma,0.0,0.00429505,0.5,0.5,1.0,0.89095604
++ Graph,3,217,314,hsa-mir-1915,Pheochromocytoma,0.0,0.012570932,0.5,0.5,1.0,0.80976367
++ Graph,3,398,95,hsa-mir-3163,Creutzfeldt-Jakob Syndrome,0.0,0.0017334555,0.5,0.5,1.0,0.9984882
++ Graph,3,190,161,hsa-mir-302a,Heart Diseases,0.0,0.18548934,0.5,0.5,1.0,0.5185047
++ Graph,3,109,22,hsa-mir-214,Anus Neoplasms,0.0,0.21034206,0.5,0.5,1.0,0.5808315
++ Graph,3,197,96,hsa-mir-147b,Crohn Disease,0.0,0.039156605,0.5,0.5,1.0,0.78751117
++ Graph,3,161,29,hsa-let-7f,Arthritis,0.0,0.24960043,0.5,0.5,1.0,0.49886638
++ Graph,3,110,289,hsa-mir-484,Neuroblastoma,0.0,0.501537,0.5,0.5,1.0,0.6656656
++ Graph,3,344,319,hsa-mir-186,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,0.0,0.10134805,0.5,0.5,1.0,0.78542316
++ Graph,3,298,345,hsa-mir-1231,Sarcoma,0.0,0.0056244857,0.5,0.5,1.0,0.90895486
++ Graph,3,114,91,hsa-mir-382,Colonic Neoplasms,0.0,0.6236143,0.5,0.5,1.0,0.6861726
++ Graph,3,168,2,hsa-mir-497,ACTH-Secreting Pituitary Adenoma,0.0,0.25419158,0.5,0.5,1.0,0.70966625
++ Graph,3,223,344,hsa-mir-22,Salivary Gland Neoplasms,0.0,0.82862896,0.5,0.5,1.0,0.60073936
++ Graph,3,86,278,hsa-mir-345,Myotonic Dystrophy,0.0,0.27607733,0.5,0.5,1.0,0.76687676
++ Graph,3,212,57,hsa-mir-147a,"Carcinoma, Endometrioid",0.0,0.01210497,0.5,0.5,1.0,0.82662666
++ Graph,3,412,380,hsa-mir-501,Vitiligo,0.0,0.005705542,0.5,0.5,1.0,0.9289126
++ Graph,3,183,60,hsa-mir-431,"Carcinoma, Non-Small-Cell Lung",0.0,0.79162264,0.5,0.5,1.0,0.7019121
++ Graph,3,71,24,hsa-mir-18b,"Aortic Aneurysm, Abdominal",0.0,0.061234728,0.5,0.5,1.0,0.72211313
++ Graph,3,477,305,hsa-mir-449c,Pain,0.0,0.0039673564,0.5,0.5,1.0,0.9094976
++ Graph,3,229,44,hsa-mir-302b,Bladder Neoplasms,0.0,0.18361963,0.5,0.5,1.0,0.5400715
++ Graph,3,362,140,hsa-mir-941,"Gastritis, Atrophic",0.0,0.0013843159,0.5,0.5,1.0,0.6483799
++ Graph,3,100,376,hsa-mir-619,Urinary Bladder Neoplasms,0.0,0.6156415,0.5,0.5,1.0,0.60182416
++ Graph,3,233,122,hsa-mir-320a,Eosinophilic Esophagitis,0.0,0.6067126,0.5,0.5,1.0,0.83832157
++ Graph,3,200,103,hsa-mir-326,Diabetes Complications,0.0,0.01855334,0.5,0.5,1.0,0.5806391
++ Graph,3,172,82,hsa-mir-296,Cholesteatoma,0.0,0.06408254,0.5,0.5,1.0,0.6195065
++ Graph,3,37,95,hsa-mir-200b,Creutzfeldt-Jakob Syndrome,0.0,0.32356805,0.5,0.5,1.0,0.33233154
++ Graph,3,333,223,hsa-mir-527,"Lichen Planus, Oral",0.0,0.0059615807,0.5,0.5,1.0,0.91924596
++ Graph,3,111,150,hsa-mir-503,Graft vs Host Disease,0.0,0.008802306,0.5,0.5,1.0,0.6782515
++ Graph,3,135,76,hsa-mir-491,Cerebral Ischemia,0.0,0.080650255,0.5,0.5,1.0,0.62525153
++ Graph,3,395,305,hsa-mir-548c,Pain,0.0,0.0041054487,0.5,0.5,1.0,0.6582097
++ Graph,3,232,351,hsa-mir-3186,Schistosomiasis,0.0,0.0020117671,0.5,0.5,1.0,0.9999998
++ Graph,3,367,119,hsa-mir-630,Endometriosis,0.0,0.57703936,0.5,0.5,1.0,0.642838
++ Graph,3,392,63,hsa-mir-758,"Carcinoma, Small Cell",0.0,0.011129153,0.5,0.5,1.0,0.5747889
++ Graph,3,104,241,hsa-mir-655,"Lymphoma, Extranodal NK-T-Cell",0.0,0.0017882542,0.5,0.5,1.0,0.9308126
++ Graph,3,127,116,hsa-mir-301a,Eczema,0.0,0.019399835,0.5,0.5,1.0,0.5422063
++ Graph,3,122,136,hsa-mir-139,Fragile X Syndrome,0.0,0.035517182,0.5,0.5,1.0,0.70540464
++ Graph,3,183,82,hsa-mir-431,Cholesteatoma,0.0,0.014460296,0.5,0.5,1.0,0.64685154
++ Graph,3,207,271,hsa-mir-1290,Myocardial Ischemia,0.0,0.02752489,0.5,0.5,1.0,0.6791128
++ Graph,3,104,32,hsa-mir-655,Asthma,0.0,0.07296214,0.5,0.5,1.0,0.7705291
++ Graph,3,335,112,hsa-mir-602,Drug-Induced Liver Injury,0.0,0.011503809,0.5,0.5,1.0,0.85561275
++ Graph,3,151,306,hsa-mir-509,Pancreatic Neoplasms,0.0,0.42419976,0.5,0.5,1.0,0.67359203
++ Graph,3,36,190,hsa-mir-200a,Inflammation,0.0,0.9150319,0.5,0.5,1.0,0.57965076
++ Graph,3,399,249,hsa-mir-323a,Marek Disease,0.0,0.011496612,0.5,0.5,1.0,0.71564984
++ Graph,3,329,292,hsa-mir-518b,"Neuroma, Acoustic",0.0,0.0051985187,0.5,0.5,1.0,0.9255786
++ Graph,3,80,213,hsa-mir-30c,"Leukemia, lymphoblastic, Acute",0.0,0.09537313,0.5,0.5,1.0,0.5808315
++ Graph,3,168,234,hsa-mir-497,"Lung Diseases, Interstitial",0.0,0.52252847,0.5,0.5,1.0,0.6466875
++ Graph,3,93,76,hsa-mir-452,Cerebral Ischemia,0.0,0.059198182,0.5,0.5,1.0,0.9158649
++ Graph,3,96,341,hsa-mir-519a,Rhabdomyosarcoma,0.0,0.007842346,0.5,0.5,1.0,0.7939739
++ Graph,3,235,350,hsa-mir-320d,SARS Virus,0.0,0.040695567,0.5,0.5,1.0,0.6724489
++ Graph,3,146,270,hsa-mir-590,Myocardial Infarction,0.0,0.15647621,0.5,0.5,1.0,0.7843593
++ Graph,3,144,38,hsa-mir-181c,Autoimmune Diseases,0.0,0.072088495,0.5,0.5,1.0,0.57764554
++ Graph,3,19,288,hsa-mir-208b,Neurilemmoma,0.0,0.020962153,0.5,0.5,1.0,0.5998256
++ Graph,3,338,246,hsa-mir-636,"Lymphoma, Primary Effusion",0.0,0.016320167,0.5,0.5,1.0,0.6778119
++ Graph,3,400,219,hsa-mir-329,"Leukemia, Myeloid, Chronic-Phase",0.0,0.012435018,0.5,0.5,1.0,0.8436909
++ Graph,3,3,84,hsa-mir-198,Chordoma,0.0,0.04142342,0.5,0.5,1.0,0.5352956
++ Graph,3,47,346,hsa-mir-25,"Sarcoma, Ewing",0.0,0.58622646,0.5,0.5,1.0,0.48842722
++ Graph,3,144,375,hsa-mir-181c,"Tuberculosis, Pulmonary",0.0,0.82349294,0.5,0.5,1.0,0.7610364
++ Graph,3,15,311,hsa-mir-133a,"Pemphigus, Benign Familial",0.0,0.30679238,0.5,0.5,1.0,0.5421963
++ Graph,3,51,242,hsa-mir-429,"Lymphoma, Large B-Cell, Diffuse",0.0,0.21916178,0.5,0.5,1.0,0.42160583
++ Graph,3,131,103,hsa-mir-376a,Diabetes Complications,0.0,0.009198025,0.5,0.5,1.0,0.79848254
++ Graph,3,20,123,hsa-mir-103a,Ependymoma,0.0,0.39834163,0.5,0.5,1.0,0.7208991
++ Graph,3,264,273,hsa-mir-520a,Myocarditis,0.0,0.02002907,0.5,0.5,1.0,0.7200149
++ Graph,3,360,39,hsa-mir-151,Azoospermia,0.0,0.23849533,0.5,0.5,1.0,0.5267825
++ Graph,3,449,139,hsa-mir-935,Gastric Neoplasms,0.0,0.007989673,0.5,0.5,1.0,0.8207009
++ Graph,3,271,336,hsa-mir-625,Renal Insufficiency,0.0,0.03695859,0.5,0.5,1.0,0.8330248
++ Graph,3,110,210,hsa-mir-484,"Leukemia, Acute",0.0,0.008568799,0.5,0.5,1.0,0.73026633
++ Graph,3,158,301,hsa-mir-346,Osteosarcoma,0.0,0.18467255,0.5,0.5,1.0,0.7390497
++ Graph,3,248,248,hsa-mir-4306,Lymphoproliferative Disorders,0.0,0.0014194037,0.5,0.5,1.0,0.99173176
++ Graph,3,328,99,hsa-mir-517c,"Cystitis, Interstitial",0.0,0.22844534,0.5,0.5,1.0,0.6447725
++ Graph,3,167,144,hsa-mir-23a,Glioblastoma,0.0,0.9794501,0.5,0.5,1.0,0.621709
++ Graph,3,396,68,hsa-mir-1260a,"Cardiomyopathy, Hypertrophic",0.0,0.03520836,0.5,0.5,1.0,0.83957875
++ Graph,3,226,229,hsa-mir-24,"Liver Diseases, Alcoholic",0.0,0.22717048,0.5,0.5,1.0,0.42069554
++ Graph,3,441,362,hsa-mir-600,Stomach Diseases,0.0,0.002083864,0.5,0.5,1.0,0.99645
++ Graph,3,192,133,hsa-mir-372,Fibrosarcoma,0.0,0.1839485,0.5,0.5,1.0,0.19095623
++ Graph,3,421,200,hsa-mir-384,Keratoconus,0.0,0.0018048151,0.5,0.5,1.0,0.6782515
++ Graph,3,427,353,hsa-mir-640,"Scleroderma, Localized",0.0,0.0048437887,0.5,0.5,1.0,0.90768236
++ Graph,3,344,61,hsa-mir-186,"Carcinoma, Oral",0.0,0.026074445,0.5,0.5,1.0,0.715936
++ Graph,3,469,231,hsa-mir-616,Liver Neoplasms,0.0,0.013253499,0.5,0.5,1.0,0.8929232
++ Graph,3,368,276,hsa-mir-1179,Myopia,0.0,0.008246413,0.5,0.5,1.0,0.83999825
++ Graph,3,23,312,hsa-mir-126,Periodontal Diseases,0.0,0.6275478,0.5,0.5,1.0,0.52177984
++ Graph,3,66,31,hsa-mir-1302,"Arthritis, Rheumatoid",0.0,0.08232144,0.5,0.5,1.0,0.64536
++ Graph,3,291,167,hsa-mir-378h,Hepatitis,0.0,0.0047634575,0.5,0.5,1.0,0.953749
++ Graph,3,487,259,hsa-mir-938,Multiple Myeloma,0.0,0.073854044,0.5,0.5,1.0,0.62945366
++ Graph,3,10,166,hsa-mir-150,Hematologic Neoplasms,0.0,0.50742555,0.5,0.5,1.0,0.54017985
++ Graph,3,66,187,hsa-mir-1302,Hypopharyngeal Neoplasms,0.0,0.0009717872,0.5,0.5,1.0,0.7530248
++ Graph,3,287,109,hsa-mir-378d,Digestive System Neoplasms,0.0,0.011410623,0.5,0.5,1.0,0.8775104
++ Graph,3,259,85,hsa-mir-516a,Choriocarcinoma,0.0,0.014372686,0.5,0.5,1.0,0.844406
++ Graph,3,445,215,hsa-mir-654,"Leukemia, Lymphocytic, Chronic, B-Cell",0.0,0.1340409,0.5,0.5,1.0,0.6825144
++ Graph,3,440,284,hsa-mir-557,"Neoplasms, Squamous Cell",0.0,0.30194014,0.5,0.5,1.0,0.6007732
++ Graph,3,305,239,hsa-mir-134,Lymphoma,0.0,0.64274544,0.5,0.5,1.0,0.59776187
++ Graph,3,64,135,hsa-mir-125b,Focal Epithelial Hyperplasia,0.0,0.4461177,0.5,0.5,1.0,0.3196963
++ Graph,3,444,356,hsa-mir-642a,Sezary Syndrome,0.0,0.0029282114,0.5,0.5,1.0,0.96434367
++ Graph,3,229,300,hsa-mir-302b,Osteoporosis,0.0,0.20615223,0.5,0.5,1.0,0.30890626
++ Graph,3,30,90,hsa-mir-183,Colon Neoplasms,0.0,0.22233222,0.5,0.5,1.0,0.3312298
++ Graph,3,294,302,hsa-mir-542,Osteosarcoma ,0.0,0.043736808,0.5,0.5,1.0,0.46679997
++ Graph,3,106,348,hsa-mir-744,"Sarcoma, Kaposi",0.0,0.22267129,0.5,0.5,1.0,0.5986996
++ Graph,3,454,255,hsa-mir-933,Metabolic Diseases,0.0,0.0040679695,0.5,0.5,1.0,0.99997646
++ Graph,3,339,258,hsa-mir-637,Multiple Endocrine Neoplasia Type 1,0.0,0.01140895,0.5,0.5,1.0,0.57544625
++ Graph,3,172,28,hsa-mir-296,"Arrhythmias, Cardiac",0.0,0.038550563,0.5,0.5,1.0,0.5449808
++ Graph,3,387,106,hsa-mir-1286,"Diabetes Mellitus, Type 2",0.0,0.075517796,0.5,0.5,1.0,0.7609226
++ Graph,3,56,267,hsa-mir-95,Mycosis Fungoides,0.0,0.07480599,0.5,0.5,1.0,0.5600723
++ Graph,3,7,287,hsa-mir-141,Nervous System Diseases,0.0,0.23507771,0.5,0.5,1.0,0.53432983
++ Graph,3,38,345,hsa-mir-200c,Sarcoma,0.0,0.36828244,0.5,0.5,1.0,0.47877985
++ Graph,3,304,75,hsa-mir-130b,Cerebral Infarction,0.0,0.13304074,0.5,0.5,1.0,0.6740375
++ Graph,3,346,206,hsa-mir-3940,Leiomyoma,0.0,0.094949804,0.5,0.5,1.0,0.5850237
++ Graph,3,493,142,hsa-mir-944,Gerstmann-Straussler-Scheinker Disease,0.0,0.0057476163,0.5,0.5,1.0,0.9991535
++ Graph,3,341,96,hsa-mir-92,Crohn Disease,0.0,0.023301098,0.5,0.5,1.0,0.8600675
++ Graph,3,285,85,hsa-mir-378b,Choriocarcinoma,0.0,0.0074977856,0.5,0.5,1.0,0.7623157
++ Graph,3,480,370,hsa-mir-551a,Tongue Neoplasms,0.0,0.028057253,0.5,0.5,1.0,0.72400427
++ Graph,3,111,52,hsa-mir-503,Carcinoma,0.0,0.28761303,0.5,0.5,1.0,0.770579
++ Graph,3,433,261,hsa-mir-513c,"Muscular Disorders, Atrophic",0.0,0.5783941,0.5,0.5,1.0,0.7329266
++ Graph,3,443,276,hsa-mir-611,Myopia,0.0,0.007310487,0.5,0.5,1.0,0.86468554
++ Graph,3,235,324,hsa-mir-320d,Prion Diseases,0.0,0.023991747,0.5,0.5,1.0,0.66252947
++ Graph,3,199,43,hsa-mir-708,Biliary Tract Neoplasms,0.0,0.4850056,0.5,0.5,1.0,0.69530475
++ Graph,3,18,90,hsa-mir-155,Colon Neoplasms,0.0,0.7851829,0.5,0.5,1.0,0.3115
++ Graph,3,361,13,hsa-mir-494,Albuminuria,0.0,0.041021373,0.5,0.5,1.0,0.5386063
++ Graph,3,249,190,hsa-mir-450a,Inflammation,0.0,0.010555733,0.5,0.5,1.0,0.88633513
++ Graph,3,283,241,hsa-mir-2861,"Lymphoma, Extranodal NK-T-Cell",0.0,0.0015495414,0.5,0.5,1.0,0.9261621
++ Graph,3,422,117,hsa-mir-487a,"Encephalomyelitis, Autoimmune, Experimental",0.0,0.0006670013,0.5,0.5,1.0,0.91409373
++ Graph,3,219,9,hsa-mir-200,Adrenocortical Adenoma,0.0,0.10389885,0.5,0.5,1.0,0.67094135
++ Graph,3,447,160,hsa-mir-662,"Heart Defects, Congenital",0.0,0.011530312,0.5,0.5,1.0,0.89335144
++ Graph,3,64,50,hsa-mir-125b,Burkitt Lymphoma,0.0,0.82156456,0.5,0.5,1.0,0.41021633
++ Graph,3,76,321,hsa-mir-27a,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,0.0,0.18895064,0.5,0.5,1.0,0.44008154
++ Graph,3,106,157,hsa-mir-744,HCV,0.0,0.0066927653,0.5,0.5,1.0,0.96071
++ Graph,3,376,34,hsa-mir-624,Atherosclerosis,0.0,0.09664199,0.5,0.5,1.0,0.48877543
++ Graph,3,33,124,hsa-mir-193b,Erythropoiesis,0.0,0.08951981,0.5,0.5,1.0,0.6302378
++ Graph,3,424,370,hsa-mir-331,Tongue Neoplasms,0.0,0.041399654,0.5,0.5,1.0,0.76989776
++ Graph,3,248,87,hsa-mir-4306,Cocaine-Related Disorders,0.0,0.016407011,0.5,0.5,1.0,0.8572412
++ Graph,3,351,142,hsa-mir-1285,Gerstmann-Straussler-Scheinker Disease,0.0,0.0044945227,0.5,0.5,1.0,0.9991535
++ Graph,3,93,306,hsa-mir-452,Pancreatic Neoplasms,0.0,0.8504301,0.5,0.5,1.0,0.5447595
++ Graph,3,258,266,hsa-mir-515,Myasthenia Gravis,0.0,0.0056533506,0.5,0.5,1.0,0.84008414
++ Graph,3,345,382,hsa-mir-337,Wounds and Injuries,0.0,0.021589467,0.5,0.5,1.0,0.68304497
++ Graph,3,162,70,hsa-let-7g,Carotid Artery Diseases,0.0,0.2623536,0.5,0.5,1.0,0.42510468
++ Graph,3,71,329,hsa-mir-18b,Psoriasis,0.0,0.6400797,0.5,0.5,1.0,0.691015
++ Graph,3,277,281,hsa-mir-874,Neoplasms,0.0,0.4647897,0.5,0.5,1.0,0.6434314
++ Graph,3,486,193,hsa-mir-610,Intellectual Disability,0.0,0.0017164389,0.5,0.5,1.0,0.91924477
++ Graph,3,152,247,hsa-mir-765,"Lymphoma, T-Cell",0.0,0.0068129664,0.5,0.5,1.0,0.8782758
++ Graph,3,260,147,hsa-mir-516b,Glomerulonephritis,0.0,0.035105415,0.5,0.5,1.0,0.5101228
++ Graph,3,363,52,hsa-mir-32,Carcinoma,0.0,0.70379484,0.5,0.5,1.0,0.54434544
++ Graph,3,88,342,hsa-mir-362,"Rhinitis, Allergic, Perennial",0.0,0.32543698,0.5,0.5,1.0,0.49103928
++ Graph,3,220,120,hsa-mir-202,Endomyocardial Fibrosis,0.0,0.0148966415,0.5,0.5,1.0,0.8827484
++ Graph,3,397,279,hsa-mir-1305,Nasal Polyps,0.0,0.001359821,0.5,0.5,1.0,0.9994844
++ Graph,3,466,200,hsa-mir-1256,Keratoconus,0.0,0.0012826328,0.5,0.5,1.0,0.999821
++ Graph,3,384,258,hsa-mir-873,Multiple Endocrine Neoplasia Type 1,0.0,0.0071142474,0.5,0.5,1.0,0.93333066
++ Graph,3,352,246,hsa-mir-514a,"Lymphoma, Primary Effusion",0.0,0.019415094,0.5,0.5,1.0,0.8187872
++ Graph,3,58,199,hsa-let-7e,Keloid,0.0,0.19088297,0.5,0.5,1.0,0.53402984
++ Graph,3,68,234,hsa-mir-148a,"Lung Diseases, Interstitial",0.0,0.6977379,0.5,0.5,1.0,0.5793723
++ Graph,3,287,121,hsa-mir-378d,"Endothelium, Vascular",0.0,0.00809112,0.5,0.5,1.0,0.9543295
++ Graph,3,335,149,hsa-mir-602,Gout,0.0,0.43065313,0.5,0.5,1.0,0.61752224
++ Graph,3,317,129,hsa-mir-379,Fatty Liver,0.0,0.16096629,0.5,0.5,1.0,0.6041064
++ Graph,3,468,321,hsa-mir-521,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,0.0,0.0063233557,0.5,0.5,1.0,0.8985919
++ Graph,3,66,321,hsa-mir-1302,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,0.0,0.004489936,0.5,0.5,1.0,0.7471558
++ Graph,3,113,172,hsa-mir-130a,"Hepatitis, Chronic",0.0,0.7090431,0.5,0.5,1.0,0.55076313
++ Graph,3,268,299,hsa-mir-526a,Osteolysis,0.0,0.004707854,0.5,0.5,1.0,0.94815
++ Graph,3,110,112,hsa-mir-484,Drug-Induced Liver Injury,0.0,0.018139925,0.5,0.5,1.0,0.62602234
++ Graph,3,358,27,hsa-mir-504,Aortic Valve Stenosis,0.0,0.008001385,0.5,0.5,1.0,0.9387109
++ Graph,3,244,191,hsa-mir-411,Inflammatory Bowel Diseases,0.0,0.0057408134,0.5,0.5,1.0,0.7548921
++ Graph,3,91,46,hsa-mir-421,Brain Injury,0.0,0.017274829,0.5,0.5,1.0,0.7803788
++ Graph,3,106,237,hsa-mir-744,Lupus Nephritis,0.0,0.05844058,0.5,0.5,1.0,0.83208036
++ Graph,3,407,16,hsa-mir-136,Amyloidosis,0.0,0.0094415285,0.5,0.5,1.0,0.5429558
++ Graph,3,197,72,hsa-mir-147b,Central Nervous System Diseases,0.0,0.012521386,0.5,0.5,1.0,0.68304497
++ Graph,3,133,54,hsa-mir-376c,"Carcinoma, Ductal, Breast",0.0,0.011225999,0.5,0.5,1.0,0.69583106
++ Graph,3,270,251,hsa-mir-608,Medulloblastoma,0.0,0.5603811,0.5,0.5,1.0,0.6529592
++ Graph,3,350,61,hsa-mir-124a,"Carcinoma, Oral",0.0,0.0032851307,0.5,0.5,1.0,0.96339655
++ Graph,3,80,273,hsa-mir-30c,Myocarditis,0.0,0.21595007,0.5,0.5,1.0,0.6196374
++ Graph,3,388,181,hsa-mir-1322,Huntington Disease,0.0,0.0067255017,0.5,0.5,1.0,0.90949965
++ Graph,3,232,254,hsa-mir-3186,Mesothelioma,0.0,0.04394118,0.5,0.5,1.0,0.7859984
++ Graph,3,472,270,hsa-mir-1266,Myocardial Infarction,0.0,0.07749008,0.5,0.5,1.0,0.7121257
++ Graph,3,151,97,hsa-mir-509,Cryptosporidium,0.0,0.025867678,0.5,0.5,1.0,0.6724489
++ Graph,3,151,48,hsa-mir-509,Brain Neoplasms,0.0,0.023988687,0.5,0.5,1.0,0.7199285
++ Graph,3,144,204,hsa-mir-181c,Kidney Neoplasms,0.0,0.29620528,0.5,0.5,1.0,0.5946723
++ Graph,3,372,298,hsa-mir-216b,Osteoarthritis,0.0,0.11636286,0.5,0.5,1.0,0.5045755
++ Graph,3,38,164,hsa-mir-200c,Hemangioma,0.0,0.24190006,0.5,0.5,1.0,0.5085164
++ Graph,3,139,80,hsa-mir-107,Chlamydia Infections,0.0,0.20132096,0.5,0.5,1.0,0.63615584
++ Graph,3,214,289,hsa-mir-181,Neuroblastoma,0.0,0.21382552,0.5,0.5,1.0,0.55384886
++ Graph,3,173,125,hsa-mir-422a,Esophageal Neoplasms,0.0,0.568409,0.5,0.5,1.0,0.51306593
++ Graph,3,57,147,hsa-mir-99b,Glomerulonephritis,0.0,0.119065225,0.5,0.5,1.0,0.4888224
++ Graph,3,326,195,hsa-mir-512,Intracranial Aneurysm,0.0,0.013901209,0.5,0.5,1.0,0.82706225
++ Graph,3,360,356,hsa-mir-151,Sezary Syndrome,0.0,0.005626422,0.5,0.5,1.0,0.45317984
++ Graph,3,147,71,hsa-mir-9,Cataract,0.0,0.23486881,0.5,0.5,1.0,0.31333148
++ Graph,3,326,267,hsa-mir-512,Mycosis Fungoides,0.0,0.006692708,0.5,0.5,1.0,0.89177287
++ Graph,3,347,14,hsa-mir-451b,Alopecia,0.0,0.006282753,0.5,0.5,1.0,0.8227178
++ Graph,3,105,316,hsa-mir-7,Pituitary Neoplasms,0.0,0.66849405,0.5,0.5,1.0,0.5414723
++ Graph,3,127,367,hsa-mir-301a,Synapses,0.0,0.028726889,0.5,0.5,1.0,0.5842563
++ Graph,3,45,263,hsa-mir-221,"Muscular Dystrophy, Duchenne",0.0,0.8832494,0.5,0.5,1.0,0.46956545
++ Graph,3,476,47,hsa-mir-1228,Brain Ischemia,0.0,0.002569329,0.5,0.5,1.0,0.98695767
++ Graph,3,219,192,hsa-mir-200,"Influenza, Human",0.0,0.0118759405,0.5,0.5,1.0,0.97642785
++ Graph,3,422,198,hsa-mir-487a,Ischemic Preconditioning,0.0,0.0035019158,0.5,0.5,1.0,0.9026277
++ Graph,3,258,204,hsa-mir-515,Kidney Neoplasms,0.0,0.036158428,0.5,0.5,1.0,0.7177867
++ Graph,3,485,160,hsa-mir-605,"Heart Defects, Congenital",0.0,0.010451875,0.5,0.5,1.0,0.91924477
++ Graph,3,77,209,hsa-mir-27b,Leukemia,0.0,0.8720674,0.5,0.5,1.0,0.7078327
++ Graph,3,269,58,hsa-mir-584,"Carcinoma, Hepatocellular",0.0,0.98367345,0.5,0.5,1.0,0.59092647
++ Graph,3,48,25,hsa-mir-26b,"Aortic Aneurysm, Thoracic",0.0,0.24008366,0.5,0.5,1.0,0.57440466
++ Graph,3,161,172,hsa-let-7f,"Hepatitis, Chronic",0.0,0.79692614,0.5,0.5,1.0,0.59515643
++ Graph,3,416,111,hsa-mir-448,Down Syndrome,0.0,0.0009861229,0.5,0.5,1.0,0.99665
++ Graph,3,460,155,hsa-mir-188,HBV Infection,0.0,0.011509912,0.5,0.5,1.0,0.70900536
++ Graph,3,476,327,hsa-mir-1228,Prostatic Neoplasms,0.0,0.54342204,0.5,0.5,1.0,0.55384886
++ Graph,3,171,4,hsa-mir-127,Acute Lung Injury,0.0,0.099594414,0.5,0.5,1.0,0.7530298
++ Graph,3,11,72,hsa-mir-15a,Central Nervous System Diseases,0.0,0.4309381,0.5,0.5,1.0,0.57058156
++ Graph,3,288,54,hsa-mir-378e,"Carcinoma, Ductal, Breast",0.0,0.002975853,0.5,0.5,1.0,0.84543765
++ Graph,3,185,198,hsa-mir-539,Ischemic Preconditioning,0.0,0.016060848,0.5,0.5,1.0,0.95411396
++ Graph,3,157,263,hsa-mir-19a,"Muscular Dystrophy, Duchenne",0.0,0.66818404,0.5,0.5,1.0,0.50032234
++ Graph,3,53,140,hsa-mir-449b,"Gastritis, Atrophic",0.0,0.026873251,0.5,0.5,1.0,0.59746635
++ Graph,3,392,58,hsa-mir-758,"Carcinoma, Hepatocellular",0.0,0.9726467,0.5,0.5,1.0,0.47559828
++ Graph,3,11,300,hsa-mir-15a,Osteoporosis,0.0,0.48585117,0.5,0.5,1.0,0.49430627
++ Graph,3,340,160,hsa-mir-657,"Heart Defects, Congenital",0.0,0.015351466,0.5,0.5,1.0,0.89335144
++ Graph,3,81,309,hsa-mir-320c,Parkinson Disease,0.0,0.14341892,0.5,0.5,1.0,0.70527965
++ Graph,3,400,167,hsa-mir-329,Hepatitis,0.0,0.0032941236,0.5,0.5,1.0,0.9215008
++ Graph,3,162,65,hsa-let-7g,Cardiomegaly,0.0,0.44503778,0.5,0.5,1.0,0.5145723
++ Graph,3,351,291,hsa-mir-1285,Neurofibromatosis 2,0.0,0.0030509823,0.5,0.5,1.0,0.9741606
++ Graph,3,226,204,hsa-mir-24,Kidney Neoplasms,0.0,0.6097317,0.5,0.5,1.0,0.449966
++ Graph,3,119,222,hsa-mir-106b,"Leukoplakia, Oral",0.0,0.38720918,0.5,0.5,1.0,0.47093153
++ Graph,3,81,50,hsa-mir-320c,Burkitt Lymphoma,0.0,0.005986175,0.5,0.5,1.0,0.79711574
++ Graph,3,369,89,hsa-mir-1273c,"Colitis, Ulcerative",0.0,0.016985333,0.5,0.5,1.0,0.44802368
++ Graph,3,294,276,hsa-mir-542,Myopia,0.0,0.06582092,0.5,0.5,1.0,0.68873346
++ Graph,3,33,162,hsa-mir-193b,Heart Failure,0.0,0.97782785,0.5,0.5,1.0,0.60100794
++ Graph,3,197,369,hsa-mir-147b,Thyroid Neoplasms,0.0,0.36138275,0.5,0.5,1.0,0.6057505
++ Graph,3,177,328,hsa-mir-486,PRRSV Infection,0.0,0.2547455,0.5,0.5,1.0,0.7299733
++ Graph,3,398,281,hsa-mir-3163,Neoplasms,0.0,0.3454828,0.5,0.5,1.0,0.5825424
++ Graph,3,32,253,hsa-mir-192,Meningioma,0.0,0.36813635,0.5,0.5,1.0,0.50371635
++ Graph,3,454,351,hsa-mir-933,Schistosomiasis,0.0,0.0026195366,0.5,0.5,1.0,0.99997646
++ Graph,3,482,114,hsa-mir-577,Dyspepsia,0.0,0.007493185,0.5,0.5,1.0,0.601897
++ Graph,3,413,151,hsa-mir-583,Granulosa Cell Tumor,0.0,0.0027098646,0.5,0.5,1.0,0.944536
++ Graph,3,284,227,hsa-mir-3196,"Liver Cirrhosis, Biliary",0.0,0.0023753636,0.5,0.5,1.0,0.953749
++ Graph,3,249,226,hsa-mir-450a,Liver Cirrhosis,0.0,0.1848827,0.5,0.5,1.0,0.55384886
++ Graph,3,316,258,hsa-mir-371,Multiple Endocrine Neoplasia Type 1,0.0,0.0062650945,0.5,0.5,1.0,0.90015584
++ Graph,3,176,255,hsa-mir-328,Metabolic Diseases,0.0,0.06147191,0.5,0.5,1.0,0.5421963
++ Graph,3,108,163,hsa-mir-100,"Helplessness, Learned",0.0,0.52134466,0.5,0.5,1.0,0.5071058
++ Graph,3,152,220,hsa-mir-765,"Leukemia, Promyelocytic, Acute",0.0,0.0070741912,0.5,0.5,1.0,0.799608
++ Graph,3,84,227,hsa-mir-33a,"Liver Cirrhosis, Biliary",0.0,0.0106221605,0.5,0.5,1.0,0.8667677
++ Graph,3,352,236,hsa-mir-514a,"Lupus Erythematosus, Systemic",0.0,0.093313545,0.5,0.5,1.0,0.64459395
++ Graph,3,178,199,hsa-mir-519b,Keloid,0.0,0.003700366,0.5,0.5,1.0,0.7532989
++ Graph,3,34,267,hsa-mir-194,Mycosis Fungoides,0.0,0.10380129,0.5,0.5,1.0,0.45247233
++ Graph,3,74,298,hsa-mir-19b,Osteoarthritis,0.0,0.7119366,0.5,0.5,1.0,0.3562889
++ Graph,3,303,347,hsa-mir-1303,"Sarcoma, Ewing's",0.0,0.007877832,0.5,0.5,1.0,0.6309715
++ Graph,3,472,146,hsa-mir-1266,Glioma,0.0,0.17860267,0.5,0.5,1.0,0.6004131
++ Graph,3,118,150,hsa-let-7d,Graft vs Host Disease,0.0,0.1481667,0.5,0.5,1.0,0.6485956
++ Graph,3,292,123,hsa-mir-378i,Ependymoma,0.0,0.1403545,0.5,0.5,1.0,0.6210656
++ Graph,3,133,143,hsa-mir-376c,Giant Cell Tumors,0.0,0.01957785,0.5,0.5,1.0,0.61932886
++ Graph,3,476,83,hsa-mir-1228,Chondrodysplasia Punctata,0.0,0.006241274,0.5,0.5,1.0,0.717167
++ Graph,3,444,323,hsa-mir-642a,"Pregnancy, Ectopic",0.0,0.1496269,0.5,0.5,1.0,0.64396244
++ Graph,3,359,229,hsa-mir-885,"Liver Diseases, Alcoholic",0.0,0.014757053,0.5,0.5,1.0,0.85980266
++ Graph,3,262,85,hsa-mir-519d,Choriocarcinoma,0.0,0.014581689,0.5,0.5,1.0,0.6411083
++ Graph,3,119,337,hsa-mir-106b,Reperfusion Injury,0.0,0.8992041,0.5,0.5,1.0,0.5343272
++ Graph,3,30,145,hsa-mir-183,Glioblastoma ,0.0,0.15917023,0.5,0.5,1.0,0.37615
++ Graph,3,444,343,hsa-mir-642a,RNA Virus Infections,0.0,0.0038816694,0.5,0.5,1.0,0.9993283
++ Graph,3,58,171,hsa-let-7e,"Hepatitis C, Chronic",0.0,0.1540229,0.5,0.5,1.0,0.73026633
++ Graph,3,228,195,hsa-mir-299,Intracranial Aneurysm,0.0,0.022638243,0.5,0.5,1.0,0.6476631
++ Graph,3,322,8,hsa-mir-500a,Adrenal Cortex Neoplasms,0.0,0.05624538,0.5,0.5,1.0,0.5852362
++ Graph,3,490,187,hsa-mir-550b,Hypopharyngeal Neoplasms,0.0,0.0008945134,0.5,0.5,1.0,0.91425836
++ Graph,3,58,61,hsa-let-7e,"Carcinoma, Oral",0.0,0.17261362,0.5,0.5,1.0,0.54307985
++ Graph,3,332,27,hsa-mir-526b,Aortic Valve Stenosis,0.0,0.010322384,0.5,0.5,1.0,0.7274604
++ Graph,3,364,366,hsa-mir-518c,"Supranuclear Palsy, Progressive",0.0,0.0131216105,0.5,0.5,1.0,0.85606885
++ Graph,3,29,295,hsa-mir-182,Obesity,0.0,0.6422577,0.5,0.5,1.0,0.6156558
++ Graph,3,178,158,hsa-mir-519b,Head and Neck Neoplasms,0.0,0.44609496,0.5,0.5,1.0,0.6402019
++ Graph,3,172,342,hsa-mir-296,"Rhinitis, Allergic, Perennial",0.0,0.4141186,0.5,0.5,1.0,0.7422017
++ Graph,3,206,97,hsa-mir-1258,Cryptosporidium,0.0,0.012338895,0.5,0.5,1.0,0.9279431
++ Graph,3,176,277,hsa-mir-328,Myositis Ossificans,0.0,0.077933185,0.5,0.5,1.0,0.5421963
++ Graph,3,192,179,hsa-mir-372,Hodgkin Disease,0.0,0.39854094,0.5,0.5,1.0,0.6236689
++ Graph,3,426,264,hsa-mir-660,"Muscular Dystrophy, Facioscapulohumeral",0.0,0.06935353,0.5,0.5,1.0,0.73325133
++ Graph,3,74,10,hsa-mir-19b,Adrenocortical Carcinoma,0.0,0.9755525,0.5,0.5,1.0,0.5493294
++ Graph,3,372,141,hsa-mir-216b,Gastrointestinal Neoplasms,0.0,0.14777648,0.5,0.5,1.0,0.66960996
++ Graph,3,232,349,hsa-mir-3186,"Sarcoma, Synovial",0.0,0.0062874467,0.5,0.5,1.0,0.80774194
++ Graph,3,137,372,hsa-mir-199a,Toxoplasma,0.0,0.42469242,0.5,0.5,1.0,0.36424553
++ Graph,3,48,347,hsa-mir-26b,"Sarcoma, Ewing's",0.0,0.23911443,0.5,0.5,1.0,0.58255154
++ Graph,3,126,176,hsa-mir-28,HIV Infection,0.0,0.08139725,0.5,0.5,1.0,0.45265
++ Graph,3,303,126,hsa-mir-1303,Esophagus,0.0,0.001827561,0.5,0.5,1.0,0.9999884
++ Graph,3,25,90,hsa-mir-151a,Colon Neoplasms,0.0,0.13174173,0.5,0.5,1.0,0.7705139
++ Graph,3,91,168,hsa-mir-421,Hepatitis B,0.0,0.49231476,0.5,0.5,1.0,0.6117158
++ Graph,3,20,280,hsa-mir-103a,Nasopharyngeal Neoplasms,0.0,0.9219611,0.5,0.5,1.0,0.8710867
++ Graph,3,391,68,hsa-mir-617,"Cardiomyopathy, Hypertrophic",0.0,0.039805632,0.5,0.5,1.0,0.8716605
++ Graph,3,213,353,hsa-mir-151b,"Scleroderma, Localized",0.0,0.011643782,0.5,0.5,1.0,0.87685466
++ Graph,3,152,193,hsa-mir-765,Intellectual Disability,0.0,0.0012377335,0.5,0.5,1.0,0.93570334
++ Graph,3,299,281,hsa-mir-1234,Neoplasms,0.0,0.23813137,0.5,0.5,1.0,0.55384886
++ Graph,3,87,86,hsa-mir-34a,Cicatrix,0.0,0.43721405,0.5,0.5,1.0,0.3027315
++ Graph,3,474,174,hsa-mir-1909,HEV,0.0,0.0024415709,0.5,0.5,1.0,0.89332086
++ Graph,3,325,338,hsa-mir-508,Retinal Degeneration,0.0,0.037911274,0.5,0.5,1.0,0.872338
++ Graph,3,225,314,hsa-mir-2355,Pheochromocytoma,0.0,0.0073497146,0.5,0.5,1.0,0.8269941
++ Graph,3,464,376,hsa-mir-603,Urinary Bladder Neoplasms,0.0,0.6246399,0.5,0.5,1.0,0.54648703
++ Graph,3,103,375,hsa-mir-650,"Tuberculosis, Pulmonary",0.0,0.58162963,0.5,0.5,1.0,0.6717459
++ Graph,3,263,285,hsa-mir-519e,Nephrosclerosis,0.0,0.021923129,0.5,0.5,1.0,0.79711574
++ Graph,3,200,47,hsa-mir-326,Brain Ischemia,0.0,0.036183864,0.5,0.5,1.0,0.5704472
++ Graph,3,452,212,hsa-mir-664,"Leukemia, Biphenotypic, Acute",0.0,0.0071078273,0.5,0.5,1.0,0.49345887
++ Graph,3,178,263,hsa-mir-519b,"Muscular Dystrophy, Duchenne",0.0,0.012813261,0.5,0.5,1.0,0.82203424
++ Graph,3,369,194,hsa-mir-1273c,Intervertebral Disk,0.0,0.0019698397,0.5,0.5,1.0,0.9999884
++ Graph,3,318,315,hsa-mir-489,Pituitary Adenomas,0.0,0.011325831,0.5,0.5,1.0,0.73750204
++ Graph,3,427,281,hsa-mir-640,Neoplasms,0.0,0.5119223,0.5,0.5,1.0,0.65669584
++ Graph,3,326,382,hsa-mir-512,Wounds and Injuries,0.0,0.011757474,0.5,0.5,1.0,0.84118557
++ Graph,3,116,22,hsa-let-7b,Anus Neoplasms,0.0,0.20431612,0.5,0.5,1.0,0.5421963
++ Graph,3,96,355,hsa-mir-519a,Sepsis,0.0,0.22963972,0.5,0.5,1.0,0.65399057
++ Graph,3,377,377,hsa-mir-659,Uterine Cervical Neoplasms,0.0,0.23504327,0.5,0.5,1.0,0.59243834
++ Graph,3,61,186,hsa-mir-1184,"Hypertrophy, Left Ventricular",0.0,0.0051939194,0.5,0.5,1.0,0.90796214
++ Graph,3,251,231,hsa-mir-451a,Liver Neoplasms,0.0,0.68056744,0.5,0.5,1.0,0.7495578
++ Graph,3,373,53,hsa-mir-297,"Carcinoma, Basal Cell",0.0,0.651459,0.5,0.5,1.0,0.6621128
++ Graph,3,174,54,hsa-mir-142,"Carcinoma, Ductal, Breast",0.0,0.21194953,0.5,0.5,1.0,0.46693152
++ Graph,3,8,163,hsa-mir-143,"Helplessness, Learned",0.0,0.7454575,0.5,0.5,1.0,0.5422788
++ Graph,3,76,302,hsa-mir-27a,Osteosarcoma ,0.0,0.17168891,0.5,0.5,1.0,0.38428152
++ Graph,3,472,98,hsa-mir-1266,Cystic Fibrosis,0.0,0.0020381873,0.5,0.5,1.0,0.8543158
++ Graph,3,65,359,hsa-mir-1273a,Skin Neoplasms,0.0,0.012738243,0.5,0.5,1.0,0.8776735
++ Graph,3,45,3,hsa-mir-221,Acute Coronary Syndrome,0.0,0.8119715,0.5,0.5,1.0,0.3476956
++ Graph,3,284,60,hsa-mir-3196,"Carcinoma, Non-Small-Cell Lung",0.0,0.5251473,0.5,0.5,1.0,0.58628505
++ Graph,3,141,213,hsa-mir-128,"Leukemia, lymphoblastic, Acute",0.0,0.10446655,0.5,0.5,1.0,0.5
++ Graph,3,83,1,hsa-mir-338,Acquired Immunodeficiency Syndrome,0.0,0.09193409,0.5,0.5,1.0,0.5835723
++ Graph,3,70,260,hsa-mir-18a,Multiple Sclerosis,0.0,0.9585125,0.5,0.5,1.0,0.48688346
++ Graph,3,483,193,hsa-mir-591,Intellectual Disability,0.0,0.0013824615,0.5,0.5,1.0,0.91924477
++ Graph,3,365,36,hsa-mir-552,Atrophy,0.0,0.009358776,0.5,0.5,1.0,0.8167836
++ Graph,3,384,94,hsa-mir-873,Coronary Artery Disease,0.0,0.14322433,0.5,0.5,1.0,0.642838
++ Graph,3,231,294,hsa-mir-3130,"Nevus, Pigmented",0.0,0.00530808,0.5,0.5,1.0,0.9356801
++ Graph,3,425,93,hsa-mir-575,"Colorectal Neoplasms, Hereditary Nonpolyposis",0.0,0.005206117,0.5,0.5,1.0,0.9142654
++ Graph,3,121,218,hsa-mir-137,"Leukemia, Myeloid, Acute",0.0,0.97369325,0.5,0.5,1.0,0.6612099
++ Graph,3,12,184,hsa-mir-16,Hypertension,0.0,0.9615986,0.5,0.5,1.0,0.5556177
++ Graph,3,165,80,hsa-mir-149,Chlamydia Infections,0.0,0.062792405,0.5,0.5,1.0,0.53275627
++ Graph,3,29,9,hsa-mir-182,Adrenocortical Adenoma,0.0,0.68384874,0.5,0.5,1.0,0.5841223
++ Graph,3,105,114,hsa-mir-7,Dyspepsia,0.0,0.26663044,0.5,0.5,1.0,0.55777496
++ Graph,3,348,167,hsa-mir-574,Hepatitis,0.0,0.053886257,0.5,0.5,1.0,0.6162063
++ Graph,3,191,55,hsa-mir-371a,"Carcinoma, Ehrlich Tumor",0.0,0.11786396,0.5,0.5,1.0,0.68946946
++ Graph,3,444,63,hsa-mir-642a,"Carcinoma, Small Cell",0.0,0.021717783,0.5,0.5,1.0,0.66109633
++ Graph,3,308,113,hsa-mir-2110,Dyslipidemias,0.0,0.0010575253,0.5,0.5,1.0,0.99999964
++ Graph,3,441,39,hsa-mir-600,Azoospermia,0.0,0.16802591,0.5,0.5,1.0,0.7748074
++ Graph,3,261,40,hsa-mir-519c,Barrett Esophagus,0.0,0.04517969,0.5,0.5,1.0,0.79842114
++ Graph,3,46,195,hsa-mir-223,Intracranial Aneurysm,0.0,0.5047967,0.5,0.5,1.0,0.36610627
++ Graph,3,119,240,hsa-mir-106b,"Lymphoma, B-Cell",0.0,0.92479855,0.5,0.5,1.0,0.3516193
++ Graph,3,381,242,hsa-mir-520f,"Lymphoma, Large B-Cell, Diffuse",0.0,0.002111967,0.5,0.5,1.0,0.746716
++ Graph,3,190,302,hsa-mir-302a,Osteosarcoma ,0.0,0.08759299,0.5,0.5,1.0,0.48974556
++ Graph,3,261,75,hsa-mir-519c,Cerebral Infarction,0.0,0.045522254,0.5,0.5,1.0,0.6836686
++ Graph,3,123,201,hsa-mir-15b,Kidney Diseases,0.0,0.6914694,0.5,0.5,1.0,0.5608223
++ Graph,3,138,337,hsa-mir-410,Reperfusion Injury,0.0,0.07101084,0.5,0.5,1.0,0.7205609
++ Graph,3,376,209,hsa-mir-624,Leukemia,0.0,0.24916404,0.5,0.5,1.0,0.5631244
++ Graph,3,226,8,hsa-mir-24,Adrenal Cortex Neoplasms,0.0,0.5442467,0.5,0.5,1.0,0.59587985
++ Graph,3,85,274,hsa-mir-342,Myocardium,0.0,0.27950007,0.5,0.5,1.0,0.5684547
++ Graph,3,223,120,hsa-mir-22,Endomyocardial Fibrosis,0.0,0.2816997,0.5,0.5,1.0,0.47215468
++ Graph,3,56,366,hsa-mir-95,"Supranuclear Palsy, Progressive",0.0,0.07732163,0.5,0.5,1.0,0.39765155
++ Graph,3,449,106,hsa-mir-935,"Diabetes Mellitus, Type 2",0.0,0.061421208,0.5,0.5,1.0,0.8572414
++ Graph,3,478,204,hsa-mir-518f,Kidney Neoplasms,0.0,0.01633189,0.5,0.5,1.0,0.8227421
++ Graph,3,102,180,hsa-mir-635,HPV Infection,0.0,0.16920352,0.5,0.5,1.0,0.55384886
++ Graph,3,243,303,hsa-mir-409,Ovarian Neoplasms,0.0,0.8020082,0.5,0.5,1.0,0.563764
++ Graph,3,351,28,hsa-mir-1285,"Arrhythmias, Cardiac",0.0,0.0009251261,0.5,0.5,1.0,0.99173194
++ Graph,3,123,109,hsa-mir-15b,Digestive System Neoplasms,0.0,0.7132246,0.5,0.5,1.0,0.5584676
++ Graph,3,441,102,hsa-mir-600,"Dermatitis, Atopic",0.0,0.001878237,0.5,0.5,1.0,0.9887
++ Graph,3,484,355,hsa-mir-595,Sepsis,0.0,0.17404546,0.5,0.5,1.0,0.6447729
++ Graph,3,206,305,hsa-mir-1258,Pain,0.0,0.0044373954,0.5,0.5,1.0,0.9094994
++ Graph,3,88,266,hsa-mir-362,Myasthenia Gravis,0.0,0.013748985,0.5,0.5,1.0,0.5917398
++ Graph,3,40,42,hsa-mir-204,Biliary Atresia,0.0,0.09757039,0.5,0.5,1.0,0.5264047
++ Graph,3,48,280,hsa-mir-26b,Nasopharyngeal Neoplasms,0.0,0.9035356,0.5,0.5,1.0,0.6945593
++ Graph,3,254,127,hsa-mir-495,Eye Abnormalities,0.0,0.0033852195,0.5,0.5,1.0,0.88830644
++ Graph,3,433,17,hsa-mir-513c,Amyotrophic Lateral Sclerosis,0.0,0.0066581084,0.5,0.5,1.0,0.8086222
++ Graph,3,404,322,hsa-mir-154,Pre-Eclampsia,0.0,0.6504573,0.5,0.5,1.0,0.6873724
++ Graph,3,291,364,hsa-mir-378h,Stomach Neoplasms ,0.0,0.0070821196,0.5,0.5,1.0,0.9005031
++ Graph,3,225,151,hsa-mir-2355,Granulosa Cell Tumor,0.0,0.0012057069,0.5,0.5,1.0,0.9383107
++ Graph,3,301,339,hsa-mir-1271,Retinal Neovascularization,0.0,0.048058473,0.5,0.5,1.0,0.8378977
++ Graph,3,446,240,hsa-mir-658,"Lymphoma, B-Cell",0.0,0.016578974,0.5,0.5,1.0,0.788554
++ Graph,3,109,274,hsa-mir-214,Myocardium,0.0,0.47305396,0.5,0.5,1.0,0.33385468
++ Graph,3,491,367,hsa-mir-1227,Synapses,0.0,0.0022783917,0.5,0.5,1.0,0.9630147
++ Graph,3,387,294,hsa-mir-1286,"Nevus, Pigmented",0.0,0.0045556966,0.5,0.5,1.0,0.68483126
++ Graph,3,475,255,hsa-mir-1293,Metabolic Diseases,0.0,0.0029829664,0.5,0.5,1.0,0.7738723
++ Graph,3,130,18,hsa-mir-375,"Anemia, Sickle Cell",0.0,0.13271335,0.5,0.5,1.0,0.63555324
++ Graph,3,276,2,hsa-mir-718,ACTH-Secreting Pituitary Adenoma,0.0,0.006101268,0.5,0.5,1.0,0.90006864
++ Graph,3,43,304,hsa-mir-210,Ovary Syndrome,0.0,0.20813839,0.5,0.5,1.0,0.44793153
++ Graph,3,174,155,hsa-mir-142,HBV Infection,0.0,0.31549394,0.5,0.5,1.0,0.44190156
++ Graph,3,117,135,hsa-let-7c,Focal Epithelial Hyperplasia,0.0,0.2034164,0.5,0.5,1.0,0.35080624
++ Graph,3,13,246,hsa-mir-21,"Lymphoma, Primary Effusion",0.0,0.9634436,0.5,0.5,1.0,0.36161602
++ Graph,3,405,233,hsa-mir-545,Lung Diseases,0.0,0.0018635765,0.5,0.5,1.0,0.68234813
++ Graph,3,397,95,hsa-mir-1305,Creutzfeldt-Jakob Syndrome,0.0,0.0015412889,0.5,0.5,1.0,0.9984882
++ Graph,3,340,315,hsa-mir-657,Pituitary Adenomas,0.0,0.0053766565,0.5,0.5,1.0,0.9116746
++ Graph,3,352,187,hsa-mir-514a,Hypopharyngeal Neoplasms,0.0,0.0016739737,0.5,0.5,1.0,0.9684967
++ Graph,3,78,250,hsa-mir-30a,"Mastocytosis, Systemic",0.0,0.31016284,0.5,0.5,1.0,0.46790153
++ Graph,3,447,177,hsa-mir-662,HIV Infections,0.0,0.03456148,0.5,0.5,1.0,0.6835307
++ Graph,3,195,318,hsa-mir-520d,Polycythemia Vera,0.0,0.112606265,0.5,0.5,1.0,0.76485646
++ Graph,3,53,347,hsa-mir-449b,"Sarcoma, Ewing's",0.0,0.078850105,0.5,0.5,1.0,0.5920159
++ Graph,3,248,96,hsa-mir-4306,Crohn Disease,0.0,0.023286436,0.5,0.5,1.0,0.85724115
++ Graph,3,439,52,hsa-mir-569,Carcinoma,0.0,0.13179962,0.5,0.5,1.0,0.698015
++ Graph,3,430,236,hsa-mir-3151,"Lupus Erythematosus, Systemic",0.0,0.06333356,0.5,0.5,1.0,0.59831166
++ Graph,3,56,145,hsa-mir-95,Glioblastoma ,0.0,0.03340176,0.5,0.5,1.0,0.53475153
++ Graph,3,439,42,hsa-mir-569,Biliary Atresia,0.0,0.003469525,0.5,0.5,1.0,0.9198575
++ Graph,3,191,207,hsa-mir-371a,Leiomyosarcoma,0.0,0.038887106,0.5,0.5,1.0,0.655195
++ Graph,3,270,7,hsa-mir-608,Adenoviridae Infections,0.0,0.81824434,0.5,0.5,1.0,0.3815326
++ Graph,3,493,280,hsa-mir-944,Nasopharyngeal Neoplasms,0.0,0.11579287,0.5,0.5,1.0,0.6447729
++ Graph,3,26,271,hsa-mir-152,Myocardial Ischemia,0.0,0.281663,0.5,0.5,1.0,0.65160644
++ Graph,3,343,375,hsa-mir-1254,"Tuberculosis, Pulmonary",0.0,0.4930878,0.5,0.5,1.0,0.5285239
++ Graph,3,109,311,hsa-mir-214,"Pemphigus, Benign Familial",0.0,0.22895984,0.5,0.5,1.0,0.5808315
++ Graph,3,196,37,hsa-mir-105,Autistic Disorder,0.0,0.43267104,0.5,0.5,1.0,0.62871706
++ Graph,3,471,371,hsa-mir-647,Tourette Syndrome,0.0,0.006758321,0.5,0.5,1.0,0.55384886
++ Graph,3,463,72,hsa-mir-1299,Central Nervous System Diseases,0.0,0.004427928,0.5,0.5,1.0,0.8207009
++ Graph,3,425,266,hsa-mir-575,Myasthenia Gravis,0.0,0.00385458,0.5,0.5,1.0,0.8407471
++ Graph,3,125,320,hsa-mir-23b,Precursor Cell Lymphoblastic Leukemia-Lymphoma,0.0,0.7253053,0.5,0.5,1.0,0.47953272
++ Graph,3,270,215,hsa-mir-608,"Leukemia, Lymphocytic, Chronic, B-Cell",0.0,0.26624656,0.5,0.5,1.0,0.69535804
++ Graph,3,444,93,hsa-mir-642a,"Colorectal Neoplasms, Hereditary Nonpolyposis",0.0,0.006720738,0.5,0.5,1.0,0.9583416
++ Graph,3,201,306,hsa-mir-92b,Pancreatic Neoplasms,0.0,0.9227248,0.5,0.5,1.0,0.5387413
++ Graph,3,340,80,hsa-mir-657,Chlamydia Infections,0.0,0.008256556,0.5,0.5,1.0,0.87687606
++ Graph,3,360,75,hsa-mir-151,Cerebral Infarction,0.0,0.028251484,0.5,0.5,1.0,0.6348772
++ Graph,3,150,357,hsa-mir-485,SIV Infection,0.0,0.01006995,0.5,0.5,1.0,0.7072098
++ Graph,3,151,36,hsa-mir-509,Atrophy,0.0,0.023976054,0.5,0.5,1.0,0.665572
++ Graph,3,458,272,hsa-mir-648,Myocardial Reperfusion Injury,0.0,0.0014066041,0.5,0.5,1.0,0.92074543
++ Graph,3,155,348,hsa-mir-30e,"Sarcoma, Kaposi",0.0,0.52841514,0.5,0.5,1.0,0.50322545
++ Graph,3,428,154,hsa-mir-369,"Hand, Foot and Mouth Disease",0.0,0.122270994,0.5,0.5,1.0,0.46866602
++ Graph,3,441,196,hsa-mir-600,Irritable Bowel Syndrome,0.0,0.0011899677,0.5,0.5,1.0,1.0
++ Graph,3,142,143,hsa-mir-144,Giant Cell Tumors,0.0,0.045951795,0.5,0.5,1.0,0.77767885
++ Graph,3,6,75,hsa-let-7a,Cerebral Infarction,0.0,0.5755201,0.5,0.5,1.0,0.44295466
++ Graph,3,471,160,hsa-mir-647,"Heart Defects, Congenital",0.0,0.0053645424,0.5,0.5,1.0,0.9279433
++ Graph,3,344,45,hsa-mir-186,Brain Injuries,0.0,0.02220218,0.5,0.5,1.0,0.79918003
++ Graph,3,415,29,hsa-mir-1181,Arthritis,0.0,0.008803054,0.5,0.5,1.0,0.86324865
++ Graph,3,164,75,hsa-mir-138,Cerebral Infarction,0.0,0.19467364,0.5,0.5,1.0,0.79711574
++ Graph,3,147,123,hsa-mir-9,Ependymoma,0.0,0.6026673,0.5,0.5,1.0,0.37159622
++ Graph,3,26,138,hsa-mir-152,Frontotemporal Lobar Degeneration,0.0,0.20850231,0.5,0.5,1.0,0.5917398
++ Graph,3,60,101,hsa-mir-1180,Demyelinating Diseases,0.0,0.0078008384,0.5,0.5,1.0,0.830551
++ Graph,3,213,376,hsa-mir-151b,Urinary Bladder Neoplasms,0.0,0.86572796,0.5,0.5,1.0,0.4958881
++ Graph,3,356,240,hsa-mir-185,"Lymphoma, B-Cell",0.0,0.030246535,0.5,0.5,1.0,0.8467063
++ Graph,3,266,202,hsa-mir-520c,"Kidney Failure, Acute",0.0,0.01930379,0.5,0.5,1.0,0.49215627
++ Graph,3,236,89,hsa-mir-320e,"Colitis, Ulcerative",0.0,0.019071663,0.5,0.5,1.0,0.6208792
++ Graph,3,184,365,hsa-mir-432,Stroke,0.0,0.31320977,0.5,0.5,1.0,0.58091545
++ Graph,3,250,379,hsa-mir-450b,Vascular Diseases,0.0,0.009323066,0.5,0.5,1.0,0.9488064
++ Graph,3,494,155,hsa-mir-518a,HBV Infection,0.0,0.007285721,0.5,0.5,1.0,0.87401086
++ Graph,3,332,88,hsa-mir-526b,Colitis,0.0,0.003722959,0.5,0.5,1.0,0.96845263
++ Graph,3,29,349,hsa-mir-182,"Sarcoma, Synovial",0.0,0.33699578,0.5,0.5,1.0,0.48844558
++ Graph,3,243,65,hsa-mir-409,Cardiomegaly,0.0,0.02060014,0.5,0.5,1.0,0.83762515
++ Graph,3,255,360,hsa-mir-506,Small Cell Lung Carcinoma,0.0,0.014253258,0.5,0.5,1.0,0.8991035
++ Graph,3,134,69,hsa-mir-424,Cardiovascular Diseases,0.0,0.091702886,0.5,0.5,1.0,0.5259563
++ Graph,3,418,169,hsa-mir-641,"Hepatitis B, Chronic",0.0,0.0025309233,0.5,0.5,1.0,0.6485956
++ Graph,3,328,53,hsa-mir-517c,"Carcinoma, Basal Cell",0.0,0.5005588,0.5,0.5,1.0,0.45557427
++ Graph,3,335,70,hsa-mir-602,Carotid Artery Diseases,0.0,0.006248752,0.5,0.5,1.0,0.9391325
++ Graph,3,429,108,hsa-mir-564,Diabetic Retinopathy,0.0,0.002591445,0.5,0.5,1.0,0.79879117
++ Graph,3,3,365,hsa-mir-198,Stroke,0.0,0.42257786,0.5,0.5,1.0,0.65354764
++ Graph,3,491,258,hsa-mir-1227,Multiple Endocrine Neoplasia Type 1,0.0,0.0051802187,0.5,0.5,1.0,0.9093733
++ Graph,3,224,380,hsa-mir-224,Vitiligo,0.0,0.19463164,0.5,0.5,1.0,0.41073155
++ Graph,3,363,0,hsa-mir-32,"Abortion, Habitual",0.0,0.033716638,0.5,0.5,1.0,0.34939557
++ Graph,3,34,38,hsa-mir-194,Autoimmune Diseases,0.0,0.07105878,0.5,0.5,1.0,0.4681015
++ Graph,3,344,192,hsa-mir-186,"Influenza, Human",0.0,0.06686767,0.5,0.5,1.0,0.75394905
++ Graph,3,473,143,hsa-mir-1183,Giant Cell Tumors,0.0,0.00410281,0.5,0.5,1.0,0.8520529
++ Graph,3,60,373,hsa-mir-1180,Toxoplasmosis,0.0,0.016593046,0.5,0.5,1.0,0.911985
++ Graph,3,100,71,hsa-mir-619,Cataract,0.0,0.0044360706,0.5,0.5,1.0,0.9814001
++ Graph,3,485,126,hsa-mir-605,Esophagus,0.0,0.0024123094,0.5,0.5,1.0,0.99999857
++ Graph,3,154,353,hsa-mir-30d,"Scleroderma, Localized",0.0,0.07403191,0.5,0.5,1.0,0.40645468
++ Graph,3,182,318,hsa-mir-381,Polycythemia Vera,0.0,0.105345994,0.5,0.5,1.0,0.65302986
++ Graph,3,399,182,hsa-mir-323a,Hyperglycemia,0.0,0.019430693,0.5,0.5,1.0,0.6444223
++ Graph,3,142,13,hsa-mir-144,Albuminuria,0.0,0.038698927,0.5,0.5,1.0,0.7378788
++ Graph,3,472,170,hsa-mir-1266,Hepatitis C,0.0,0.21162422,0.5,0.5,1.0,0.57694745
++ Graph,3,476,215,hsa-mir-1228,"Leukemia, Lymphocytic, Chronic, B-Cell",0.0,0.07126957,0.5,0.5,1.0,0.6447729
++ Graph,3,384,80,hsa-mir-873,Chlamydia Infections,0.0,0.0070187147,0.5,0.5,1.0,0.88766515
++ Graph,3,81,98,hsa-mir-320c,Cystic Fibrosis,0.0,0.005787954,0.5,0.5,1.0,0.7300947
++ Graph,3,52,242,hsa-mir-449a,"Lymphoma, Large B-Cell, Diffuse",0.0,0.032779373,0.5,0.5,1.0,0.68477553
++ Graph,3,74,153,hsa-mir-19b,"Hamartoma Syndrome, Multiple",0.0,0.30880725,0.5,0.5,1.0,0.33080626
++ Graph,3,358,89,hsa-mir-504,"Colitis, Ulcerative",0.0,0.023012953,0.5,0.5,1.0,0.64010024
++ Graph,3,262,380,hsa-mir-519d,Vitiligo,0.0,0.0120421555,0.5,0.5,1.0,0.6302378
++ Graph,3,369,172,hsa-mir-1273c,"Hepatitis, Chronic",0.0,0.09455012,0.5,0.5,1.0,0.7180482
++ Graph,3,273,83,hsa-mir-632,Chondrodysplasia Punctata,0.0,0.01174801,0.5,0.5,1.0,0.7324596
++ Graph,3,409,260,hsa-mir-507,Multiple Sclerosis,0.0,0.38350123,0.5,0.5,1.0,0.6447208
++ Graph,3,154,294,hsa-mir-30d,"Nevus, Pigmented",0.0,0.12123068,0.5,0.5,1.0,0.5103164
++ Graph,3,182,315,hsa-mir-381,Pituitary Adenomas,0.0,0.03114417,0.5,0.5,1.0,0.41418153
++ Graph,3,460,312,hsa-mir-188,Periodontal Diseases,0.0,0.017868107,0.5,0.5,1.0,0.69676393
++ Graph,3,298,265,hsa-mir-1231,Musculoskeletal Abnormalities,0.0,0.0036096554,0.5,0.5,1.0,0.96362936
++ Graph,3,319,130,hsa-mir-490,"Fatty Liver, Alcoholic",0.0,0.0065803453,0.5,0.5,1.0,0.67644656
++ Graph,3,269,309,hsa-mir-584,Parkinson Disease,0.0,0.14952438,0.5,0.5,1.0,0.71455234
++ Graph,3,235,181,hsa-mir-320d,Huntington Disease,0.0,0.017362066,0.5,0.5,1.0,0.735584
++ Graph,3,237,152,hsa-mir-339,Graves Disease,0.0,0.2452047,0.5,0.5,1.0,0.6602074
++ Graph,3,202,364,hsa-mir-103b,Stomach Neoplasms ,0.0,0.024046205,0.5,0.5,1.0,0.759341
++ Graph,3,309,196,hsa-mir-216a,Irritable Bowel Syndrome,0.0,0.0064888536,0.5,0.5,1.0,0.73026633
++ Graph,3,289,289,hsa-mir-378f,Neuroblastoma,0.0,0.3596837,0.5,0.5,1.0,0.6330049
++ Graph,3,57,305,hsa-mir-99b,Pain,0.0,0.08411387,0.5,0.5,1.0,0.5181047
++ Graph,3,20,143,hsa-mir-103a,Giant Cell Tumors,0.0,0.1483601,0.5,0.5,1.0,0.6576781
++ Graph,3,322,380,hsa-mir-500a,Vitiligo,0.0,0.0070499526,0.5,0.5,1.0,0.71190864
++ Graph,3,15,338,hsa-mir-133a,Retinal Degeneration,0.0,0.73981315,0.5,0.5,1.0,0.34781635
++ Graph,3,234,268,hsa-mir-320b,Myelodysplastic Syndromes,0.0,0.2522563,0.5,0.5,1.0,0.65577936
++ Graph,3,374,250,hsa-mir-567,"Mastocytosis, Systemic",0.0,0.005758267,0.5,0.5,1.0,0.8062789
++ Graph,3,287,33,hsa-mir-378d,Astrocytoma,0.0,0.05740348,0.5,0.5,1.0,0.62044823
++ Graph,3,94,120,hsa-mir-454,Endomyocardial Fibrosis,0.0,0.04095926,0.5,0.5,1.0,0.8260801
++ Graph,3,90,98,hsa-mir-378a,Cystic Fibrosis,0.0,0.13026437,0.5,0.5,1.0,0.70525146
++ Graph,3,88,328,hsa-mir-362,PRRSV Infection,0.0,0.035334636,0.5,0.5,1.0,0.67227614
++ Graph,3,108,340,hsa-mir-100,Retinoblastoma,0.0,0.9085904,0.5,0.5,1.0,0.593487
++ Graph,3,262,140,hsa-mir-519d,"Gastritis, Atrophic",0.0,0.007403308,0.5,0.5,1.0,0.64842385
++ Graph,3,73,267,hsa-mir-1972,Mycosis Fungoides,0.0,0.0019991412,0.5,0.5,1.0,0.90949965
++ Graph,3,102,260,hsa-mir-635,Multiple Sclerosis,0.0,0.2735177,0.5,0.5,1.0,0.55384886
++ Graph,3,288,95,hsa-mir-378e,Creutzfeldt-Jakob Syndrome,0.0,0.0025569275,0.5,0.5,1.0,0.9984363
++ Graph,3,146,255,hsa-mir-590,Metabolic Diseases,0.0,0.006164331,0.5,0.5,1.0,0.88830644
++ Graph,3,77,273,hsa-mir-27b,Myocarditis,0.0,0.2590994,0.5,0.5,1.0,0.6122253
++ Graph,3,188,13,hsa-mir-652,Albuminuria,0.0,0.0039077397,0.5,0.5,1.0,0.8166755
++ Graph,3,263,153,hsa-mir-519e,"Hamartoma Syndrome, Multiple",0.0,0.0019106596,0.5,0.5,1.0,0.7738652
++ Graph,3,69,315,hsa-mir-148b,Pituitary Adenomas,0.0,0.032917704,0.5,0.5,1.0,0.60439557
++ Graph,3,52,226,hsa-mir-449a,Liver Cirrhosis,0.0,0.42531002,0.5,0.5,1.0,0.75820756
++ Graph,3,267,84,hsa-mir-520h,Chordoma,0.0,0.0151723595,0.5,0.5,1.0,0.6758723
++ Graph,3,450,2,hsa-mir-518e,ACTH-Secreting Pituitary Adenoma,0.0,0.008258414,0.5,0.5,1.0,0.9172435
++ Graph,3,92,46,hsa-mir-433,Brain Injury,0.0,0.007988792,0.5,0.5,1.0,0.57156557
++ Graph,3,288,195,hsa-mir-378e,Intracranial Aneurysm,0.0,0.015001566,0.5,0.5,1.0,0.95351917
++ Graph,3,301,179,hsa-mir-1271,Hodgkin Disease,0.0,0.026637573,0.5,0.5,1.0,0.84926
++ Graph,3,345,223,hsa-mir-337,"Lichen Planus, Oral",0.0,0.017869271,0.5,0.5,1.0,0.7663755
++ Graph,3,182,186,hsa-mir-381,"Hypertrophy, Left Ventricular",0.0,0.051854197,0.5,0.5,1.0,0.46790153
++ Graph,3,246,141,hsa-mir-425,Gastrointestinal Neoplasms,0.0,0.17982532,0.5,0.5,1.0,0.57297575
++ Graph,3,100,146,hsa-mir-619,Glioma,0.0,0.19961008,0.5,0.5,1.0,0.6017193
++ Graph,3,312,103,hsa-mir-323b,Diabetes Complications,0.0,0.0020066632,0.5,0.5,1.0,0.94685465
++ Graph,3,212,151,hsa-mir-147a,Granulosa Cell Tumor,0.0,0.005779693,0.5,0.5,1.0,0.9142566
++ Graph,3,148,90,hsa-mir-26a,Colon Neoplasms,0.0,0.25514317,0.5,0.5,1.0,0.46443152
++ Graph,3,24,164,hsa-mir-135a,Hemangioma,0.0,0.12304798,0.5,0.5,1.0,0.47401637
++ Graph,3,206,250,hsa-mir-1258,"Mastocytosis, Systemic",0.0,0.005924312,0.5,0.5,1.0,0.70882314
++ Graph,3,297,363,hsa-mir-1224,Stomach Neoplasms,0.0,0.9509177,0.5,0.5,1.0,0.59393096
++ Graph,3,68,28,hsa-mir-148a,"Arrhythmias, Cardiac",0.0,0.19700591,0.5,0.5,1.0,0.48514557
++ Graph,3,319,307,hsa-mir-490,Panic Disorder,0.0,0.025407558,0.5,0.5,1.0,0.42257166
++ Graph,3,137,312,hsa-mir-199a,Periodontal Diseases,0.0,0.61826676,0.5,0.5,1.0,0.3952515
++ Graph,3,296,220,hsa-mir-1202,"Leukemia, Promyelocytic, Acute",0.0,0.008815566,0.5,0.5,1.0,0.799608
++ Graph,3,440,64,hsa-mir-557,"Carcinoma, Squamous Cell",0.0,0.5597663,0.5,0.5,1.0,0.45300198
++ Graph,3,409,221,hsa-mir-507,"Leukemia-Lymphoma, Adult T-Cell",0.0,0.023853747,0.5,0.5,1.0,0.5919565
++ Graph,3,264,39,hsa-mir-520a,Azoospermia,0.0,0.25020984,0.5,0.5,1.0,0.5172211
++ Graph,3,416,140,hsa-mir-448,"Gastritis, Atrophic",0.0,0.001295119,0.5,0.5,1.0,0.99665
++ Graph,3,375,88,hsa-mir-646,Colitis,0.0,0.001892152,0.5,0.5,1.0,0.80780417
++ Graph,3,73,145,hsa-mir-1972,Glioblastoma ,0.0,0.00052760233,0.5,0.5,1.0,0.9999937
++ Graph,3,248,380,hsa-mir-4306,Vitiligo,0.0,0.0034686346,0.5,0.5,1.0,0.89535767
++ Graph,3,102,63,hsa-mir-635,"Carcinoma, Small Cell",0.0,0.006942483,0.5,0.5,1.0,0.55384886
++ Graph,3,77,341,hsa-mir-27b,Rhabdomyosarcoma,0.0,0.26636276,0.5,0.5,1.0,0.5153047
++ Graph,3,352,19,hsa-mir-514a,"Angina, Unstable",0.0,0.003973432,0.5,0.5,1.0,0.998613
++ Graph,3,402,162,hsa-mir-544b,Heart Failure,0.0,0.7680137,0.5,0.5,1.0,0.60187674
++ Graph,3,352,66,hsa-mir-514a,Cardiomyopathies,0.0,0.009328846,0.5,0.5,1.0,0.9276652
++ Graph,3,156,294,hsa-mir-140,"Nevus, Pigmented",0.0,0.09846801,0.5,0.5,1.0,0.47839558
++ Graph,3,351,243,hsa-mir-1285,"Lymphoma, Large-Cell, Anaplastic",0.0,0.0033924987,0.5,0.5,1.0,0.9543204
++ Graph,3,354,136,hsa-mir-760,Fragile X Syndrome,0.0,0.0018661957,0.5,0.5,1.0,0.9997865
++ Graph,3,452,336,hsa-mir-664,Renal Insufficiency,0.0,0.003175913,0.5,0.5,1.0,0.79276335
++ Graph,3,377,148,hsa-mir-659,"Glomerulonephritis, IGA",0.0,0.0483711,0.5,0.5,1.0,0.6956581
++ Graph,3,367,104,hsa-mir-630,Diabetes Mellitus,0.0,0.041220788,0.5,0.5,1.0,0.65691197
++ Graph,3,283,354,hsa-mir-2861,"Scleroderma, Systemic",0.0,0.018303499,0.5,0.5,1.0,0.6922161
++ Graph,3,400,308,hsa-mir-329,Papilary thyroid carcinoma,0.0,0.0034242738,0.5,0.5,1.0,0.9244017
++ Graph,3,141,90,hsa-mir-128,Colon Neoplasms,0.0,0.17548959,0.5,0.5,1.0,0.62802213
++ Graph,3,200,44,hsa-mir-326,Bladder Neoplasms,0.0,0.045834795,0.5,0.5,1.0,0.49033117
++ Graph,3,477,209,hsa-mir-449c,Leukemia,0.0,0.22159706,0.5,0.5,1.0,0.56272984
++ Graph,3,28,210,hsa-mir-181b,"Leukemia, Acute",0.0,0.20244496,0.5,0.5,1.0,0.6162063
++ Graph,3,459,192,hsa-mir-671,"Influenza, Human",0.0,0.011342888,0.5,0.5,1.0,0.8180189
++ Graph,3,336,171,hsa-mir-612,"Hepatitis C, Chronic",0.0,0.005221693,0.5,0.5,1.0,0.99133843
++ Graph,3,282,351,hsa-mir-302f,Schistosomiasis,0.0,0.00802872,0.5,0.5,1.0,0.9215008
++ Graph,3,181,144,hsa-mir-212,Glioblastoma,0.0,0.95046085,0.5,0.5,1.0,0.60396916
++ Graph,3,432,88,hsa-mir-513b,Colitis,0.0,0.006684341,0.5,0.5,1.0,0.8264272
++ Graph,3,187,138,hsa-mir-598,Frontotemporal Lobar Degeneration,0.0,0.089996524,0.5,0.5,1.0,0.4712001
++ Graph,3,96,359,hsa-mir-519a,Skin Neoplasms,0.0,0.01874486,0.5,0.5,1.0,0.7199285
++ Graph,3,350,2,hsa-mir-124a,ACTH-Secreting Pituitary Adenoma,0.0,0.008397216,0.5,0.5,1.0,0.8930851
++ Graph,3,262,250,hsa-mir-519d,"Mastocytosis, Systemic",0.0,0.018877307,0.5,0.5,1.0,0.50583696
++ Graph,3,131,33,hsa-mir-376a,Astrocytoma,0.0,0.12078155,0.5,0.5,1.0,0.4411047
++ Graph,3,225,50,hsa-mir-2355,Burkitt Lymphoma,0.0,0.00239245,0.5,0.5,1.0,0.9028036
++ Graph,3,470,212,hsa-mir-642b,"Leukemia, Biphenotypic, Acute",0.0,0.008052963,0.5,0.5,1.0,0.7304013
++ Graph,3,463,7,hsa-mir-1299,Adenoviridae Infections,0.0,0.6902357,0.5,0.5,1.0,0.55384886
++ Graph,3,223,301,hsa-mir-22,Osteosarcoma,0.0,0.8701146,0.5,0.5,1.0,0.63452774
++ Graph,3,289,187,hsa-mir-378f,Hypopharyngeal Neoplasms,0.0,0.0024911668,0.5,0.5,1.0,0.95764595
++ Graph,3,432,219,hsa-mir-513b,"Leukemia, Myeloid, Chronic-Phase",0.0,0.021871263,0.5,0.5,1.0,0.7824308
++ Graph,3,147,307,hsa-mir-9,Panic Disorder,0.0,0.30504557,0.5,0.5,1.0,0.34140623
++ Graph,3,47,305,hsa-mir-25,Pain,0.0,0.24622439,0.5,0.5,1.0,0.44751632
++ Graph,3,160,273,hsa-mir-498,Myocarditis,0.0,0.04789041,0.5,0.5,1.0,0.625646
++ Graph,3,352,224,hsa-mir-514a,Lipid Metabolism Disorders,0.0,0.009835919,0.5,0.5,1.0,0.96339655
++ Graph,3,282,312,hsa-mir-302f,Periodontal Diseases,0.0,0.03382236,0.5,0.5,1.0,0.8543297
++ Graph,3,445,270,hsa-mir-654,Myocardial Infarction,0.0,0.12254722,0.5,0.5,1.0,0.663366
++ Graph,3,199,183,hsa-mir-708,Hyperlipidemias,0.0,0.084873185,0.5,0.5,1.0,0.5602581
++ Graph,3,28,90,hsa-mir-181b,Colon Neoplasms,0.0,0.29046473,0.5,0.5,1.0,0.4300298
++ Graph,3,295,91,hsa-mir-572,Colonic Neoplasms,0.0,0.40435383,0.5,0.5,1.0,0.6289848
++ Graph,3,367,78,hsa-mir-630,Cervical Neoplasms,0.0,0.005802034,0.5,0.5,1.0,0.8520529
++ Graph,3,114,138,hsa-mir-382,Frontotemporal Lobar Degeneration,0.0,0.10836269,0.5,0.5,1.0,0.47019684
++ Graph,3,348,275,hsa-mir-574,"Myocytes, Cardiac",0.0,0.19922107,0.5,0.5,1.0,0.665572
++ Graph,3,378,206,hsa-mir-377,Leiomyoma,0.0,0.1131087,0.5,0.5,1.0,0.4712001
++ Graph,3,78,40,hsa-mir-30a,Barrett Esophagus,0.0,0.7706072,0.5,0.5,1.0,0.57346153
++ Graph,3,266,382,hsa-mir-520c,Wounds and Injuries,0.0,0.017613769,0.5,0.5,1.0,0.62791634
++ Graph,3,238,309,hsa-mir-340,Parkinson Disease,0.0,0.27784592,0.5,0.5,1.0,0.6438048
++ Graph,3,312,186,hsa-mir-323b,"Hypertrophy, Left Ventricular",0.0,0.0055817724,0.5,0.5,1.0,0.92441946
++ Graph,3,231,233,hsa-mir-3130,Lung Diseases,0.0,0.0022187277,0.5,0.5,1.0,0.9710417
++ Graph,3,219,12,hsa-mir-200,AIDS Dementia Complex,0.0,0.00614534,0.5,0.5,1.0,0.999429
++ Graph,3,400,61,hsa-mir-329,"Carcinoma, Oral",0.0,0.0040824628,0.5,0.5,1.0,0.9022861
++ Graph,3,135,152,hsa-mir-491,Graves Disease,0.0,0.22117296,0.5,0.5,1.0,0.45956635
++ Graph,3,224,42,hsa-mir-224,Biliary Atresia,0.0,0.20824955,0.5,0.5,1.0,0.4488063
++ Graph,3,248,52,hsa-mir-4306,Carcinoma,0.0,0.13183843,0.5,0.5,1.0,0.66837704
++ Graph,3,11,50,hsa-mir-15a,Burkitt Lymphoma,0.0,0.7710569,0.5,0.5,1.0,0.43225467
++ Graph,3,368,370,hsa-mir-1179,Tongue Neoplasms,0.0,0.03162047,0.5,0.5,1.0,0.7801224
++ Graph,3,441,267,hsa-mir-600,Mycosis Fungoides,0.0,0.003836846,0.5,0.5,1.0,0.90949965
++ Graph,3,339,67,hsa-mir-637,"Cardiomyopathy, Dilated",0.0,0.025080547,0.5,0.5,1.0,0.67227614
++ Graph,3,129,149,hsa-mir-335,Gout,0.0,0.6717275,0.5,0.5,1.0,0.76402545
++ Graph,3,415,177,hsa-mir-1181,HIV Infections,0.0,0.033409454,0.5,0.5,1.0,0.6532879
++ Graph,3,243,36,hsa-mir-409,Atrophy,0.0,0.029840617,0.5,0.5,1.0,0.78688157
++ Graph,3,420,66,hsa-mir-33b,Cardiomyopathies,0.0,0.017254278,0.5,0.5,1.0,0.7796654
++ Graph,3,18,265,hsa-mir-155,Musculoskeletal Abnormalities,0.0,0.92039573,0.5,0.5,1.0,0.3725047
++ Graph,3,112,372,hsa-mir-99a,Toxoplasma,0.0,0.094379045,0.5,0.5,1.0,0.6178163
++ Graph,3,33,157,hsa-mir-193b,HCV,0.0,0.063102625,0.5,0.5,1.0,0.55429554
++ Graph,3,399,68,hsa-mir-323a,"Cardiomyopathy, Hypertrophic",0.0,0.10341883,0.5,0.5,1.0,0.76534426
++ Graph,3,252,355,hsa-mir-488,Sepsis,0.0,0.31852603,0.5,0.5,1.0,0.5887029
++ Graph,3,342,6,hsa-mir-98,Adenoma,0.0,0.062158715,0.5,0.5,1.0,0.7738723
++ Graph,3,86,248,hsa-mir-345,Lymphoproliferative Disorders,0.0,0.009687842,0.5,0.5,1.0,0.69494104
++ Graph,3,407,244,hsa-mir-136,"Lymphoma, Mantle-Cell",0.0,0.0033761966,0.5,0.5,1.0,0.8141177
++ Graph,3,376,279,hsa-mir-624,Nasal Polyps,0.0,0.0008779148,0.5,0.5,1.0,0.8667677
++ Graph,3,25,88,hsa-mir-151a,Colitis,0.0,0.085740976,0.5,0.5,1.0,0.9084946
++ Graph,3,363,109,hsa-mir-32,Digestive System Neoplasms,0.0,0.08525512,0.5,0.5,1.0,0.5087106
++ Graph,3,63,46,hsa-mir-1247,Brain Injury,0.0,0.0022455822,0.5,0.5,1.0,0.97803044
++ Graph,3,356,49,hsa-mir-185,Breast Neoplasms,0.0,0.9559323,0.5,0.5,1.0,0.40754098
++ Graph,3,256,116,hsa-mir-510,Eczema,0.0,0.0014493577,0.5,0.5,1.0,0.8263546
++ Graph,3,370,54,hsa-mir-1275,"Carcinoma, Ductal, Breast",0.0,0.0017745062,0.5,0.5,1.0,0.95869017
++ Graph,3,267,51,hsa-mir-520h,Burns,0.0,0.023353288,0.5,0.5,1.0,0.665572
++ Graph,3,230,361,hsa-mir-302d,Spinal Cord Injuries,0.0,0.113813125,0.5,0.5,1.0,0.5368298
++ Graph,3,456,352,hsa-mir-599,Schizophrenia,0.0,0.13876379,0.5,0.5,1.0,0.7011112
++ Graph,3,341,364,hsa-mir-92,Stomach Neoplasms ,0.0,0.0031867991,0.5,0.5,1.0,0.82557094
++ Graph,3,366,278,hsa-mir-622,Myotonic Dystrophy,0.0,0.28367272,0.5,0.5,1.0,0.73930573
++ Graph,3,236,53,hsa-mir-320e,"Carcinoma, Basal Cell",0.0,0.5221219,0.5,0.5,1.0,0.49844885
++ Graph,3,8,345,hsa-mir-143,Sarcoma,0.0,0.43363234,0.5,0.5,1.0,0.47031635
++ Graph,3,28,304,hsa-mir-181b,Ovary Syndrome,0.0,0.2000685,0.5,0.5,1.0,0.43874556
++ Graph,3,431,154,hsa-mir-711,"Hand, Foot and Mouth Disease",0.0,0.11861856,0.5,0.5,1.0,0.49963087
++ Graph,3,365,240,hsa-mir-552,"Lymphoma, B-Cell",0.0,0.0068255775,0.5,0.5,1.0,0.90491617
++ Graph,3,13,278,hsa-mir-21,Myotonic Dystrophy,0.0,0.9732896,0.5,0.5,1.0,0.59366775
++ Graph,3,213,314,hsa-mir-151b,Pheochromocytoma,0.0,0.035213184,0.5,0.5,1.0,0.8837446
++ Graph,3,270,210,hsa-mir-608,"Leukemia, Acute",0.0,0.008263418,0.5,0.5,1.0,0.7738723
++ Graph,3,138,278,hsa-mir-410,Myotonic Dystrophy,0.0,0.16540416,0.5,0.5,1.0,0.6619971
++ Graph,3,9,30,hsa-mir-145,"Arthritis, Psoriatic",0.0,0.4807022,0.5,0.5,1.0,0.30858153
++ Graph,3,488,266,hsa-mir-189,Myasthenia Gravis,0.0,0.0021604912,0.5,0.5,1.0,0.49033117
++ Graph,3,487,295,hsa-mir-938,Obesity,0.0,0.008042791,0.5,0.5,1.0,0.87261397
++ Graph,3,145,112,hsa-mir-34c,Drug-Induced Liver Injury,0.0,0.28946042,0.5,0.5,1.0,0.49414557
++ Graph,3,375,131,hsa-mir-646,"Fatty Liver, Non-Alcoholic",0.0,0.02789091,0.5,0.5,1.0,0.6018844
++ Graph,3,449,365,hsa-mir-935,Stroke,0.0,0.08312316,0.5,0.5,1.0,0.6018983
++ Graph,3,81,57,hsa-mir-320c,"Carcinoma, Endometrioid",0.0,0.007251369,0.5,0.5,1.0,0.71665955
++ Graph,3,114,312,hsa-mir-382,Periodontal Diseases,0.0,0.027248228,0.5,0.5,1.0,0.52741635
++ Graph,3,55,149,hsa-mir-93,Gout,0.0,0.6293912,0.5,0.5,1.0,0.58547235
++ Graph,3,21,316,hsa-mir-106a,Pituitary Neoplasms,0.0,0.6865166,0.5,0.5,1.0,0.5320223
++ Graph,3,175,190,hsa-mir-193a,Inflammation,0.0,0.5811888,0.5,0.5,1.0,0.79517835
++ Graph,3,221,209,hsa-mir-20b,Leukemia,0.0,0.82991004,0.5,0.5,1.0,0.5600844
++ Graph,3,179,291,hsa-mir-129,Neurofibromatosis 2,0.0,0.10470083,0.5,0.5,1.0,0.4983015
++ Graph,3,92,101,hsa-mir-433,Demyelinating Diseases,0.0,0.023729678,0.5,0.5,1.0,0.4888224
++ Graph,3,212,144,hsa-mir-147a,Glioblastoma,0.0,0.7780676,0.5,0.5,1.0,0.5842337
++ Graph,3,488,208,hsa-mir-189,Leprosy,0.0,0.0008053355,0.5,0.5,1.0,0.5421963
++ Graph,3,53,258,hsa-mir-449b,Multiple Endocrine Neoplasia Type 1,0.0,0.050940957,0.5,0.5,1.0,0.67616636
++ Graph,3,377,181,hsa-mir-659,Huntington Disease,0.0,0.011317103,0.5,0.5,1.0,0.64951265
++ Graph,3,254,67,hsa-mir-495,"Cardiomyopathy, Dilated",0.0,0.025265902,0.5,0.5,1.0,0.7834008
++ Graph,3,55,197,hsa-mir-93,Ischemia,0.0,0.4670401,0.5,0.5,1.0,0.53310585
++ Graph,3,159,147,hsa-mir-363,Glomerulonephritis,0.0,0.08350823,0.5,0.5,1.0,0.5520899
++ Graph,3,431,192,hsa-mir-711,"Influenza, Human",0.0,0.009062056,0.5,0.5,1.0,0.867733
++ Graph,3,178,100,hsa-mir-519b,Dementia,0.0,0.036928724,0.5,0.5,1.0,0.45520175
++ Graph,3,149,223,hsa-mir-206,"Lichen Planus, Oral",0.0,0.7162518,0.5,0.5,1.0,0.53176636
++ Graph,3,422,16,hsa-mir-487a,Amyloidosis,0.0,0.0037117326,0.5,0.5,1.0,0.86560315
++ Graph,3,360,60,hsa-mir-151,"Carcinoma, Non-Small-Cell Lung",0.0,0.70111847,0.5,0.5,1.0,0.5872795
++ Graph,3,410,149,hsa-mir-523,Gout,0.0,0.38455307,0.5,0.5,1.0,0.4998626
++ Graph,3,153,177,hsa-mir-29c,HIV Infections,0.0,0.62945175,0.5,0.5,1.0,0.5088047
++ Graph,3,485,85,hsa-mir-605,Choriocarcinoma,0.0,0.0047190455,0.5,0.5,1.0,0.89886
++ Graph,3,10,186,hsa-mir-150,"Hypertrophy, Left Ventricular",0.0,0.627043,0.5,0.5,1.0,0.47156602
++ Graph,3,244,278,hsa-mir-411,Myotonic Dystrophy,0.0,0.15558127,0.5,0.5,1.0,0.6922161
++ Graph,3,85,291,hsa-mir-342,Neurofibromatosis 2,0.0,0.15469308,0.5,0.5,1.0,0.59000623
++ Graph,3,320,217,hsa-mir-492,"Leukemia, Myeloid",0.0,0.087430075,0.5,0.5,1.0,0.70677865
++ Graph,3,151,178,hsa-mir-509,HIV-1,0.0,0.014713199,0.5,0.5,1.0,0.7417628
++ Graph,3,391,357,hsa-mir-617,SIV Infection,0.0,0.0026373272,0.5,0.5,1.0,0.9695567
++ Graph,3,146,364,hsa-mir-590,Stomach Neoplasms ,0.0,0.0059326272,0.5,0.5,1.0,0.76651007
++ Graph,3,265,352,hsa-mir-520b,Schizophrenia,0.0,0.42364243,0.5,0.5,1.0,0.6453991
++ Graph,3,141,239,hsa-mir-128,Lymphoma,0.0,0.91759133,0.5,0.5,1.0,0.5751889
++ Graph,3,239,324,hsa-mir-365a,Prion Diseases,0.0,0.031797186,0.5,0.5,1.0,0.82736087
++ Graph,3,302,73,hsa-mir-1301,Cerebellar Neoplasms,0.0,0.0024897903,0.5,0.5,1.0,0.90949965
++ Graph,3,27,148,hsa-mir-17,"Glomerulonephritis, IGA",0.0,0.82639986,0.5,0.5,1.0,0.3973664
++ Graph,3,157,345,hsa-mir-19a,Sarcoma,0.0,0.40597445,0.5,0.5,1.0,0.37106633
++ Graph,3,93,219,hsa-mir-452,"Leukemia, Myeloid, Chronic-Phase",0.0,0.06885894,0.5,0.5,1.0,0.71497226
++ Graph,3,60,222,hsa-mir-1180,"Leukoplakia, Oral",0.0,0.0030924894,0.5,0.5,1.0,0.9690947
++ Graph,3,427,88,hsa-mir-640,Colitis,0.0,0.0044195447,0.5,0.5,1.0,0.9084946
++ Graph,3,56,64,hsa-mir-95,"Carcinoma, Squamous Cell",0.0,0.86653394,0.5,0.5,1.0,0.4887715
++ Graph,3,172,236,hsa-mir-296,"Lupus Erythematosus, Systemic",0.0,0.56258225,0.5,0.5,1.0,0.61957777
++ Graph,3,323,346,hsa-mir-500b,"Sarcoma, Ewing",0.0,0.05281152,0.5,0.5,1.0,0.6018983
++ Graph,3,473,261,hsa-mir-1183,"Muscular Disorders, Atrophic",0.0,0.44167095,0.5,0.5,1.0,0.67509943
++ Graph,3,185,347,hsa-mir-539,"Sarcoma, Ewing's",0.0,0.030137688,0.5,0.5,1.0,0.6773766
++ Graph,3,46,199,hsa-mir-223,Keloid,0.0,0.36421004,0.5,0.5,1.0,0.41498154
++ Graph,3,401,290,hsa-mir-544a,Neurodegenerative Diseases,0.0,0.11333129,0.5,0.5,1.0,0.7456925
++ Graph,3,281,70,hsa-mir-302e,Carotid Artery Diseases,0.0,0.0055963723,0.5,0.5,1.0,0.9088813
++ Graph,3,48,332,hsa-mir-26b,Pulmonary Embolism,0.0,0.16109292,0.5,0.5,1.0,0.5296385
++ Graph,3,386,84,hsa-mir-596,Chordoma,0.0,0.0049374346,0.5,0.5,1.0,0.72288877
++ Graph,3,159,113,hsa-mir-363,Dyslipidemias,0.0,0.01418555,0.5,0.5,1.0,0.73026633
++ Graph,3,8,43,hsa-mir-143,Biliary Tract Neoplasms,0.0,0.8248982,0.5,0.5,1.0,0.41017884
++ Graph,3,328,187,hsa-mir-517c,Hypopharyngeal Neoplasms,0.0,0.0009137549,0.5,0.5,1.0,0.9589832
++ Graph,3,146,316,hsa-mir-590,Pituitary Neoplasms,0.0,0.015429875,0.5,0.5,1.0,0.8934312
++ Graph,3,252,281,hsa-mir-488,Neoplasms,0.0,0.63437116,0.5,0.5,1.0,0.49525136
++ Graph,3,250,182,hsa-mir-450b,Hyperglycemia,0.0,0.00560609,0.5,0.5,1.0,0.9962759
++ Graph,3,112,189,hsa-mir-99a,"Infertility, Male",0.0,0.47416925,0.5,0.5,1.0,0.6550288
++ Graph,3,387,176,hsa-mir-1286,HIV Infection,0.0,0.0071549225,0.5,0.5,1.0,0.6576781
++ Graph,3,453,150,hsa-mir-767,Graft vs Host Disease,0.0,0.0037992601,0.5,0.5,1.0,0.70540464
++ Graph,3,409,307,hsa-mir-507,Panic Disorder,0.0,0.020822939,0.5,0.5,1.0,0.64460903
++ Graph,3,383,252,hsa-mir-720,Melanoma,0.0,0.7964476,0.5,0.5,1.0,0.65727895
++ Graph,3,203,121,hsa-mir-122,"Endothelium, Vascular",0.0,0.23822026,0.5,0.5,1.0,0.48888153
++ Graph,3,224,245,hsa-mir-224,"Lymphoma, Non-Hodgkin",0.0,0.21472372,0.5,0.5,1.0,0.5041956
++ Graph,3,287,257,hsa-mir-378d,Moyamoya Disease,0.0,0.003047387,0.5,0.5,1.0,0.9345957
++ Graph,3,370,369,hsa-mir-1275,Thyroid Neoplasms,0.0,0.2696723,0.5,0.5,1.0,0.55211973
++ Graph,3,393,366,hsa-mir-766,"Supranuclear Palsy, Progressive",0.0,0.005642882,0.5,0.5,1.0,0.9264581
